@@ -26,6 +26,9 @@ McKenzie JE, **Mayo-Wilson E**, Brennan SE, Hamilton DG, Takwoingi Y, Moher D, P
 - [**Study design indexing in transition: A focused comparison of manual NLM indexing versus transformer-based automated models**](https://doi.org/10.1093/jamiaopen/ooag197)  
 Das P, Schneider J, **Mayo-Wilson E**, Kilicoglu H, Menke JD, Nam D, Ninan K, Oberste JP, Troy AM, Ying X, Holt AW, Smalheiser NR. *JAMIA Open* 9(5):ooag197. PMID: [42960168](https://pubmed.ncbi.nlm.nih.gov/42960168/). [[Preprint on medRxiv](https://doi.org/10.64898/2026.06.03.26354854); [Protocol on OSF](https://osf.io/mbqsc/); [Data on Illinois Data Bank](https://databank.illinois.edu/datasets/IDB-8307201)]
 
+- [**A partial update of PRISMA 2020 to address the use of generative artificial intelligence in systematic reviews: Outline of a new process for updating reporting guidelines**](https://doi.org/10.1016/j.jclinepi.2026.112599)  
+Page MJ, Hamilton DG, **Mayo-Wilson E**, Takwoingi Y, Moher D, McKenzie JE. *J Clin Epidemiol*:112599. DOI: [10.1016/j.jclinepi.2026.112599](https://doi.org/10.1016/j.jclinepi.2026.112599).
+
 - [**Artificial intelligence tools for automating assessments of reporting guideline adherence: A protocol for a systematic review**](https://doi.org/10.12688/f1000research.179775.2)  
 Zeng M, Liu S, Clark DPQ, McDonald S, **Mayo-Wilson E**, Ying X, Menke J, Lan M, Jiang L, Ninan K, Oberste JP, McKenzie JE, Kilicoglu H, Page MJ. *F1000Res* 15:626. DOI: [10.12688/f1000research.179775.2](https://doi.org/10.12688/f1000research.179775.2). [[Zenodo archive includes research materials](https://doi.org/10.5281/zenodo.21910380)]
 
