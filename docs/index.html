@@ -395,13 +395,12 @@
   .pub-text ul { padding-left: 1.1rem; }
   .pub-text ul li { margin-bottom: .2rem; }
   .pub-text strong { font-weight: 650; }
-  .os-badges { display: flex; flex-wrap: wrap; gap: .35rem .45rem; margin-top: .45rem; }
-  .os-badge { display: inline-flex; align-items: center; gap: .35rem; padding: .2rem .6rem .2rem .45rem;
-    border: 1px solid var(--rule-2); border-radius: 999px; background: var(--surface);
-    font-size: .8rem; line-height: 1.25; color: var(--link); text-decoration: none; }
-  .os-badge:hover, .os-badge:focus-visible { border-color: var(--link); }
-  .os-badge:hover span { text-decoration: underline; }
-  .os-badge svg { width: 15px; height: 15px; flex: none; }
+  /* Open-science links (protocol, preprint, data, code, materials): one extra
+     row of text under the citation, icon + label, no pill, 90% size (Evan, 2026-11-29). */
+  .os-badges { display: flex; flex-wrap: wrap; gap: .1rem 1.1rem; margin-top: .25rem; }
+  .os-badge { display: inline-flex; align-items: center; gap: .3rem; font-size: .9em; color: var(--link); text-decoration: none; }
+  .os-badge:hover span, .os-badge:focus-visible span { text-decoration: underline; }
+  .os-badge svg { width: 1em; height: 1em; flex: none; }
   .pub-text em { color: inherit; }
   /* Every hyperlink in a citation - title, PMID, protocol - is blue. */
   .pub-text a { color: var(--link); text-decoration: none; }
