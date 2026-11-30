@@ -456,7 +456,8 @@ Grant SP, Montgomery P, **Mayo-Wilson E**. *Lancet* 380:S14. DOI: [10.1016/S0140
 
 - [**Personal assistance for children and adolescents (0-18) with both physical and intellectual impairments**](https://doi.org/10.1002/14651858.CD006859.pub2)**Mayo-Wilson E**, Montgomery P, Dennis JA. *Cochrane Database Syst Rev* 3:CD006859. PMID: [18646173](https://pubmed.ncbi.nlm.nih.gov/18646173/). [Published protocol]
 
-- [**Personal assistance for children and adolescents (0-18) with intellectual impairments**](https://doi.org/10.1002/14651858.CD006858.pub2)**Mayo-Wilson E**, Montgomery P, Dennis JA. *Cochrane Database Syst Rev* 3:CD006858. PMID: [18646172](https://pubmed.ncbi.nlm.nih.gov/18646172/). [Published protocol]
+- [**Personal assistance for children and adolescents (0-18) with physical impairments**](https://doi.org/10.1002/14651858.CD006277.pub2)  
+**Mayo-Wilson E**, Montgomery P, Dennis JA. *Cochrane Database Syst Rev* 3:CD006277. PMID: [18646141](https://pubmed.ncbi.nlm.nih.gov/18646141/). [Published protocol]
 
 - [**Personal assistance for adults (19-64) with physical impairments**](https://doi.org/10.1002/14651858.CD006856.pub2)**Mayo-Wilson E**, Montgomery P, Dennis JA. *Cochrane Database Syst Rev* 3:CD006856. PMID: [18646171](https://pubmed.ncbi.nlm.nih.gov/18646171/). [Published protocol]
 
@@ -465,8 +466,7 @@ Grant SP, Montgomery P, **Mayo-Wilson E**. *Lancet* 380:S14. DOI: [10.1016/S0140
 - [**Personal assistance for older adults (65+) without dementia**](https://doi.org/10.1002/14651858.CD006855.pub2)  
 Montgomery P, **Mayo-Wilson E**, Dennis JA. *Cochrane Database Syst Rev* 1:CD006855. PMID: [18254118](https://pubmed.ncbi.nlm.nih.gov/18254118/). [Published protocol]
 
-- [**Personal assistance for children and adolescents (0-18) with physical impairments**](https://doi.org/10.1002/14651858.CD006277.pub2)  
-Montgomery P, **Mayo-Wilson E**, Dennis JA. *Cochrane Database Syst Rev* 3:CD006277. PMID: [18646141](https://pubmed.ncbi.nlm.nih.gov/18646141/). [Published protocol]
+- [**Personal assistance for children and adolescents (0-18) with intellectual impairments**](https://doi.org/10.1002/14651858.CD006858.pub2)Montgomery P, **Mayo-Wilson E**, Dennis JA. *Cochrane Database Syst Rev* 3:CD006858. PMID: [18646172](https://pubmed.ncbi.nlm.nih.gov/18646172/). [Published protocol]
 
 - **Randomized controlled trials and evidence-based practice**  
 Montgomery P, **Mayo-Wilson E**. In Albert R. Roberts (Ed.), Social Workers' Desk Reference (pp. 1142-1148). Oxford University Press: Oxford. ISBN: 9780195369373.
