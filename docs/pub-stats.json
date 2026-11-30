@@ -165,7 +165,7 @@
 "pdf": "papers/10_1002_14651858_cd006859_pub2.pdf"
 },
 "pmid:21154399": {
-"citations": 246,
+"citations": 247,
 "pdf": "papers/10_1002_14651858_cd008524_pub2.pdf"
 },
 "pmid:21868478": {
@@ -177,7 +177,7 @@
 "pdf": "papers/10_2196_jmir_1923.pdf"
 },
 "pmid:23335473": {
-"citations": 538,
+"citations": 539,
 "pdf": "papers/10_1136_bmj_f185.pdf"
 },
 "pmid:23697669": {
@@ -234,7 +234,7 @@
 },
 "pmid:24622676": {
 "citations": 175,
-"pdf": "https://cdr.lib.unc.edu/downloads/8623j8096"
+"pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0089257&type=printable"
 },
 "pmid:24826920": {
 "pdf": "papers/10_1002_14651858_cd009384_pub2.pdf"
@@ -256,11 +256,10 @@
 "pdf": "papers/10_1002_14651858_cd010543_pub2.pdf"
 },
 "pmid:25258392": {
-"citations": 135,
-"pdf": "https://cdr.lib.unc.edu/downloads/zg64tx52k"
+"citations": 135
 },
 "pmid:25340235": {
-"citations": 6,
+"citations": 7,
 "pdf": "https://www.nice.org.uk/guidance/cg178/evidence/full-guideline-pdf-490503565"
 },
 "pmid:25577940": {
@@ -268,7 +267,7 @@
 "pdf": "https://www.nice.org.uk/guidance/cg159/evidence/full-guideline-pdf-189895069"
 },
 "pmid:25671707": {
-"citations": 139,
+"citations": 140,
 "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0117166&type=printable"
 },
 "pmid:25827035": {
@@ -288,7 +287,7 @@
 "pdf": "papers/10_1002_jrsm_1130.pdf"
 },
 "pmid:26113702": {
-"citations": 3289,
+"citations": 3295,
 "pdf": "papers/10_1126_science_aab2374.pdf"
 },
 "pmid:26346461": {
@@ -300,7 +299,7 @@
 "pdf": "papers/10_1016_s2215_0366_15_00090_5.pdf"
 },
 "pmid:26361000": {
-"citations": 825,
+"citations": 827,
 "pdf": "papers/10_1016_s2215_0366_14_70329_3.pdf"
 },
 "pmid:26407814": {
@@ -316,7 +315,7 @@
 "pdf": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-015-0134-z"
 },
 "pmid:26932483": {
-"citations": 175,
+"citations": 176,
 "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8979D04EB2C9BD59EF04BD3DBF8A3EFA/S000712500027935Xa.pdf/div-class-title-psychological-interventions-for-adults-with-bipolar-disorder-systematic-review-and-meta-analysis-div.pdf"
 },
 "pmid:26934268": {
@@ -356,7 +355,7 @@
 "pdf": "papers/10_1002_jrsm_1277.pdf"
 },
 "pmid:29345484": {
-"citations": 1932,
+"citations": 1940,
 "pdf": "papers/10_1037_amp0000191.pdf"
 },
 "pmid:29531086": {
@@ -373,14 +372,14 @@
 },
 "pmid:30026961": {
 "citations": 14,
-"pdf": "https://cdr.lib.unc.edu/downloads/5138jr59n"
+"pdf": "https://link.springer.com/content/pdf/10.1186/s40814-018-0284-6.pdf"
 },
 "pmid:30060754": {
 "citations": 378,
 "pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-018-2733-1"
 },
 "pmid:30060763": {
-"citations": 419,
+"citations": 421,
 "pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-018-2735-z"
 },
 "pmid:30223876": {
@@ -429,7 +428,7 @@
 },
 "pmid:33334836": {
 "citations": 72,
-"pdf": "https://ora.ox.ac.uk/objects/uuid:5f5c00ef-a376-4d97-892f-9a8f5ff9b374/files/s00000051g"
+"pdf": "https://mcgill.scholaris.ca/bitstreams/15b7bf69-8691-4e53-80a2-95c84102110e/download"
 },
 "pmid:33439718": {
 "citations": 2,
@@ -440,27 +439,27 @@
 "pdf": "https://f1000research.com/articles/9-1235/v1/pdf"
 },
 "pmid:33780438": {
-"citations": 5301,
+"citations": 5313,
 "pdf": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003583&type=printable"
 },
 "pmid:33781348": {
-"citations": 15986,
+"citations": 16005,
 "pdf": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-021-01626-4"
 },
 "pmid:33781993": {
-"citations": 16584,
+"citations": 16603,
 "pdf": "https://pure.bond.edu.au/ws/files/70523618/PRISMA_2020_explanation_and_elaboration.pdf"
 },
 "pmid:33782057": {
-"citations": 164449,
+"citations": 164710,
 "pdf": "papers/10_1136_bmj_n71.pdf"
 },
 "pmid:33789819": {
-"citations": 3696,
+"citations": 3709,
 "pdf": "https://findresearcher.sdu.dk/ws/files/183281604/PIIS0895435621000731.pdf"
 },
 "pmid:33789826": {
-"citations": 12591,
+"citations": 12605,
 "pdf": "papers/10_1016_j_ijsu_2021_105906.pdf"
 },
 "pmid:34078479": {
@@ -520,7 +519,7 @@
 "pdf": "https://link.springer.com/content/pdf/10.1007/s11121-022-01336-w.pdf"
 },
 "pmid:35294044": {
-"citations": 149,
+"citations": 150,
 "pdf": "papers/10_1002_14651858_cd008524_pub4.pdf"
 },
 "pmid:35525252": {
@@ -540,7 +539,7 @@
 "pdf": "papers/10_1001_jama_2022_21022.pdf"
 },
 "pmid:36512367": {
-"citations": 325,
+"citations": 326,
 "pdf": "papers/10_1001_jama_2022_21243.pdf"
 },
 "pmid:36756061": {
@@ -548,7 +547,7 @@
 "pdf": "papers/10_1098_rsos_221093.pdf"
 },
 "pmid:36994923": {
-"citations": 285,
+"citations": 286,
 "pdf": "papers/10_1002_14651858_cd009384_pub3.pdf"
 },
 "pmid:37043591": {
@@ -556,7 +555,7 @@
 "pdf": "https://www.pcori.org/sites/default/files/Dickersin038-Final-Research-Report.pdf"
 },
 "pmid:37061724": {
-"citations": 12,
+"citations": 13,
 "pdf": "https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-023-02234-0"
 },
 "pmid:37094878": {
@@ -564,12 +563,13 @@
 "pdf": "papers/10_1136_bmj_2022_073725.pdf"
 },
 "pmid:37100738": {
-"citations": 86,
+"citations": 87,
 "pdf": "https://eprints.whiterose.ac.uk/204010/1/CONSORT%20Harms%20%28JCE%29.pdf"
 },
 "pmid:37178346": {
 "citations": 22,
-"pdf": "https://cdr.lib.unc.edu/downloads/8k71p0364"
+"pdf": "https://osf.io/f9ptg/download",
+"type": "docx"
 },
 "pmid:37562729": {
 "citations": 21,
@@ -585,11 +585,11 @@
 },
 "pmid:38051324": {
 "citations": 102,
-"pdf": "https://ora.ox.ac.uk/objects/uuid:e8b8b07a-3f2a-4416-8f72-9c90e4f15dcf/files/rkw52j981n"
+"pdf": "https://researchonline.lshtm.ac.uk/id/eprint/4671696/1/JAMA23-3692R_Merged_PDF.pdf"
 },
 "pmid:38051535": {
 "citations": 35,
-"pdf": "https://ora.ox.ac.uk/objects/uuid:5835c5ea-16f1-41a6-b7cb-cbd9aa9a529e/files/sxs55mf200"
+"pdf": "https://discovery.ucl.ac.uk/id/eprint/10184715/1/kahan_2023_cs_230008_1701192493.64075.pdf"
 },
 "pmid:38190185": {
 "citations": 26,
@@ -600,12 +600,12 @@
 "pdf": "https://researchintegrityjournal.biomedcentral.com/counter/pdf/10.1186/s41073-023-00141-5"
 },
 "pmid:38849061": {
-"citations": 167,
+"citations": 168,
 "pdf": "https://pure.amsterdamumc.nl/ws/files/150635067/Guideline-for-reporting-systematic-reviews-of-outcome-measurement-instruments-omis.pdf"
 },
 "pmid:38902776": {
 "citations": 9,
-"pdf": "https://cdr.lib.unc.edu/downloads/m900pb66v"
+"pdf": "https://link.springer.com/content/pdf/10.1186/s13063-024-08239-x.pdf"
 },
 "pmid:38977535": {
 "citations": 31,
@@ -616,7 +616,7 @@
 "pdf": "https://pure-oai.bham.ac.uk/ws/files/231820974/ElsmanEBM2024Guideline.pdf"
 },
 "pmid:38980635": {
-"citations": 114,
+"citations": 113,
 "pdf": "https://link.springer.com/content/pdf/10.1007/s11136-024-03634-y.pdf"
 },
 "pmid:39008854": {
