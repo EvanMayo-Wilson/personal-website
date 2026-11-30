@@ -249,7 +249,7 @@
 },
 "pmid:25247266": {
 "citations": 16,
-"pdf": "https://cdr.lib.unc.edu/downloads/3x816z100"
+"pdf": "https://europepmc.org/api/getPdf?pmcid=PMC10616906"
 },
 "pmid:25254354": {
 "citations": 51,
@@ -453,7 +453,7 @@
 },
 "pmid:33782057": {
 "citations": 164449,
-"pdf": "https://osf.io/v7gm2/download"
+"pdf": "papers/10_1136_bmj_n71.pdf"
 },
 "pmid:33789819": {
 "citations": 3696,
@@ -553,7 +553,7 @@
 },
 "pmid:37043591": {
 "citations": 1,
-"pdf": "https://www.pcori.org/sites/default/files/PCORI-Dickersin038-English-Abstract.pdf"
+"pdf": "https://www.pcori.org/sites/default/files/Dickersin038-Final-Research-Report.pdf"
 },
 "pmid:37061724": {
 "citations": 12,
@@ -624,12 +624,11 @@
 "pdf": "papers/10_7326_m24_0771.pdf"
 },
 "pmid:39312602": {
-"citations": 23,
-"pdf": "papers/10_17226_27746.pdf"
+"citations": 23
 },
 "pmid:40021657": {
 "citations": 11,
-"pdf": "https://www.medrxiv.org/content/medrxiv/early/2025/01/15/2025.01.14.25320543.full.pdf"
+"pdf": "papers/10_1038_s41597_025_04629_1.pdf"
 },
 "pmid:40228826": {
 "citations": 4,
@@ -681,7 +680,7 @@
 },
 "pmid:42960168": {
 "citations": 0,
-"pdf": "https://www.medrxiv.org/content/medrxiv/early/2026/09/05/2026.06.03.26354854.full.pdf"
+"pdf": "https://europepmc.org/api/getPdf?pmcid=PMC13718441"
 },
 "pmid:43008839": {
 "citations": 0

@@ -283,6 +283,7 @@ online and proposes changes; it never edits the site itself.
     something to build into an unattended public pipeline, even though a
     real browser passes it invisibly. Articles whose only free copy sits
     behind one of these are correctly left without a button.
+  - **`content/pdf-overrides.json`** (Evan, 2026-11-29) decides a record's button ahead of every step, `docs/papers/` included: `{"pmid:N" or "doi:x": {"pdf": url or null, "why": ...}}`; null = no button. Used where the resolver picked a wrong or partial copy (another review, a summary, a preprint when the published OA version exists). Check every button with cv-and-biosketch `link_check.py check RUN --source web --match "<title>"` (stage new `docs/papers/` files first; rerun after the push for the live check).
   - **`docs/papers/`** holds PDFs Evan has personally confirmed are free to
     redistribute (mostly for articles stuck behind the bot walls above, with
     no other legal route to a working link), named `<doi-slug>.pdf` (see

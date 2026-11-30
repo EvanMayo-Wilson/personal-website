@@ -129,6 +129,10 @@ except ImportError:
 ROOT = Path(__file__).parent
 OUT = ROOT / "docs" / "pub-stats.json"
 LOCAL_PAPERS_DIR = ROOT / "docs" / "papers"
+# Per-record PDF decisions, ahead of every other step (Evan, 2026-11-29, after the
+# link check found wrong copies): {"pmid:N" or "doi:X": {"pdf": url or null, "why": ...}}.
+# A url is used as is (checked by cv-and-biosketch link_check.py); null = no button.
+PDF_OVERRIDES = ROOT / "content" / "pdf-overrides.json"
 
 
 def doi_slug(doi):
@@ -612,7 +616,13 @@ def main():
     print("Resolving PDF links...")
     pdfs = {}   # id -> (url, ext) - ext "docx" only ever from a preprint fallback
     local_count = 0
+    overrides = {k: v for k, v in json.loads(PDF_OVERRIDES.read_text(encoding="utf-8")).items()
+                 if not k.startswith("_")} if PDF_OVERRIDES.exists() else {}
     for i, (id_, v) in enumerate(items.items(), 1):
+        if id_ in overrides:
+            if overrides[id_].get("pdf"):
+                pdfs[id_] = (overrides[id_]["pdf"], "pdf")
+            continue
         doi_nbk = p2d.get(v["pmid"], ("", ""))
         doi = v["doi"] or doi_nbk[0]
 

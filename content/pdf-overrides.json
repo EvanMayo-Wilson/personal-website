@@ -1,0 +1,19 @@
+{
+ "_about": "Per-record PDF button decisions; read by generate_pub_stats.py before any other step. pdf null = no button.",
+ "pmid:25247266": {
+  "pdf": "https://europepmc.org/api/getPdf?pmcid=PMC10616906",
+  "why": "van Urk 2014 CD010544: the UNC repository copy Unpaywall offered is the other review (CD010543). Europe PMC copy of PMC10616906 (published version). Evan, 2026-11-29."
+ },
+ "pmid:37043591": {
+  "pdf": "https://www.pcori.org/sites/default/files/Dickersin038-Final-Research-Report.pdf",
+  "why": "Dickersin 2018 PCORI: the resolver found the 4-page research summary; this is the final research report. Evan, 2026-11-29."
+ },
+ "pmid:39312602": {
+  "pdf": null,
+  "why": "NASEM 2024 COVID-19 vaccine evidence review: the only hosted copy was the 5-page report highlights; no redistributable full text (NAP terms). No button. Evan, 2026-11-29."
+ },
+ "pmid:42960168": {
+  "pdf": "https://europepmc.org/api/getPdf?pmcid=PMC13718441",
+  "why": "Das 2026 JAMIA Open: published OA version (CC BY-NC) instead of the medRxiv preprint. Evan, 2026-11-29."
+ }
+}
