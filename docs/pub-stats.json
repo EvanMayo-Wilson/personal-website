@@ -1,6 +1,6 @@
 {
 "doi:10.1007/s10940-014-9222-9": {
-"citations": 311,
+"citations": 312,
 "pdf": "https://link.springer.com/content/pdf/10.1007/s10940-014-9222-9.pdf"
 },
 "doi:10.1007/s11292-005-1615-1": {
@@ -15,7 +15,9 @@
 "citations": 40,
 "pdf": "papers/10_1007_s11292_013_9180_5.pdf"
 },
-"doi:10.1016/j.jclinepi.2026.112599": {},
+"doi:10.1016/j.jclinepi.2026.112599": {
+"citations": 0
+},
 "doi:10.1016/s0140-6736(13)60370-0": {
 "citations": 10,
 "pdf": "papers/10_1016_s0140_6736_13_60370_0.pdf"
@@ -122,7 +124,7 @@
 "pdf": "papers/10_4073_csr_2012_11.pdf"
 },
 "doi:10.4073/csr.2013.12": {
-"citations": 339,
+"citations": 340,
 "pdf": "papers/10_4073_csr_2013_12.pdf"
 },
 "doi:10.4073/csr.2014.3": {
@@ -173,7 +175,7 @@
 "pdf": "papers/10_1136_bmj_d5094.pdf"
 },
 "pmid:22209829": {
-"citations": 2110,
+"citations": 2115,
 "pdf": "papers/10_2196_jmir_1923.pdf"
 },
 "pmid:23335473": {
@@ -181,7 +183,7 @@
 "pdf": "papers/10_1136_bmj_f185.pdf"
 },
 "pmid:23697669": {
-"citations": 90,
+"citations": 91,
 "pdf": "papers/10_1136_bmj_f2541.pdf"
 },
 "pmid:23734256": {
@@ -240,7 +242,7 @@
 "pdf": "papers/10_1002_14651858_cd009384_pub2.pdf"
 },
 "pmid:24948745": {
-"citations": 85,
+"citations": 84,
 "pdf": "papers/10_1136_bmjopen_2013_004647.pdf"
 },
 "pmid:25076832": {
@@ -275,7 +277,7 @@
 "pdf": "papers/10_1176_appi_ajp_2015_14101347.pdf"
 },
 "pmid:25833867": {
-"citations": 366,
+"citations": 367,
 "pdf": "papers/10_1192_bjp_bp_114_147561.pdf"
 },
 "pmid:25939032": {
@@ -299,7 +301,7 @@
 "pdf": "papers/10_1016_s2215_0366_15_00090_5.pdf"
 },
 "pmid:26361000": {
-"citations": 827,
+"citations": 830,
 "pdf": "papers/10_1016_s2215_0366_14_70329_3.pdf"
 },
 "pmid:26407814": {
@@ -315,7 +317,7 @@
 "pdf": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-015-0134-z"
 },
 "pmid:26932483": {
-"citations": 176,
+"citations": 178,
 "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8979D04EB2C9BD59EF04BD3DBF8A3EFA/S000712500027935Xa.pdf/div-class-title-psychological-interventions-for-adults-with-bipolar-disorder-systematic-review-and-meta-analysis-div.pdf"
 },
 "pmid:26934268": {
@@ -355,7 +357,7 @@
 "pdf": "papers/10_1002_jrsm_1277.pdf"
 },
 "pmid:29345484": {
-"citations": 1940,
+"citations": 1943,
 "pdf": "papers/10_1037_amp0000191.pdf"
 },
 "pmid:29531086": {
@@ -367,7 +369,7 @@
 "pdf": "https://bmcmedicine.biomedcentral.com/counter/pdf/10.1186/s12916-018-1042-6"
 },
 "pmid:29718639": {
-"citations": 2,
+"citations": 3,
 "pdf": "https://www.nice.org.uk/guidance/cg185/evidence/full-guideline-pdf-4840895629"
 },
 "pmid:30026961": {
@@ -375,11 +377,11 @@
 "pdf": "https://link.springer.com/content/pdf/10.1186/s40814-018-0284-6.pdf"
 },
 "pmid:30060754": {
-"citations": 378,
+"citations": 379,
 "pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-018-2733-1"
 },
 "pmid:30060763": {
-"citations": 421,
+"citations": 429,
 "pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-018-2735-z"
 },
 "pmid:30223876": {
@@ -439,27 +441,27 @@
 "pdf": "https://f1000research.com/articles/9-1235/v1/pdf"
 },
 "pmid:33780438": {
-"citations": 5313,
+"citations": 5318,
 "pdf": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003583&type=printable"
 },
 "pmid:33781348": {
-"citations": 16005,
+"citations": 16030,
 "pdf": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-021-01626-4"
 },
 "pmid:33781993": {
-"citations": 16603,
+"citations": 16631,
 "pdf": "https://pure.bond.edu.au/ws/files/70523618/PRISMA_2020_explanation_and_elaboration.pdf"
 },
 "pmid:33782057": {
-"citations": 164710,
+"citations": 165142,
 "pdf": "papers/10_1136_bmj_n71.pdf"
 },
 "pmid:33789819": {
-"citations": 3709,
+"citations": 3717,
 "pdf": "https://findresearcher.sdu.dk/ws/files/183281604/PIIS0895435621000731.pdf"
 },
 "pmid:33789826": {
-"citations": 12605,
+"citations": 12616,
 "pdf": "papers/10_1016_j_ijsu_2021_105906.pdf"
 },
 "pmid:34078479": {
@@ -535,11 +537,11 @@
 "pdf": "papers/10_1093_epirev_mxac005.pdf"
 },
 "pmid:36511921": {
-"citations": 867,
+"citations": 871,
 "pdf": "papers/10_1001_jama_2022_21022.pdf"
 },
 "pmid:36512367": {
-"citations": 326,
+"citations": 327,
 "pdf": "papers/10_1001_jama_2022_21243.pdf"
 },
 "pmid:36756061": {
@@ -559,7 +561,7 @@
 "pdf": "https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-023-02234-0"
 },
 "pmid:37094878": {
-"citations": 350,
+"citations": 351,
 "pdf": "papers/10_1136_bmj_2022_073725.pdf"
 },
 "pmid:37100738": {
@@ -588,8 +590,7 @@
 "pdf": "https://researchonline.lshtm.ac.uk/id/eprint/4671696/1/JAMA23-3692R_Merged_PDF.pdf"
 },
 "pmid:38051535": {
-"citations": 35,
-"pdf": "https://discovery.ucl.ac.uk/id/eprint/10184715/1/kahan_2023_cs_230008_1701192493.64075.pdf"
+"citations": 35
 },
 "pmid:38190185": {
 "citations": 26,
@@ -635,7 +636,7 @@
 "pdf": "papers/10_1136_bmj_r494.pdf"
 },
 "pmid:40780848": {
-"citations": 80,
+"citations": 81,
 "pdf": "papers/10_1136_bmj_2024_083405.pdf"
 },
 "pmid:41573527": {
