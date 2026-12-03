@@ -144325,5 +144325,318 @@
 }
 ],
 "article-number": "905"
+},
+"pmid:43110137": {
+"indexed": {
+"date-parts": [
+[
+2026,
+12,
+1
+]
+],
+"date-time": "2026-12-01T21:09:50Z",
+"timestamp": 1796159390629,
+"version": "4.11.3"
+},
+"reference-count": 0,
+"publisher": "Elsevier BV",
+"license": [
+{
+"start": {
+"date-parts": [
+[
+2026,
+11,
+1
+]
+],
+"date-time": "2026-11-01T00:00:00Z",
+"timestamp": 1793491200000
+},
+"content-version": "tdm",
+"delay-in-days": 0,
+"URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+},
+{
+"start": {
+"date-parts": [
+[
+2026,
+11,
+1
+]
+],
+"date-time": "2026-11-01T00:00:00Z",
+"timestamp": 1793491200000
+},
+"content-version": "tdm",
+"delay-in-days": 0,
+"URL": "https://www.elsevier.com/legal/tdmrep-license"
+},
+{
+"start": {
+"date-parts": [
+[
+2026,
+11,
+26
+]
+],
+"date-time": "2026-11-26T00:00:00Z",
+"timestamp": 1795651200000
+},
+"content-version": "vor",
+"delay-in-days": 25,
+"URL": "http://creativecommons.org/licenses/by/4.0/"
+}
+],
+"funder": [
+{
+"DOI": "10.13039/501100000272",
+"name": "National Institute for Health and Care Research",
+"doi-asserted-by": "publisher",
+"id": [
+{
+"id": "10.13039/501100000272",
+"id-type": "DOI",
+"asserted-by": "publisher"
+}
+]
+},
+{
+"DOI": "10.13039/501100000925",
+"name": "National Health and Medical Research Council",
+"doi-asserted-by": "publisher",
+"id": [
+{
+"id": "10.13039/501100000925",
+"id-type": "DOI",
+"asserted-by": "publisher"
+}
+]
+}
+],
+"content-domain": {
+"domain": [
+"clinicalkey.com",
+"clinicalkey.com.au",
+"clinicalkey.es",
+"clinicalkey.fr",
+"clinicalkey.jp",
+"jclinepi.com",
+"elsevier.com",
+"sciencedirect.com"
+],
+"crossmark-restriction": true
+},
+"published-print": {
+"date-parts": [
+[
+2026,
+11
+]
+]
+},
+"DOI": "10.1016/j.jclinepi.2026.112599",
+"type": "journal-article",
+"created": {
+"date-parts": [
+[
+2026,
+11,
+30
+]
+],
+"date-time": "2026-11-30T20:58:11Z",
+"timestamp": 1796072291000
+},
+"page": "112599",
+"update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+"source": "Crossref",
+"is-referenced-by-count": 0,
+"title": "A partial update of PRISMA 2020 to address the use of generative artificial intelligence in systematic reviews: outline of a new process for updating reporting guidelines",
+"prefix": "10.1016",
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0002-4242-7526",
+"authenticated-orcid": false,
+"given": "Matthew J.",
+"family": "Page",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8104-474X",
+"authenticated-orcid": false,
+"given": "Daniel G.",
+"family": "Hamilton",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6126-2459",
+"authenticated-orcid": false,
+"given": "Evan",
+"family": "Mayo-Wilson",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5828-9746",
+"authenticated-orcid": false,
+"given": "Yemisi",
+"family": "Takwoingi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "David",
+"family": "Moher",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3534-1641",
+"authenticated-orcid": false,
+"given": "Joanne E.",
+"family": "McKenzie",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"member": "78",
+"container-title": "Journal of Clinical Epidemiology",
+"original-title": [],
+"language": "en",
+"link": [
+{
+"URL": "https://api.elsevier.com/content/article/PII:S0895435626004750?httpAccept=text/xml",
+"content-type": "text/xml",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://api.elsevier.com/content/article/PII:S0895435626004750?httpAccept=text/plain",
+"content-type": "text/plain",
+"content-version": "vor",
+"intended-application": "text-mining"
+}
+],
+"deposited": {
+"date-parts": [
+[
+2026,
+12,
+1
+]
+],
+"date-time": "2026-12-01T20:10:11Z",
+"timestamp": 1796155811000
+},
+"score": 1,
+"resource": {
+"primary": {
+"URL": "https://linkinghub.elsevier.com/retrieve/pii/S0895435626004750"
+}
+},
+"subtitle": [],
+"short-title": [],
+"issued": {
+"date-parts": [
+[
+2026,
+11
+]
+]
+},
+"references-count": 0,
+"alternative-id": [
+"S0895435626004750"
+],
+"URL": "http://dx.doi.org/10.1016/j.jclinepi.2026.112599",
+"relation": {},
+"ISSN": [
+"0895-4356"
+],
+"subject": [],
+"container-title-short": "Journal of Clinical Epidemiology",
+"published": {
+"date-parts": [
+[
+2026,
+11
+]
+]
+},
+"assertion": [
+{
+"value": "Elsevier",
+"name": "publisher",
+"label": "This article is maintained by"
+},
+{
+"value": "A partial update of PRISMA 2020 to address the use of generative artificial intelligence in systematic reviews: outline of a new process for updating reporting guidelines",
+"name": "articletitle",
+"label": "Article Title"
+},
+{
+"value": "Journal of Clinical Epidemiology",
+"name": "journaltitle",
+"label": "Journal Title"
+},
+{
+"value": "https://doi.org/10.1016/j.jclinepi.2026.112599",
+"name": "articlelink",
+"label": "CrossRef DOI link to publisher maintained version"
+},
+{
+"value": "article",
+"name": "content_type",
+"label": "Content Type"
+},
+{
+"value": "© 2026 The Author(s). Published by Elsevier Inc.",
+"name": "copyright",
+"label": "Copyright"
+}
+],
+"article-number": "112599"
 }
 }
