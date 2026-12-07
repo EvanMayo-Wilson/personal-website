@@ -164,7 +164,7 @@
 "pdf": "papers/10_1002_14651858_cd006859_pub2.pdf"
 },
 "pmid:21154399": {
-"citations": 245,
+"citations": 246,
 "pdf": "papers/10_1002_14651858_cd008524_pub2.pdf"
 },
 "pmid:21868478": {
@@ -228,7 +228,7 @@
 "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/32AC4481B546BF29B23EA4D85B2252DB/S0007125000053034a.pdf/div-class-title-developing-a-reporting-guideline-for-social-and-psychological-intervention-trials-div.pdf"
 },
 "pmid:24528545": {
-"citations": 690,
+"citations": 691,
 "pdf": "https://bmcpsychiatry.biomedcentral.com/counter/pdf/10.1186/1471-244X-14-39"
 },
 "pmid:24622676": {
@@ -239,7 +239,7 @@
 "pdf": "papers/10_1002_14651858_cd009384_pub2.pdf"
 },
 "pmid:24948745": {
-"citations": 84,
+"citations": 85,
 "pdf": "papers/10_1136_bmjopen_2013_004647.pdf"
 },
 "pmid:25076832": {
@@ -255,10 +255,11 @@
 "pdf": "papers/10_1002_14651858_cd010543_pub2.pdf"
 },
 "pmid:25258392": {
-"citations": 137
+"citations": 137,
+"pdf": "https://eprints.lancs.ac.uk/id/eprint/72622/1/bmj.g5673.full.pdf"
 },
 "pmid:25340235": {
-"citations": 8,
+"citations": 9,
 "pdf": "https://www.nice.org.uk/guidance/cg178/evidence/full-guideline-pdf-490503565"
 },
 "pmid:25577940": {
@@ -274,7 +275,7 @@
 "pdf": "papers/10_1176_appi_ajp_2015_14101347.pdf"
 },
 "pmid:25833867": {
-"citations": 369,
+"citations": 370,
 "pdf": "papers/10_1192_bjp_bp_114_147561.pdf"
 },
 "pmid:25939032": {
@@ -298,7 +299,7 @@
 "pdf": "papers/10_1016_s2215_0366_15_00090_5.pdf"
 },
 "pmid:26361000": {
-"citations": 830,
+"citations": 832,
 "pdf": "papers/10_1016_s2215_0366_14_70329_3.pdf"
 },
 "pmid:26407814": {
@@ -354,7 +355,7 @@
 "pdf": "papers/10_1002_jrsm_1277.pdf"
 },
 "pmid:29345484": {
-"citations": 1955,
+"citations": 1959,
 "pdf": "papers/10_1037_amp0000191.pdf"
 },
 "pmid:29531086": {
@@ -378,7 +379,7 @@
 "pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-018-2733-1"
 },
 "pmid:30060763": {
-"citations": 449,
+"citations": 452,
 "pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-018-2735-z"
 },
 "pmid:30223876": {
@@ -427,7 +428,7 @@
 },
 "pmid:33334836": {
 "citations": 72,
-"pdf": "https://ora.ox.ac.uk/objects/uuid:5f5c00ef-a376-4d97-892f-9a8f5ff9b374/files/s00000051g"
+"pdf": "https://mcgill.scholaris.ca/bitstreams/15b7bf69-8691-4e53-80a2-95c84102110e/download"
 },
 "pmid:33439718": {
 "citations": 2,
@@ -438,27 +439,27 @@
 "pdf": "https://f1000research.com/articles/9-1235/v1/pdf"
 },
 "pmid:33780438": {
-"citations": 5357,
+"citations": 5369,
 "pdf": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003583&type=printable"
 },
 "pmid:33781348": {
-"citations": 16128,
+"citations": 16155,
 "pdf": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-021-01626-4"
 },
 "pmid:33781993": {
-"citations": 16762,
+"citations": 16789,
 "pdf": "https://pure.bond.edu.au/ws/files/70523618/PRISMA_2020_explanation_and_elaboration.pdf"
 },
 "pmid:33782057": {
-"citations": 167402,
+"citations": 167798,
 "pdf": "papers/10_1136_bmj_n71.pdf"
 },
 "pmid:33789819": {
-"citations": 3749,
+"citations": 3758,
 "pdf": "https://findresearcher.sdu.dk/ws/files/183281604/PIIS0895435621000731.pdf"
 },
 "pmid:33789826": {
-"citations": 12675,
+"citations": 12697,
 "pdf": "papers/10_1016_j_ijsu_2021_105906.pdf"
 },
 "pmid:34078479": {
@@ -534,7 +535,7 @@
 "pdf": "papers/10_1093_epirev_mxac005.pdf"
 },
 "pmid:36511921": {
-"citations": 885,
+"citations": 888,
 "pdf": "papers/10_1001_jama_2022_21022.pdf"
 },
 "pmid:36512367": {
@@ -558,12 +559,11 @@
 "pdf": "https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-023-02234-0"
 },
 "pmid:37094878": {
-"citations": 362,
+"citations": 363,
 "pdf": "papers/10_1136_bmj_2022_073725.pdf"
 },
 "pmid:37100738": {
-"citations": 94,
-"pdf": "https://eprints.whiterose.ac.uk/204010/1/CONSORT%20Harms%20%28JCE%29.pdf"
+"citations": 95
 },
 "pmid:37178346": {
 "citations": 22,
@@ -582,12 +582,12 @@
 "pdf": "https://pure.manchester.ac.uk/ws/files/281987601/ROB_ME.pdf"
 },
 "pmid:38051324": {
-"citations": 104,
-"pdf": "https://ora.ox.ac.uk/objects/uuid:e8b8b07a-3f2a-4416-8f72-9c90e4f15dcf/files/rkw52j981n"
+"citations": 105,
+"pdf": "https://researchonline.lshtm.ac.uk/id/eprint/4671696/1/JAMA23-3692R_Merged_PDF.pdf"
 },
 "pmid:38051535": {
 "citations": 35,
-"pdf": "https://ora.ox.ac.uk/objects/uuid:5835c5ea-16f1-41a6-b7cb-cbd9aa9a529e/files/sxs55mf200"
+"pdf": "https://discovery.ucl.ac.uk/id/eprint/10184715/1/kahan_2023_cs_230008_1701192493.64075.pdf"
 },
 "pmid:38190185": {
 "citations": 26,
@@ -657,7 +657,7 @@
 "pdf": "papers/10_1016_j_jclinepi_2026_112218.pdf"
 },
 "pmid:42055792": {
-"citations": 5,
+"citations": 6,
 "pdf": "papers/10_1136_bmjebm_2025_114044.pdf"
 },
 "pmid:42203256": {
