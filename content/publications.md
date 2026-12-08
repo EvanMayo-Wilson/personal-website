@@ -65,6 +65,9 @@ Fan S, Chen M, Doi SA, Ye Z, Peng Z, Tian Y, Zhang C, Furuya-Kanamori L, Lin L, 
 - [**The Trial Bank initiative to promote trustworthy living evidence for medication safety (PROMISE) of children: Design and pilot validation**](https://doi.org/10.1186/s12916-026-04709-y)  
 Xu C, Doi SA, Vohra S, Furuya-Kanamori L, Wang Y, Tang L, Tian Y, Fan S, Peng Z, **Mayo-Wilson E**, Lin L, Chu H, Murad MH, Yu T, Li S, Chen Y, Golder S, Loke Y, Clark J, Glasziou P, Du L, Lin H, Gu Z, PROMISE Collaborative Research Network. *BMC Med* 24(1):181. PMID: [41723462](https://pubmed.ncbi.nlm.nih.gov/41723462/). [[OSF archive includes data](https://osf.io/up7ag/)]
 
+- [**Mapping of organizations, collaborations and initiatives supporting evidence synthesis: A scoping review [protocol]**](https://doi.org/10.17605/OSF.IO/6V7H3)  
+Cabaluna ITG, Pollock D, Stern C, Booth A, Clyne B, Godfrey C, Lavis J, Joseph M, Nussbaumer-Streit B, Pieper D, Pilla B, Smith M, Tricco A, Veroniki AA, White H, **Mayo-Wilson E**, Munn Z. *OSF Registries*. DOI: [10.17605/OSF.IO/6V7H3](https://doi.org/10.17605/OSF.IO/6V7H3).
+
 - [**Methods of engaging interest-holders in healthcare evidence syntheses: A scoping review**](https://doi.org/10.1002/cesm.70066)  
 Todhunter-Brown A, Petkovic J, Chang C, Griebler U, Hannigan A, Hilgart J, Hussain B, Jull J, Koscher-Kien C, Ledinger D, Nussbaumer-Streit B, Oloyede O, Tomlinson E, Dawson S, Dewidar O, Grant S, Lytvyn L, Concannon TW, Dans L, John D, Jordan Z, **Mayo-Wilson E**, McCutcheon C, Nonino F, Pollock D, Toupin April K, Campbell P, Khabsa J, Magwood O, Welch V, Tugwell P. *Cochrane Evid Synth Methods* 4(1):e70066. PMID: [41573527](https://pubmed.ncbi.nlm.nih.gov/41573527/). [[Protocol on OSF](https://osf.io/8t6jn/)]
 
