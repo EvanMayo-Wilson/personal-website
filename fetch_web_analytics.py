@@ -29,7 +29,7 @@ dashboard). The IPs are held in memory for the lookup and never written. The
 databases (~93 MB compressed) are downloaded once a month into GEO_CACHE,
 outside the repo and outside the backed-up .analytics folder. Cloudflare's free plan
 keeps per-request detail for about a month and samples it once it is a few
-weeks old, so the weekday scheduled task re-fetches the last 8 days each run
+weeks old (and now and then sooner: a sampled answer never replaces a saved day), so the weekday scheduled task re-fetches the last 8 days each run
 and the history lives in .analytics/history.json (gitignored).
 
 Reads one macOS Keychain item (never stored in this public repo):
@@ -39,11 +39,15 @@ Reads one macOS Keychain item (never stored in this public repo):
 
 Writes into --out-dir, each {"rows", "meta"}:
   daily.json      per UTC day: visits, CV opens, PDF downloads (people / bots)
-  papers.json     per PDF: downloads, last 7 / 28 days / all tracked
-  countries.json  last 28 days: visits by country, with drill-down rows
-                  under each: level "region" (state/province), "city" (under
+  papers.json     per PDF: downloads today / last 7 / 28 / 365 days / all tracked
+  countries.json  visits today / last 28 / 365 days / all tracked by country,
+                  with drill-down rows under each: level "region" (state/province), "city" (under
                   its region) and "network" (the visitor's network, e.g. a
                   university or an internet provider)
+"Today" is the current UTC day up to the fetch. It is counted in every period of
+papers.json and countries.json (so each period contains the shorter ones), but it
+is never saved in history.json and is not a row of daily.json, whose days are all
+complete.
 
 Usage:
   python3.14 fetch_web_analytics.py --out-dir DIR             # last 8 days
@@ -64,6 +68,7 @@ import socket
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.error
 import urllib.request
 import zlib
@@ -76,6 +81,7 @@ API = "https://api.cloudflare.com/client/v4"
 ROOT = Path(__file__).resolve().parent
 HISTORY = ROOT / ".analytics" / "history.json"
 TOP_N = 20
+PERIODS = ("today", "last28", "lastYear", "allTracked")   # count columns of countries.json
 SUB_N = 10   # regions / cities / networks listed under one parent before "Other"
 NO_DETAIL = "No location detail"   # visits whose request detail Cloudflare had already dropped
 GEO_CACHE = Path.home() / "Library" / "Caches" / "evanmayo-wilson-analytics"
@@ -108,7 +114,7 @@ BOT_UA = re.compile(
     r"^mozilla/5\.0$|^mozilla/5\.0 \(compatible\)$", re.I)
 
 _F = 'datetime_geq: $s, datetime_lt: $e, clientRequestHTTPHost: "%s"' % HOST
-_D = "count dimensions { path: clientRequestPath ua: userAgent country: clientCountryName }"
+_D = "count avg { sampleInterval } dimensions { path: clientRequestPath ua: userAgent country: clientCountryName }"
 _DP = _D[:-2] + " ip: clientIP }"   # photo loads only: the IP is looked up, never stored
 GROUPS = f"""
 query($z: String!, $s: Time!, $e: Time!) {{ viewer {{ zones(filter: {{zoneTag: $z}}) {{
@@ -152,9 +158,23 @@ def is_bot(ua):
     return not ua or bool(BOT_UA.search(ua))
 
 
-def fetch_day(token, zone, day):
+def fetch_day(token, zone, day, tries=4):
+    """fetch_once(), asked again while Cloudflare answers from a sample: it sometimes
+    scales up 1 request in 10 or 100 even for a recent day, so 2 visits can come back
+    as 100 (4 Dec 2026). If every try is sampled, the day returned has "sampled": True."""
+    for k in range(tries):
+        out = fetch_once(token, zone, day)
+        if "sampled" not in out:
+            break
+        if k < tries - 1:
+            time.sleep(2)
+    return out
+
+
+def fetch_once(token, zone, day):
     """One UTC day's counts, plus "_ips" {(country, ip): visits} for the geo
-    lookup, which add_geo() turns into counts and removes before anything is saved."""
+    lookup, which add_geo() turns into counts and removes before anything is saved,
+    and "sampled": True if any count was scaled up from a sample."""
     z = gql(token, GROUPS, {"z": zone, "s": iso(day), "e": iso(day + dt.timedelta(days=1))})
     out = {"visits": 0, "cv": 0, "pdf": 0, "botPdf": 0,
            "papers": defaultdict(int), "botPapers": defaultdict(int), "countries": defaultdict(int),
@@ -173,6 +193,8 @@ def fetch_day(token, zone, day):
                 if kind == "photo":
                     out["countries"][d["country"] or "Unknown"] += n
                     out["_ips"][(d["country"] or "Unknown", d["ip"])] += n
+    if any(g["avg"]["sampleInterval"] > 1 for kind in ("photo", "cv", "pdf") for g in z[kind]):
+        out["sampled"] = True
     return {k: (dict(v) if isinstance(v, defaultdict) else v) for k, v in out.items()}
 
 
@@ -330,6 +352,25 @@ def people(d):
     return d["visits"] - sum(dc_by_country(d).values())
 
 
+def tally(periods, items):
+    """{key: [count in each period]}; `items(day)` yields (key, count) pairs."""
+    tot = defaultdict(lambda: [0] * len(periods))
+    for i, days in enumerate(periods):
+        for d in days:
+            for k, n in items(d):
+                tot[k][i] += n
+    return {k: v for k, v in tot.items() if any(v)}
+
+
+def vsum(vectors):
+    return [sum(x) for x in zip(*vectors)]
+
+
+def ranked(counts):
+    """(key, counts) pairs, most visits in the last 28 days first, then all tracked."""
+    return sorted(counts.items(), key=lambda kv: (-kv[1][1], -kv[1][3], kv[0]))
+
+
 def summed(days, field):
     tot = defaultdict(int)
     for d in days:
@@ -338,19 +379,61 @@ def summed(days, field):
     return tot
 
 
-def row(key, level, visits, country, region="", city="", network=""):
+def row(key, level, counts, country, region="", city="", network=""):
     """One countries.json row: a country, or a region, city or network under it.
     `key` is unique per row; the page nests rows by country and region."""
     return {"key": key, "level": level, "country": country, "region": region, "city": city,
-            "network": network, "visits": visits}
+            "network": network, **dict(zip(PERIODS, counts))}
 
 
-def top_and_other(items, n, other_label, size=lambda v: v):
-    """The first n (name, value) pairs, then the rest folded into one
-    (other_label, total) pair."""
+def top_and_other(items, n, other_label):
+    """The first n (name, counts) pairs, then the rest folded into one
+    (other_label, totals) pair."""
     items = list(items)
-    rest = sum(size(v) for _, v in items[n:])
-    return items[:n] + ([(other_label, rest)] if rest else [])
+    return items[:n] + ([(other_label, vsum(v for _, v in items[n:]))] if items[n:] else [])
+
+
+def country_rows(periods):
+    """countries.json rows from the days in each of PERIODS. Data-centre visits are left out."""
+    def countries(d):
+        dc = dc_by_country(d)
+        return [(c, n - dc.get(c, 0)) for c, n in d["countries"].items()]
+
+    def towns(d):
+        return [((c, reg, town), n) for c, regs in d.get("places", {}).items()
+                for reg, cities in regs.items() for town, n in cities.items()]
+
+    def networks(d):
+        return [((c, name), n) for c, nn in d.get("networks", {}).items()
+                for name, n in nn.items() if not is_data_centre(name)]
+
+    places, nets = defaultdict(lambda: defaultdict(dict)), defaultdict(dict)
+    for (c, reg, town), v in tally(periods, towns).items():
+        places[c][reg][town] = v
+    for (c, name), v in tally(periods, networks).items():
+        nets[c][name] = v
+
+    def no_detail(total, parts):   # visits on days whose detail was gone before it was collected
+        return [max(0, t - p) for t, p in zip(total, vsum(parts) or [0] * len(total))]
+
+    rows = []
+    ranking = ranked(tally(periods, countries))
+    for c, v in ranking[:TOP_N]:
+        rows.append(row(c, "country", v, c))
+        regions = {reg: vsum(cities.values()) for reg, cities in places[c].items()}
+        for reg, rv in top_and_other(ranked(regions), SUB_N, "Other regions"):
+            rows.append(row(f"{c}|r|{reg}", "region", rv, c, region=reg))
+            for town, tv in top_and_other(ranked(places[c].get(reg, {})), SUB_N, "Other cities"):
+                rows.append(row(f"{c}|r|{reg}|c|{town}", "city", tv, c, region=reg, city=town))
+        if any(gap := no_detail(v, regions.values())):
+            rows.append(row(f"{c}|r|{NO_DETAIL}", "region", gap, c, region=NO_DETAIL))
+        for name, nv in top_and_other(ranked(nets[c]), SUB_N, "Other networks"):
+            rows.append(row(f"{c}|n|{name}", "network", nv, c, network=name))
+        if any(gap := no_detail(v, nets[c].values())):
+            rows.append(row(f"{c}|n|{NO_DETAIL}", "network", gap, c, network=NO_DETAIL))
+    if ranking[TOP_N:]:
+        rows.append(row("other", "country", vsum(v for _, v in ranking[TOP_N:]), "Other countries"))
+    return rows
 
 
 def main():
@@ -378,8 +461,13 @@ def main():
     fresh = {}
     for k in range(args.days, 0, -1):
         day = today - dt.timedelta(days=k)
-        fresh[day.isoformat()] = fetch_day(token, zone, day)
-    if add_geo(fresh.values()):
+        d = fetch_day(token, zone, day)
+        if "sampled" in d and day.isoformat() in history:
+            print(f"note: {day} kept as saved (Cloudflare's answer was sampled)")
+            continue
+        fresh[day.isoformat()] = d
+    so_far = fetch_day(token, zone, today)   # the day so far: reported, never saved
+    if add_geo([*fresh.values(), so_far]):
         history.update(fresh)
     else:   # keep the geo detail already stored for these days
         for day, d in fresh.items():
@@ -413,6 +501,11 @@ def main():
         lo = (last - dt.timedelta(days=n - 1)).isoformat()
         return [history[d] for d in dates if d >= lo]
 
+    def period(n):   # today so far and the n - 1 days before it
+        lo = (today - dt.timedelta(days=n - 1)).isoformat()
+        return [history[d] for d in dates if d >= lo] + [so_far]
+
+    ever = [*history.values(), so_far]
     meta = [{"label": "Fetched (UTC)", "value": now.isoformat(timespec="seconds")},
             {"label": "Source", "value": f"Cloudflare zone analytics (request logs) for {HOST}"},
             {"label": "Tracked since", "value": dates[0]},
@@ -424,64 +517,34 @@ def main():
          "botPdfDownloads": h["botPdf"]} for d, h in sorted(history.items())]})
 
     titles = paper_titles()
-    all_p, p28, p7 = summed(history.values(), "papers"), summed(window(28), "papers"), summed(window(7), "papers")
-    bots_all = summed(history.values(), "botPapers")
+    all_p, bots_all = summed(ever, "papers"), summed(ever, "botPapers")
+    p1, p7, p28, p365 = (summed(period(n), "papers") for n in (1, 7, 28, 365))
+    today_meta = [{"label": "Today (UTC), up to the fetch", "value": today.isoformat()}]
     rows = [{"file": f.rsplit("/", 1)[-1], "paper": titles.get(f, f.rsplit("/", 1)[-1]),
-             "last7": p7.get(f, 0), "last28": p28.get(f, 0), "allTracked": n,
-             "botsAllTracked": bots_all.get(f, 0)} for f, n in all_p.items()]
+             "today": p1.get(f, 0), "last7": p7.get(f, 0), "last28": p28.get(f, 0),
+             "lastYear": p365.get(f, 0), "allTracked": n, "botsAllTracked": bots_all.get(f, 0)}
+            for f, n in all_p.items()]
     rows.sort(key=lambda r: (-r["last28"], -r["allTracked"], r["paper"]))
-    write_json(out / "papers.json", {"meta": meta, "rows": rows})
+    write_json(out / "papers.json", {"meta": today_meta + meta, "rows": rows})
 
-    lo = max((last - dt.timedelta(days=27)).isoformat(), dates[0])
-    w28 = window(28)
-    nets, places = defaultdict(lambda: defaultdict(int)), defaultdict(lambda: defaultdict(lambda: defaultdict(int)))
-    for d in w28:
-        for c, nn in d.get("networks", {}).items():
-            for name, n in nn.items():
-                if not is_data_centre(name):
-                    nets[c][name] += n
-        for c, regs in d.get("places", {}).items():
-            for reg, cities in regs.items():
-                for town, n in cities.items():
-                    places[c][reg][town] += n
-    crow = []
-    cnt, dcc = summed(w28, "countries"), summed([{"x": dc_by_country(d)} for d in w28], "x")
-    for c, n in sorted(((c, v - dcc.get(c, 0)) for c, v in cnt.items()), key=lambda kv: -kv[1])[:TOP_N]:
-        if n <= 0:
-            continue
-        crow.append(row(c, "country", n, c))
-        regs = sorted(places[c].items(), key=lambda kv: (-sum(kv[1].values()), kv[0]))
-        for reg, towns in top_and_other(regs, SUB_N, "Other regions", lambda v: sum(v.values())):
-            if isinstance(towns, int):
-                crow.append(row(f"{c}|r|{reg}", "region", towns, c, region=reg))
-                continue
-            crow.append(row(f"{c}|r|{reg}", "region", sum(towns.values()), c, region=reg))
-            for town, m in top_and_other(sorted(towns.items(), key=lambda kv: (-kv[1], kv[0])), SUB_N, "Other cities"):
-                crow.append(row(f"{c}|r|{reg}|c|{town}", "city", m, c, region=reg, city=town))
-        gap = n - sum(sum(t.values()) for t in places[c].values())
-        if gap > 0:   # visits on days whose detail was gone before it was collected
-            crow.append(row(f"{c}|r|{NO_DETAIL}", "region", gap, c, region=NO_DETAIL))
-        for name, m in top_and_other(sorted(nets[c].items(), key=lambda kv: (-kv[1], kv[0])), SUB_N, "Other networks"):
-            crow.append(row(f"{c}|n|{name}", "network", m, c, network=name))
-        gap = n - sum(nets[c].values())
-        if gap > 0:
-            crow.append(row(f"{c}|n|{NO_DETAIL}", "network", gap, c, network=NO_DETAIL))
+    w28 = period(28)
+    lo = max((today - dt.timedelta(days=27)).isoformat(), dates[0])
     located = sum(n for d in w28 for regs in d.get("places", {}).values()
                   for reg, t in regs.items() if reg != "Unknown" for n in t.values())
     first_geo = min((day for day in dates if history[day].get("places")), default="")
     write_json(out / "countries.json", {"meta": [
-        {"label": "Window (UTC)", "value": f"{lo} to {dates[-1]}"},
+        {"label": "Window (UTC)", "value": f"{lo} to {today}"},
         {"label": "Visits with region, city and network detail", "value": f"{located} of {sum(people(d) for d in w28)}"},
-        {"label": "Data-centre visits left out (28 days)", "value": str(sum(dcc.values()))},
+        {"label": "Data-centre visits left out (28 days)", "value": str(sum(d["visits"] - people(d) for d in w28))},
         {"label": "Detail since (UTC)", "value": first_geo},
         {"label": "IP geolocation", "value": "IP Geolocation by DB-IP (https://db-ip.com), Lite edition, CC BY 4.0"},
-    ] + meta, "rows": crow})
+    ] + today_meta + meta, "rows": country_rows([[so_far], w28, period(365), ever])})
 
     w7 = window(7)
     print(f"{len(dates)} days tracked ({dates[0]}..{dates[-1]}); last 7 days: "
           f"{sum(people(d) for d in w7)} visits (+{sum(d['visits'] - people(d) for d in w7)} from data centres, not counted), {sum(d['cv'] for d in w7)} CV opens, "
           f"{sum(d['pdf'] for d in w7)} PDF downloads (+{sum(d['botPdf'] for d in w7)} by flagged bots); "
-          f"{len(rows)} papers downloaded")
+          f"{len(rows)} papers downloaded; today so far: {people(so_far)} visits, {so_far['pdf']} PDF downloads")
 
 
 if __name__ == "__main__":
