@@ -9,11 +9,16 @@ as stale._
 Desk step `prompt-p-mxit64fk` (cli:9ca77daf). Both tables on https://claude.ai/artifact/8kmmuNGYc2Wx11GtWBixMi have the new columns
 (papers keep 7 days too). `fetch_web_analytics.py` writes `today`/`last28`/`lastYear`/`allTracked` per row; the scheduled task is unchanged.
 - **Provisional choices:** "cost counts" read as the counts in both tables; Year = last 365 days, not calendar year; Today = the UTC day
-  up to the last refresh (weekdays ~2:30pm), headed with its date once that day is over.
-- **Sampling fix (Evan's answer, 11 Dec, "Fix it now"):** a sampled Cloudflare answer is retried and never replaces a saved day.
+  up to the last refresh (Mon and Thu ~2:30pm; Desk decision `pw-stats-refresh-days`), headed with its date once that day is over.
+- **Sampling fix (Evan's answer, 11 Dec, "Fix it now"):** a Cloudflare answer that is sampled, or lower than the saved
+  day, is retried and never replaces it; a sampled Today is left out and shows a dash.
+- **History repaired** (`.analytics/history.json`, Mac mini): 17 Nov had been overwritten with 0 visits; restored from
+  `history.pre-dc.json` (7 visits, 4 after data centres). It is the only day that differed from that backup.
+- **Review** (Opus, adversarial): 7 findings, 7 fixed (the schedule itself is the Desk decision).
 - Recorded, not fixed: `DATA_CENTRE` misses names that don't start with the company ("Hangzhou Alibaba Advertising Co.,Ltd.",
   "Shenzhen Tencent Computer Systems Company Limited", "HUAWEI INTERNATIONAL"), so most of China's visits are probably automated.
-- Three replaced data files are still in the dashboard's asset store (delete was declined): `0f5a25f4…`, `78ee887c…`, `3d531195…`; nothing uses them.
+- Six replaced data files are still in the dashboard's asset store (an unattended delete is declined); nothing uses them:
+  `0f5a25f4…`, `78ee887c…`, `3d531195…`, `a9afaf6d…`, `f99c7b2d…`, `9d60cc3e…`.
 
 ## 2026-11-24 — Viewing stats: data-centre visits shown apart
 

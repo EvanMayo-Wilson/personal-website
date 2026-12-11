@@ -29,7 +29,7 @@ dashboard). The IPs are held in memory for the lookup and never written. The
 databases (~93 MB compressed) are downloaded once a month into GEO_CACHE,
 outside the repo and outside the backed-up .analytics folder. Cloudflare's free plan
 keeps per-request detail for about a month and samples it once it is a few
-weeks old (and now and then sooner: a sampled answer never replaces a saved day), so the weekday scheduled task re-fetches the last 8 days each run
+weeks old (and now and then sooner: see fetch_day), so the weekday scheduled task re-fetches the last 8 days each run
 and the history lives in .analytics/history.json (gitignored).
 
 Reads one macOS Keychain item (never stored in this public repo):
@@ -158,23 +158,55 @@ def is_bot(ua):
     return not ua or bool(BOT_UA.search(ua))
 
 
-def fetch_day(token, zone, day, tries=4):
-    """fetch_once(), asked again while Cloudflare answers from a sample: it sometimes
-    scales up 1 request in 10 or 100 even for a recent day, so 2 visits can come back
-    as 100 (4 Dec 2026). If every try is sampled, the day returned has "sampled": True."""
-    for k in range(tries):
-        out = fetch_once(token, zone, day)
-        if "sampled" not in out:
-            break
-        if k < tries - 1:
+# The fields of a day that come from each of the three queries.
+KINDS = {"photo": ("visits", "countries", "places", "networks", "_ips"), "cv": ("cv",),
+         "pdf": ("pdf", "botPdf", "papers", "botPapers")}
+
+
+def total(kind, d):
+    return {"photo": d["visits"], "cv": d["cv"], "pdf": d["pdf"] + d["botPdf"]}[kind]
+
+
+def fetch_day(token, zone, day, saved=None, tries=4):
+    """One UTC day's counts, checked for sampling. Cloudflare sometimes answers from a
+    1-in-10 or 1-in-100 sample even for a recent day, separately for each query: 2 visits
+    came back as 100 (4 Dec 2026), and 4 as none (17 Nov 2026, where the sample caught
+    nothing and so carried no sign of it). So an answer that is sampled, or lower than
+    the `saved` day, is asked for again, and if it stays that way the saved counts are
+    kept. With no reliable saved counts, the day's "sampled" lists the doubtful queries.
+    (After a BOT_UA change that should lower old counts, remove those days from
+    history.json before the run.)"""
+    unsure = set(saved.get("sampled", [])) if saved else set(KINDS)
+    solid = [k for k in KINDS if k not in unsure]
+    out, doubt = {}, list(KINDS)
+    for t in range(tries):
+        d, sampled = fetch_once(token, zone, day)
+        for kind in list(doubt):
+            ok = kind not in sampled and not (kind in solid and total(kind, d) < total(kind, saved))
+            if ok or t == 0:
+                out.update({f: d[f] for f in KINDS[kind] if f in d})
+            if ok:
+                doubt.remove(kind)
+        if not doubt:
+            return out
+        if t < tries - 1:
             time.sleep(2)
+    for kind in [k for k in doubt if k in solid]:
+        for f in KINDS[kind]:
+            out.pop(f, None)
+            if f in saved:
+                out[f] = saved[f]
+    print(f"note: {day}: Cloudflare's answer was sampled for " + ", ".join(
+        f"{k} ({'saved counts kept' if k in solid else 'an estimate'})" for k in doubt))
+    if flagged := [k for k in doubt if k not in solid]:
+        out["sampled"] = flagged
     return out
 
 
 def fetch_once(token, zone, day):
-    """One UTC day's counts, plus "_ips" {(country, ip): visits} for the geo
-    lookup, which add_geo() turns into counts and removes before anything is saved,
-    and "sampled": True if any count was scaled up from a sample."""
+    """(one UTC day's counts as Cloudflare gives them, the set of KINDS scaled up from
+    a sample). The counts have "_ips" {(country, ip): visits} for the geo lookup,
+    which add_geo() turns into counts and removes before anything is saved."""
     z = gql(token, GROUPS, {"z": zone, "s": iso(day), "e": iso(day + dt.timedelta(days=1))})
     out = {"visits": 0, "cv": 0, "pdf": 0, "botPdf": 0,
            "papers": defaultdict(int), "botPapers": defaultdict(int), "countries": defaultdict(int),
@@ -193,9 +225,8 @@ def fetch_once(token, zone, day):
                 if kind == "photo":
                     out["countries"][d["country"] or "Unknown"] += n
                     out["_ips"][(d["country"] or "Unknown", d["ip"])] += n
-    if any(g["avg"]["sampleInterval"] > 1 for kind in ("photo", "cv", "pdf") for g in z[kind]):
-        out["sampled"] = True
-    return {k: (dict(v) if isinstance(v, defaultdict) else v) for k, v in out.items()}
+    sampled = {kind for kind in KINDS if any(g["avg"]["sampleInterval"] > 1 for g in z[kind])}
+    return {k: (dict(v) if isinstance(v, defaultdict) else v) for k, v in out.items()}, sampled
 
 
 def ip_key(ip):
@@ -295,7 +326,9 @@ def add_geo(days):
             bad.unlink(missing_ok=True)
         ok = False
     for d in days:
-        pairs = d.pop("_ips", {})
+        if "_ips" not in d:   # saved counts kept: they have their geo detail already
+            continue
+        pairs = d.pop("_ips")
         if not ok:
             continue
         places, nets = {}, {}
@@ -461,18 +494,27 @@ def main():
     fresh = {}
     for k in range(args.days, 0, -1):
         day = today - dt.timedelta(days=k)
-        d = fetch_day(token, zone, day)
-        if "sampled" in d and day.isoformat() in history:
-            print(f"note: {day} kept as saved (Cloudflare's answer was sampled)")
-            continue
-        fresh[day.isoformat()] = d
-    so_far = fetch_day(token, zone, today)   # the day so far: reported, never saved
+        fresh[day.isoformat()] = fetch_day(token, zone, day, history.get(day.isoformat()))
+    # The day so far: reported, never saved, and left out where it is only an estimate.
+    none = {"visits": 0, "cv": 0, "pdf": 0, "botPdf": 0, "papers": {}, "botPapers": {}, "countries": {}}
+    try:
+        so_far = fetch_day(token, zone, today)
+    except (OSError, SystemExit) as e:
+        print(f"note: today's counts not fetched ({e})")
+        so_far = {**none, "sampled": list(KINDS)}
+    no_today = so_far.pop("sampled", [])
+    for kind in no_today:
+        for f in KINDS[kind]:
+            so_far.pop(f, None)
+            if f in none:
+                so_far[f] = none[f]
     if add_geo([*fresh.values(), so_far]):
         history.update(fresh)
     else:   # keep the geo detail already stored for these days
         for day, d in fresh.items():
-            history[day] = {**{k: v for k, v in history.get(day, {}).items()
-                               if k in ("places", "networks")}, **d}
+            old = history.get(day, {})
+            history[day] = {**({k: old[k] for k in ("places", "networks") if k in old}
+                               if old.get("countries") == d["countries"] else {}), **d}
     write_json(HISTORY, dict(sorted(history.items())))
     for k in range(args.geo_days, args.days, -1):   # per day: a kill costs nothing
         day = (today - dt.timedelta(days=k)).isoformat()
@@ -519,13 +561,16 @@ def main():
     titles = paper_titles()
     all_p, bots_all = summed(ever, "papers"), summed(ever, "botPapers")
     p1, p7, p28, p365 = (summed(period(n), "papers") for n in (1, 7, 28, 365))
-    today_meta = [{"label": "Today (UTC), up to the fetch", "value": today.isoformat()}]
+
+    def today_meta(kind):   # absent when there is no reliable count: the page then shows a dash
+        return [] if kind in no_today else [{"label": "Today (UTC), up to the fetch", "value": today.isoformat()}]
+
     rows = [{"file": f.rsplit("/", 1)[-1], "paper": titles.get(f, f.rsplit("/", 1)[-1]),
              "today": p1.get(f, 0), "last7": p7.get(f, 0), "last28": p28.get(f, 0),
              "lastYear": p365.get(f, 0), "allTracked": n, "botsAllTracked": bots_all.get(f, 0)}
             for f, n in all_p.items()]
     rows.sort(key=lambda r: (-r["last28"], -r["allTracked"], r["paper"]))
-    write_json(out / "papers.json", {"meta": today_meta + meta, "rows": rows})
+    write_json(out / "papers.json", {"meta": today_meta("pdf") + meta, "rows": rows})
 
     w28 = period(28)
     lo = max((today - dt.timedelta(days=27)).isoformat(), dates[0])
@@ -538,7 +583,7 @@ def main():
         {"label": "Data-centre visits left out (28 days)", "value": str(sum(d["visits"] - people(d) for d in w28))},
         {"label": "Detail since (UTC)", "value": first_geo},
         {"label": "IP geolocation", "value": "IP Geolocation by DB-IP (https://db-ip.com), Lite edition, CC BY 4.0"},
-    ] + today_meta + meta, "rows": country_rows([[so_far], w28, period(365), ever])})
+    ] + today_meta("photo") + meta, "rows": country_rows([[so_far], w28, period(365), ever])})
 
     w7 = window(7)
     print(f"{len(dates)} days tracked ({dates[0]}..{dates[-1]}); last 7 days: "
