@@ -22,11 +22,10 @@ Evan, 11 Dec ("exclude my traffic from these analyses"), project-manager session
 Desk step `prompt-p-mxit64fk` (cli:9ca77daf). Both tables on https://claude.ai/artifact/8kmmuNGYc2Wx11GtWBixMi have the new columns
 (papers keep 7 days too). `fetch_web_analytics.py` writes `today`/`last28`/`lastYear`/`allTracked` per row; the scheduled task is unchanged.
 - **Provisional choices:** "cost counts" read as the counts in both tables; Year = last 365 days, not calendar year; Today = the UTC day
-  up to the last refresh (Mon and Thu ~2:30pm; Desk decision `pw-stats-refresh-days`), headed with its date once that day is over.
+  up to the last refresh (daily ~2:30pm), headed with its date once that day is over.
 - **Sampling fix (Evan's answer, 11 Dec, "Fix it now"):** a Cloudflare answer that is sampled, or lower than the saved
   day, is retried and never replaces it; a sampled Today is left out and shows a dash.
-- **Open:** Evan asked for a daily refresh (11 Dec: "Refresh the website viewing stats daily"). Changing the scheduled task needs a
-  desktop-app session: Desk step `pw-stats-refresh-days` has the brief.
+- **Done (11 Dec):** the task now runs daily (cron `30 14 * * *`). The stats moved to the Website stats tab of the Project Desk on 11 Dec; the old pinned dashboard is no longer updated.
 - **History repaired** (`.analytics/history.json`, Mac mini): 17 Nov had been overwritten with 0 visits; restored from
   `history.pre-dc.json` (7 visits, 4 after data centres). It is the only day that differed from that backup.
 - **Review** (Opus, adversarial): 7 findings, 7 fixed (the schedule itself is the Desk decision).
