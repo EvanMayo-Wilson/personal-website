@@ -22,7 +22,15 @@ browsers, so the counts are built to resist that:
               a bot or script (BOT_UA) are counted apart; bots posing as
               browsers can't be told apart, so treat these as an upper bound.
 
-No IP address or user agent is stored, only counts. Regions, cities and
+Evan's own traffic (Evan, 2026-12-11: "exclude my traffic from these analyses") is
+left out of all three: what arrives from his home network's address, which is where this Mac and
+its weekly link checker are (that checker alone was 85-91 "downloads" on 30 Nov, 3 Dec
+and 10 Dec 2026). See own_network(). Counted only as ownVisits / ownCv / ownPdf in
+history.json. His phone off wi-fi, his office, the VPN and iCloud Private Relay can't be
+told from other people there, so they still count.
+
+No IP address or user agent is stored, only counts (and, in .analytics/own_network.json,
+a salted hash of his own network's address). Regions, cities and
 networks come from looking up each visit's IP address, on this Mac, in DB-IP's
 free "Lite" databases (CC BY 4.0, https://db-ip.com; attribution is shown on the
 dashboard). The IPs are held in memory for the lookup and never written. The
@@ -61,6 +69,7 @@ import argparse
 import csv
 import datetime as dt
 import gzip
+import hashlib
 import json
 import os
 import re
@@ -80,6 +89,7 @@ ZONE = "evanmayo-wilson.org"
 API = "https://api.cloudflare.com/client/v4"
 ROOT = Path(__file__).resolve().parent
 HISTORY = ROOT / ".analytics" / "history.json"
+OWN = ROOT / ".analytics" / "own_network.json"   # {"isp", "salt", "seen": {hash: [first, last day]}}
 TOP_N = 20
 PERIODS = ("today", "last28", "lastYear", "allTracked")   # count columns of countries.json
 SUB_N = 10   # regions / cities / networks listed under one parent before "Other"
@@ -88,8 +98,8 @@ GEO_CACHE = Path.home() / "Library" / "Caches" / "evanmayo-wilson-analytics"
 GEO_URL = "https://download.db-ip.com/free/dbip-{kind}-lite-{month}.csv.gz"
 
 # Networks (DB-IP organisation names) that are data centres, not people: cloud and
-# web hosts. Anchored whole-name matches, so "Google Fiber Inc." (a home ISP) is
-# not caught by "Google LLC". Fastly, Cloudflare and Akamai Technologies are
+# web hosts. Anchored whole-name matches, so a home internet provider whose
+# name starts like a listed company's is not caught. Fastly, Cloudflare and Akamai Technologies are
 # deliberately absent (iCloud Private Relay egress). To add a network, add a
 # pattern here and run with --regeo-days 31 to redo the stored days.
 DATA_CENTRE = re.compile(
@@ -110,16 +120,16 @@ BOT_UA = re.compile(
     r"censys|firstpage|python|curl|wget|httpclient|okhttp|go-http|java/|libwww|"
     r"axios|node-fetch|headless|phantom|lighthouse|semrush|ahrefs|bytespider|"
     r"petalbot|yandex|baidu|facebookexternalhit|perplexity|gptbot|chatgpt|"
-    r"claude|anthropic|ccbot|googleother|dataprovider|zgrab|masscan|nmap|"
+    r"claude|anthropic|ccbot|googleother|dataprovider|zgrab|masscan|nmap|msh-pdfmin|"
     r"^mozilla/5\.0$|^mozilla/5\.0 \(compatible\)$", re.I)
 
 _F = 'datetime_geq: $s, datetime_lt: $e, clientRequestHTTPHost: "%s"' % HOST
-_D = "count avg { sampleInterval } dimensions { path: clientRequestPath ua: userAgent country: clientCountryName }"
-_DP = _D[:-2] + " ip: clientIP }"   # photo loads only: the IP is looked up, never stored
+# The IP is looked up (photo loads) and compared with Evan's own network, never stored.
+_D = "count avg { sampleInterval } dimensions { path: clientRequestPath ua: userAgent country: clientCountryName ip: clientIP }"
 GROUPS = f"""
 query($z: String!, $s: Time!, $e: Time!) {{ viewer {{ zones(filter: {{zoneTag: $z}}) {{
   photo: httpRequestsAdaptiveGroups(limit: 10000, filter: {{{_F},
-      clientRequestPath_like: "/images/Square_Headshot%", edgeResponseStatus_in: [200, 304]}}) {{ {_DP} }}
+      clientRequestPath_like: "/images/Square_Headshot%", edgeResponseStatus_in: [200, 304]}}) {{ {_D} }}
   cv: httpRequestsAdaptiveGroups(limit: 10000, filter: {{{_F},
       clientRequestPath_in: ["/cv/", "/cv/index.html"], edgeResponseStatus_in: [200, 304]}}) {{ {_D} }}
   pdf: httpRequestsAdaptiveGroups(limit: 10000, filter: {{{_F},
@@ -159,12 +169,60 @@ def is_bot(ua):
 
 
 # The fields of a day that come from each of the three queries.
-KINDS = {"photo": ("visits", "countries", "places", "networks", "_ips"), "cv": ("cv",),
-         "pdf": ("pdf", "botPdf", "papers", "botPapers")}
+KINDS = {"photo": ("visits", "ownVisits", "countries", "places", "networks", "ownBy", "_ips"), "cv": ("cv", "ownCv"),
+         "pdf": ("pdf", "botPdf", "ownPdf", "papers", "botPapers")}
+OWN_FIELD = {"photo": "ownVisits", "cv": "ownCv", "pdf": "ownPdf"}
 
 
 def total(kind, d):
-    return {"photo": d["visits"], "cv": d["cv"], "pdf": d["pdf"] + d["botPdf"]}[kind]
+    """Everything the query counted, own traffic included, so that a day saved before own
+    traffic was left out (it has no own* field) compares equal with the same day re-fetched."""
+    return {"photo": d["visits"], "cv": d["cv"], "pdf": d["pdf"] + d["botPdf"]}[kind] + d.get(OWN_FIELD[kind], 0)
+
+
+_own = {"salt": "", "seen": {}}   # filled by own_network()
+
+
+def net_hash(ip, salt):
+    """Salted hash of an address's network: the whole IPv4 address, or an IPv6 /64."""
+    v, n = ip_key(ip) or (0, 0)
+    return hashlib.sha256(f"{salt}|{v}|{n if v != 6 else n >> 64}".encode()).hexdigest()[:24]
+
+
+def is_own(ip):
+    return bool(_own["seen"]) and net_hash(ip, _own["salt"]) in _own["seen"]
+
+
+def own_network():
+    """Load the remembered home network(s) into _own, adding the one this Mac is on now.
+    The current address counts only when its provider is the "isp" named in the file: on
+    the VPN or away from home this Mac has an address it shares with other people. With
+    no file nothing is left out; if the check fails, the remembered networks still are."""
+    if not OWN.exists():
+        print("note: no own_network.json, so Evan's own traffic is counted")
+        return
+    cfg = json.loads(OWN.read_text())
+    _own.update(salt=cfg["salt"], seen=cfg["seen"])
+    ips = []
+    for v in ("-4", "-6"):
+        r = subprocess.run(["curl", v, "-s", "-m", "20", "-A", "website-stats/1.0", f"https://{HOST}/cdn-cgi/trace"],
+                           capture_output=True, text=True)
+        if (m := re.search(r"^ip=(\S+)$", r.stdout, re.M)) and ip_key(m[1]):
+            ips.append(m[1])
+    try:
+        asn = lookup(geo_db("asn"), ips) if ips else {}
+    except (OSError, EOFError, zlib.error, ValueError, csv.Error) as e:
+        print(f"note: own network not re-checked ({type(e).__name__})")
+        return
+    home = [ip for ip in ips if ip in asn and asn[ip][3] == cfg["isp"]]
+    if not home:
+        print("note: this Mac is not on the home network now; using the remembered one")
+        return
+    day = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    for ip in home:
+        k = net_hash(ip, cfg["salt"])
+        cfg["seen"][k] = [cfg["seen"].get(k, [day])[0], day]
+    write_json(OWN, cfg)
 
 
 def fetch_day(token, zone, day, saved=None, tries=4):
@@ -174,15 +232,20 @@ def fetch_day(token, zone, day, saved=None, tries=4):
     nothing and so carried no sign of it). So an answer that is sampled, or lower than
     the `saved` day, is asked for again, and if it stays that way the saved counts are
     kept. With no reliable saved counts, the day's "sampled" lists the doubtful queries.
-    (After a BOT_UA change that should lower old counts, remove those days from
-    history.json before the run.)"""
+    (total() counts people, bots and own traffic together for PDFs, so a BOT_UA change
+    needs only a re-fetch there; for visits and CV opens, which drop bots, remove those
+    days from history.json before the run.)"""
     unsure = set(saved.get("sampled", [])) if saved else set(KINDS)
     solid = [k for k in KINDS if k not in unsure]
     out, doubt = {}, list(KINDS)
     for t in range(tries):
         d, sampled = fetch_once(token, zone, day)
         for kind in list(doubt):
-            ok = kind not in sampled and not (kind in solid and total(kind, d) < total(kind, saved))
+            # Fewer of Evan's own than saved: his address then is not recognised now, and
+            # total() would not show it, so his traffic would come back as other people's.
+            own = OWN_FIELD[kind]
+            ok = kind not in sampled and not (kind in solid and (
+                total(kind, d) < total(kind, saved) or d.get(own, 0) < saved.get(own, 0)))
             if ok or t == 0:
                 out.update({f: d[f] for f in KINDS[kind] if f in d})
             if ok:
@@ -208,7 +271,7 @@ def fetch_once(token, zone, day):
     a sample). The counts have "_ips" {(country, ip): visits} for the geo lookup,
     which add_geo() turns into counts and removes before anything is saved."""
     z = gql(token, GROUPS, {"z": zone, "s": iso(day), "e": iso(day + dt.timedelta(days=1))})
-    out = {"visits": 0, "cv": 0, "pdf": 0, "botPdf": 0,
+    out = {"visits": 0, "cv": 0, "pdf": 0, "botPdf": 0, "ownVisits": 0, "ownCv": 0, "ownPdf": 0,
            "papers": defaultdict(int), "botPapers": defaultdict(int), "countries": defaultdict(int),
            "_ips": defaultdict(int)}
     for kind in ("photo", "cv", "pdf"):
@@ -217,7 +280,9 @@ def fetch_once(token, zone, day):
         for g in z[kind]:
             n, d = g["count"], g["dimensions"]
             bot = is_bot(d["ua"])
-            if kind == "pdf":
+            if is_own(d["ip"]) and (kind == "pdf" or not bot):
+                out[OWN_FIELD[kind]] += n
+            elif kind == "pdf":
                 out["botPdf" if bot else "pdf"] += n
                 (out["botPapers"] if bot else out["papers"])[d["path"]] += n
             elif not bot:
@@ -487,6 +552,7 @@ def main():
     if not zones:
         sys.exit(f"Token cannot see zone {ZONE} - it needs Zone Read and Zone Analytics Read on it.")
     zone = zones[0]["id"]
+    own_network()
 
     now = dt.datetime.now(dt.timezone.utc)
     today = now.date()
@@ -589,7 +655,8 @@ def main():
     print(f"{len(dates)} days tracked ({dates[0]}..{dates[-1]}); last 7 days: "
           f"{sum(people(d) for d in w7)} visits (+{sum(d['visits'] - people(d) for d in w7)} from data centres, not counted), {sum(d['cv'] for d in w7)} CV opens, "
           f"{sum(d['pdf'] for d in w7)} PDF downloads (+{sum(d['botPdf'] for d in w7)} by flagged bots); "
-          f"{len(rows)} papers downloaded; today so far: {people(so_far)} visits, {so_far['pdf']} PDF downloads")
+          f"own traffic left out: {sum(d.get('ownVisits', 0) for d in w7)} visits, {sum(d.get('ownCv', 0) for d in w7)} CV opens, "
+          f"{sum(d.get('ownPdf', 0) for d in w7)} PDFs; {len(rows)} papers downloaded; today so far: {people(so_far)} visits, {so_far['pdf']} PDF downloads")
 
 
 if __name__ == "__main__":

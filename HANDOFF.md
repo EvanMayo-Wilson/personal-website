@@ -4,6 +4,19 @@ _Point-in-time snapshot for picking up mid-project. The durable, always-current
 reference is `CLAUDE.md`; if the two disagree, trust `CLAUDE.md` and treat this
 as stale._
 
+## 2026-12-11 — Viewing stats: Evan's own traffic left out
+
+Evan, 11 Dec ("exclude my traffic from these analyses"), project-manager session "who is behind the paper-download spikes". How it works: `CLAUDE.md`, "Evan's own traffic".
+- **Finding:** the ~100-download days (30 Nov, 3 and 10 Dec) were the CV project's link checker (`link_check.py`, run by the Thursday
+  `publication-record-weekly` task) opening every hosted PDF as Safari: 85-91 of each day's 105-119. 4 Dec was mostly one scraper; 7 Dec, `msh-pdfmin/1`.
+- **History corrected** (copy from before: `.analytics/history.pre-own.json`): 22 Nov-10 Dec by network address; visits of 2-20 Nov by network
+  name (29 visits, `ownBy`), an inference: every visit from that provider that could be checked later was his. CV opens and downloads before
+  22 Nov could not be checked (Cloudflare's detail is sampled by then), nor the
+  downloads of 1 and 5 Dec (still sampled after 10 tries; the 5 Dec one is retried by each run until 13 Dec).
+- **Review** (Opus, adversarial): 8 findings. Fixed: a re-fetch that no longer recognises his address keeps the saved day (`fetch_day`); comparisons start
+  at 22 Nov. Not built: remembered addresses never expire.
+- `link_check.py` now names itself when it opens this site's files, so it counts as a bot from any network.
+
 ## 2026-12-11 — Viewing stats: Today / 28 days / Year / All time columns
 
 Desk step `prompt-p-mxit64fk` (cli:9ca77daf). Both tables on https://claude.ai/artifact/8kmmuNGYc2Wx11GtWBixMi have the new columns
