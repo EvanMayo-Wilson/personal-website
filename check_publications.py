@@ -18,14 +18,8 @@ What is checked
   online:  PMID exists and is this paper (title match); title, journal (NLM
            abbreviation), volume, issue, pages and author list agree with
            PubMed; title-link DOI agrees with PubMed; DOI-only entries that
-           PubMed has since indexed (missing PMID).
-
-Not checked here: group-author names (removed before the author comparison);
-authors of entries whose PubMed record lists only a corporate author; entries
-with no PMID (preprints, OSF items, chapters) against Crossref or DataCite;
-punctuation and hyphens in titles (compared without them); bracket links
-(protocols, data, preprints). The CV project's drift_check.py covers these,
-comparing this list with the CV and with PubMed, Crossref and DataCite.
+           PubMed has since indexed (missing PMID); Crossref volume/issue/pages
+           for DOI-only entries.
 
 Deliberate deviations from PubMed (compound surnames, a PubMed record that
 misspells a name, titles kept in the publisher's form) live in
