@@ -283,6 +283,7 @@ online and proposes changes; it never edits the site itself.
     something to build into an unattended public pipeline, even though a
     real browser passes it invisibly. Articles whose only free copy sits
     behind one of these are correctly left without a button.
+  - **Free at the publisher → the publisher's PDF** (Evan, 2026-12-20: publishers should see the interest in his papers). Every paper Unpaywall lists as free on the publisher's own site (gold, hybrid or bronze) has a `content/pdf-overrides.json` entry with the publisher's PDF, even when `docs/papers/` holds a copy; `docs/papers/` and repository copies are only for papers the publisher does not give away. A run of `generate_pub_stats.py` prints a `NOTE` line for a hosted copy whose published version is free at the publisher (the daily Action's log is not read, so read it when you run the script after adding a paper; an accepted manuscript on the publisher's site does not count). Campbell Systematic Reviews DOIs (10.4073) now resolve to SAGE, not Wiley. Most publisher PDFs are bot-walled, so a script cannot verify them, and Evan's Chrome routes publisher sites through the UNC library proxy, so it cannot show public access either: check a new one in a browser that is off the proxy. The Download button only ever saves citations (RIS, BibTeX, EndNote, CSL-JSON, text), never PDFs.
   - **`content/pdf-overrides.json`** (Evan, 2026-11-29) decides a record's button ahead of every step, `docs/papers/` included: `{"pmid:N" or "doi:x": {"pdf": url or null, "why": ...}}`; null = no button. Used where the resolver picked a wrong or partial copy (another review, a summary, a preprint when the published OA version exists). Check every button with cv-and-biosketch `link_check.py check RUN --source web --match "<title>"` (stage new `docs/papers/` files first; rerun after the push for the live check).
   - **`docs/papers/`** holds PDFs Evan has personally confirmed are free to
     redistribute (mostly for articles stuck behind the bot walls above, with
@@ -290,7 +291,8 @@ online and proposes changes; it never edits the site itself.
     `doi_slug()`) and picked up automatically by `generate_pub_stats.py` on
     its next run. Only ever used to fill a genuine gap - an article that
     already resolves a real PDF through the normal chain keeps linking to
-    that original source instead. As a same-origin file, its suggested
+    that original source instead, and one free at the publisher links the
+    publisher (override, above; since 2026-12-20). As a same-origin file, its suggested
     download filename is fully honored by every browser, unlike the
     cross-origin publisher links above.
     - **Source of these files**: Evan's personal EndNote library at

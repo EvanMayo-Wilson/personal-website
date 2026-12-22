@@ -67,7 +67,16 @@ plain 200 rather than an error. A resolved PDF identical to the article's
 own title-link URL is dropped entirely (a "PDF" button that lands exactly
 where the title already does is worse than no button).
 
-Locally-hosted papers (docs/papers/): checked first, ahead of every live
+Per-record decisions in content/pdf-overrides.json come before everything,
+local copies included. Since 2026-12-20 (Evan: publishers should see the
+interest in his papers) every paper that is free at the publisher links the
+publisher's own PDF through an override there, even where a copy is hosted
+in docs/papers/; a hosted copy that turns out to be free at the publisher is
+reported as a NOTE line by each run, to be given an override once a person
+has checked the publisher's link (most publishers' PDFs are behind bot walls
+a script cannot pass, see below).
+
+Locally-hosted papers (docs/papers/): checked next, ahead of every live
 lookup above, via local_paper(). Evan supplied these PDFs directly (from his
 own EndNote library) for articles he's personally confirmed are free to
 redistribute - mostly ones with no scriptable-accessible copy anywhere else
@@ -454,6 +463,25 @@ def pmid_to_doi(pmids):
     return out
 
 
+def publisher_oa_pdf(doi):
+    """The publisher's own free copy of the published version of this DOI per
+    Unpaywall (host_type "publisher", version "publishedVersion": gold, hybrid
+    or bronze; an accepted manuscript on the publisher's site does not count,
+    since the hosted copy is the version of record), as its PDF URL or else its page
+    URL; "" if the publisher has no free copy or Unpaywall can't be reached.
+    Not verified: used only to flag a hosted copy for a person to look at."""
+    url = "https://api.unpaywall.org/v2/" + urllib.parse.quote(doi, safe="") + \
+          "?email=" + urllib.parse.quote(EMAIL)
+    try:
+        data = http_json(url)
+    except (urllib.error.URLError, ValueError):
+        return ""
+    for loc in (data or {}).get("oa_locations") or []:
+        if loc and loc.get("host_type") == "publisher" and loc.get("version") == "publishedVersion":
+            return loc.get("url_for_pdf") or loc.get("url") or ""
+    return ""
+
+
 def resolve_pdf(doi, title_url, preprint_url=""):
     """
     Best real full text for this DOI: (url, ext) with ext "pdf" or "docx", or
@@ -616,6 +644,7 @@ def main():
     print("Resolving PDF links...")
     pdfs = {}   # id -> (url, ext) - ext "docx" only ever from a preprint fallback
     local_count = 0
+    free_at_publisher = []  # (id, publisher url): hosted here, but free at the publisher
     overrides = {k: v for k, v in json.loads(PDF_OVERRIDES.read_text(encoding="utf-8")).items()
                  if not k.startswith("_")} if PDF_OVERRIDES.exists() else {}
     for i, (id_, v) in enumerate(items.items(), 1):
@@ -630,6 +659,10 @@ def main():
         if local:
             pdfs[id_] = (local, local_ext)
             local_count += 1
+            free_at = publisher_oa_pdf(doi)
+            if free_at:
+                free_at_publisher.append((id_, free_at))
+            time.sleep(GAP / 1000)
             continue
 
         if not doi:
@@ -659,6 +692,13 @@ def main():
         extras.append(f"{local_count} locally-hosted (see docs/papers/)")
     print(f"  found {len(pdfs)}/{len(items)} real full-text links"
           + (f" ({', '.join(extras)})" if extras else ""))
+    for id_, url in free_at_publisher:
+        # Evan, 2026-12-20: a paper free at the publisher links the publisher's
+        # PDF, so publishers see the reads. Not switched automatically: most
+        # publisher PDFs sit behind a bot wall a script cannot verify, so the
+        # switch is a content/pdf-overrides.json entry a person has checked.
+        print(f"  NOTE {id_}: hosted in docs/papers/ but free at the publisher ({url});"
+              " add a content/pdf-overrides.json entry for the publisher's PDF")
 
     # Every item gets a record, even an empty one - the client relies on
     # "this id is present at all" to mean "already checked, don't bother

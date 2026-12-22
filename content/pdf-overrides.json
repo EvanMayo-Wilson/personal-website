@@ -17,7 +17,283 @@
   "why": "NASEM 2024 COVID-19 vaccine evidence review: the only hosted copy was the 5-page report highlights; no redistributable full text (NAP terms). No button. Evan, 2026-11-29."
  },
  "pmid:42960168": {
-  "pdf": "https://europepmc.org/api/getPdf?pmcid=PMC13718441",
-  "why": "Das 2026 JAMIA Open: published OA version (CC BY-NC) instead of the medRxiv preprint. Evan, 2026-11-29."
+  "pdf": "https://academic.oup.com/jamiaopen/article-pdf/9/5/ooag197/72590173/ooag197.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by-nc): the publisher's PDF instead of a repository or preprint copy, so publishers see the reads (Evan's request, 2026-12-20). Replaces: Das 2026 JAMIA Open: published OA version (CC BY-NC) instead of the medRxiv preprint. Evan, 2026-11-29."
+ },
+ "pmid:43045732": {
+  "pdf": "https://www.nature.com/articles/s41746-026-03045-y_reference.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.1001/jamanetworkopen.2026.49995": {
+  "pdf": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2858309/ninan_2026_oi_261322_1797009880.61987.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of a repository or preprint copy, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:42612062": {
+  "pdf": "https://ai.jmir.org/2026/1/e104210/PDF",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:43110137": {
+  "pdf": "https://www.jclinepi.com/article/S0895-4356(26)00475-0/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of no button, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:42557573": {
+  "pdf": "https://link.springer.com/content/pdf/10.1186/s41073-026-00223-0.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:41802580": {
+  "pdf": "https://www.jclinepi.com/article/S0895-4356(26)00093-4/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.1186/s12916-026-05296-8": {
+  "pdf": "https://link.springer.com/content/pdf/10.1186/s12916-026-05296-8.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by-nc-nd): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:41723462": {
+  "pdf": "https://link.springer.com/content/pdf/10.1186/s12916-026-04709-y.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by-nc-nd): the publisher's PDF instead of a repository or preprint copy, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:41573527": {
+  "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cesm.70066",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of a repository or preprint copy, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:40228826": {
+  "pdf": "https://www.bmj.com/content/bmj/389/bmj.r494.full.pdf",
+  "why": "Free at the publisher (Unpaywall bronze, no licence stated): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.1177/25152459251375445": {
+  "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/25152459251375445",
+  "why": "Free at the publisher (Unpaywall gold, cc-by-nc): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:40780848": {
+  "pdf": "https://www.bmj.com/content/bmj/390/bmj-2024-083405.full.pdf",
+  "why": "Free at the publisher (Unpaywall bronze, no licence stated): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:40021657": {
+  "pdf": "https://www.nature.com/articles/s41597-025-04629-1.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:38190185": {
+  "pdf": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2813519/vorland_2024_oi_231480_1703110852.39971.pdf",
+  "why": "Free at the publisher (Unpaywall gold, no licence stated): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:38849061": {
+  "pdf": "https://www.jclinepi.com/article/S089543562400177X/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of a repository or preprint copy, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:38978063": {
+  "pdf": "https://link.springer.com/content/pdf/10.1186/s12955-024-02256-9.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of a repository or preprint copy, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.1177/25152459221149735": {
+  "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/25152459221149735",
+  "why": "Free at the publisher (Unpaywall gold, cc-by-nc): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:36756061": {
+  "pdf": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.221093",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:37094878": {
+  "pdf": "https://www.bmj.com/content/bmj/381/bmj-2022-073725.full.pdf",
+  "why": "Free at the publisher (Unpaywall bronze, no licence stated): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:37100738": {
+  "pdf": "https://www.jclinepi.com/article/S0895435623000902/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by-nc-nd): the publisher's PDF instead of a repository or preprint copy, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:37984978": {
+  "pdf": "https://www.bmj.com/content/bmj/383/bmj-2023-076754.full.pdf",
+  "why": "Free at the publisher (Unpaywall bronze, no licence stated): the publisher's PDF instead of a repository or preprint copy, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:34678079": {
+  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/10408398.2021.1985427",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:38051535": {
+  "pdf": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2812568/kahan_2023_cs_230008_1701192493.64075.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of a repository or preprint copy, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:34742790": {
+  "pdf": "https://www.jclinepi.com/article/S0895-4356(21)00349-8/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:34742789": {
+  "pdf": "https://www.jclinepi.com/article/S0895435621003486/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:34742788": {
+  "pdf": "https://www.jclinepi.com/article/S0895435621003474/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:36065832": {
+  "pdf": "https://academic.oup.com/epirev/advance-article-pdf/doi/10.1093/epirev/mxac005/46214015/mxac005.pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by-nc): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:36511921": {
+  "pdf": "https://jamanetwork.com/journals/jama/articlepdf/2799401/jama_butcher_2022_sc_220005_1670262078.21329.pdf",
+  "why": "Free at the publisher (Unpaywall bronze, no licence stated): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:34193496": {
+  "pdf": "https://bmjopen.bmj.com/content/bmjopen/11/6/e047785.full.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by-nc): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:33782057": {
+  "pdf": "https://www.bmj.com/content/bmj/372/bmj.n71.full.pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:33789826": {
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S1743919121000406/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:33789819": {
+  "pdf": "https://www.jclinepi.com/article/S0895435621000731/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of a repository or preprint copy, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:33781993": {
+  "pdf": "https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of a repository or preprint copy, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:31657841": {
+  "pdf": "https://jamanetwork.com/journals/jamainternalmedicine/articlepdf/2753423/jamainternal_keyes_2019_ld_190050.pdf",
+  "why": "Free at the publisher (Unpaywall bronze, no licence stated): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:33334836": {
+  "pdf": "https://bmjopen.bmj.com/content/bmjopen/10/12/e040478.full.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by-nc): the publisher's PDF instead of a repository or preprint copy, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:31055176": {
+  "pdf": "https://www.jclinepi.com/article/S0895435618311090/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by-nc-nd): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:31055175": {
+  "pdf": "https://www.jclinepi.com/article/S0895435618311077/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by-nc-nd): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:29057573": {
+  "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jrsm.1277",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:29345484": {
+  "pdf": "https://psycnet.apa.org/fulltext/2018-00750-002.pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, other-oa): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:28842290": {
+  "pdf": "https://www.jclinepi.com/article/S0895435617307217/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by-nc-nd): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:28529187": {
+  "pdf": "https://www.jclinepi.com/article/S089543561730121X/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by-nc-nd): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:28282701": {
+  "pdf": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008524.pub3/pdf/full",
+  "why": "Free at the publisher (Unpaywall bronze, no licence stated): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:26360072": {
+  "pdf": "https://www.thelancet.com/article/S2215036615000905/pdf",
+  "why": "Free at the publisher (Unpaywall bronze, no licence stated): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:26407814": {
+  "pdf": "https://www.bmj.com/content/bmj/351/bmj.h4169.full.pdf",
+  "why": "Free at the publisher (Unpaywall bronze, no licence stated): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:25833867": {
+  "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/95BEF17E32C066256A17D70DA0EB8EBC/S0007125000278690a.pdf/div-class-title-interventions-to-improve-the-experience-of-caring-for-people-with-severe-mental-illness-systematic-review-and-meta-analysis-div.pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by-nc-nd): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:26035473": {
+  "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jrsm.1130",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:26361000": {
+  "pdf": "https://www.thelancet.com/article/S2215036614703293/pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:24948745": {
+  "pdf": "https://bmjopen.bmj.com/content/bmjopen/4/6/e004647.full.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by-nc): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.1177/1049731513512374": {
+  "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/1049731513512374",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.4073/csr.2014.3": {
+  "pdf": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2014.3",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:25076832": {
+  "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/1049731513498118",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:24021509": {
+  "pdf": "https://www.psychiatrist.com/read-pdf/1219",
+  "why": "Free at the publisher (Unpaywall bronze, no licence stated): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:23796394": {
+  "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/add.12249",
+  "why": "Free at the publisher (Unpaywall bronze, no licence stated): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.4073/csr.2013.12": {
+  "pdf": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2013.12",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:23335473": {
+  "pdf": "https://www.bmj.com/content/bmj/346/bmj.f185.full.pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by-nc): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.4073/csr.2012.11": {
+  "pdf": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2012.11",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.1016/s0140-6736(13)60370-0": {
+  "pdf": "https://www.thelancet.com/article/S0140673613603700/pdf",
+  "why": "Free at the publisher (Unpaywall bronze, no licence stated): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:21868478": {
+  "pdf": "https://www.bmj.com/content/bmj/343/bmj.d5094.full.pdf",
+  "why": "Free at the publisher (Unpaywall hybrid, cc-by-nc): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.1111/j.1756-5391.2011.01129.x": {
+  "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1756-5391.2011.01129.x",
+  "why": "Free at the publisher (Unpaywall bronze, no licence stated): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:22209829": {
+  "pdf": "https://www.jmir.org/2011/4/e126/PDF",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of the copy hosted on this site, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.4073/csr.2008.5": {
+  "pdf": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.5",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of no button, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.4073/csr.2008.6": {
+  "pdf": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.6",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of no button, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.4073/csr.2008.3": {
+  "pdf": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.3",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of no button, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.4073/csr.2008.2": {
+  "pdf": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.2",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of no button, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.4073/csr.2008.1": {
+  "pdf": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.1",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of no button, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "doi:10.4073/csr.2008.4": {
+  "pdf": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.4",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): the publisher's PDF instead of no button, so publishers see the reads (Evan's request, 2026-12-20)."
+ },
+ "pmid:24622676": {
+  "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0089257&type=printable",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): kept on the publisher's PDF, which the daily resolver drops for a repository copy whenever the publisher's bot wall answers its script (Evan's request, 2026-12-20)."
+ },
+ "pmid:30026961": {
+  "pdf": "https://link.springer.com/content/pdf/10.1186/s40814-018-0284-6.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): kept on the publisher's PDF, which the daily resolver drops for a repository copy whenever the publisher's bot wall answers its script (Evan's request, 2026-12-20)."
+ },
+ "pmid:38902776": {
+  "pdf": "https://link.springer.com/content/pdf/10.1186/s13063-024-08239-x.pdf",
+  "why": "Free at the publisher (Unpaywall gold, cc-by): kept on the publisher's PDF, which the daily resolver drops for a repository copy whenever the publisher's bot wall answers its script (Evan's request, 2026-12-20)."
  }
 }

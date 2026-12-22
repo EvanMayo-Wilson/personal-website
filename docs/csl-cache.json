@@ -145400,5 +145400,4231 @@
 ]
 ]
 }
+},
+"doi:10.1037/0000409-045": {
+"indexed": {
+"date-parts": [
+[
+2026,
+11,
+15
+]
+],
+"date-time": "2026-11-15T22:08:14Z",
+"timestamp": 1794780494047,
+"version": "4.9.1"
+},
+"publisher-location": "Washington",
+"reference-count": 0,
+"publisher": "American Psychological Association",
+"isbn-type": [
+{
+"value": "1433844087",
+"type": "print"
+},
+{
+"value": "1433844095",
+"type": "print"
+},
+{
+"value": "9781433844089",
+"type": "print"
+},
+{
+"value": "9781433844096",
+"type": "print"
+}
+],
+"content-domain": {
+"domain": [],
+"crossmark-restriction": false
+},
+"published-print": {
+"date-parts": [
+[
+2024
+]
+]
+},
+"DOI": "10.1037/0000409-045",
+"type": "book-chapter",
+"created": {
+"date-parts": [
+[
+2024,
+7,
+1
+]
+],
+"date-time": "2024-07-01T09:36:42Z",
+"timestamp": 1719826602000
+},
+"page": "1031-1072",
+"source": "Crossref",
+"is-referenced-by-count": 2,
+"title": "Journal article reporting standards for quantitative research in psychology: The APA publications and communications board task force report.",
+"prefix": "10.1037",
+"author": [
+{
+"given": "Mark",
+"family": "Appelbaum",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Harris",
+"family": "Cooper",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Rex B.",
+"family": "Kline",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Evan",
+"family": "Mayo-Wilson",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Arthur M.",
+"family": "Nezu",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Stephen M.",
+"family": "Rao",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"member": "15",
+"container-title": "Methodological issues and strategies in clinical research (5th ed.).",
+"original-title": [],
+"language": "en",
+"deposited": {
+"date-parts": [
+[
+2026,
+7,
+30
+]
+],
+"date-time": "2026-07-30T13:19:10Z",
+"timestamp": 1785417550000
+},
+"score": 1,
+"resource": {
+"primary": {
+"URL": "https://content.apa.org/books/17372-045"
+}
+},
+"subtitle": [],
+"short-title": [],
+"issued": {
+"date-parts": [
+[
+2024
+]
+]
+},
+"ISBN": [
+"1433844087",
+"1433844095",
+"9781433844089",
+"9781433844096"
+],
+"references-count": 0,
+"alternative-id": [
+"2024-97080-045",
+"2024-97080-000"
+],
+"URL": "http://dx.doi.org/10.1037/0000409-045",
+"relation": {
+"is-part-of": [
+{
+"id-type": "doi",
+"id": "https://doi.org/10.1037/0000409-000",
+"asserted-by": "object"
+}
+]
+},
+"subject": [],
+"published": {
+"date-parts": [
+[
+2024
+]
+]
+}
+},
+"doi:10.4073/csr.2008.5": {
+"indexed": {
+"date-parts": [
+[
+2026,
+11,
+18
+]
+],
+"date-time": "2026-11-18T06:18:21Z",
+"timestamp": 1794982701391,
+"version": "4.9.1"
+},
+"reference-count": 65,
+"publisher": "SAGE Publications",
+"issue": "1",
+"license": [
+{
+"start": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+],
+"date-time": "2008-02-20T00:00:00Z",
+"timestamp": 1203465600000
+},
+"content-version": "vor",
+"delay-in-days": 0,
+"URL": "https://creativecommons.org/licenses/by/3.0/"
+},
+{
+"start": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+],
+"date-time": "2008-02-20T00:00:00Z",
+"timestamp": 1203465600000
+},
+"content-version": "tdm",
+"delay-in-days": 0,
+"URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+}
+],
+"funder": [
+{
+"name": "Unit for Disabilities Issues, The Swedish National Board of Health and Welfare (Socialstyrelsen), Sweden",
+"id": [
+{
+"id": "https://ror.org/01v4pc162",
+"id-type": "ROR",
+"asserted-by": "crossref"
+}
+]
+},
+{
+"name": "The Institute for Evidence-Based Social Work Practice, The Swedish National Board of Health and Welfare (Socialstyrelsen), Sweden",
+"id": [
+{
+"id": "https://ror.org/01v4pc162",
+"id-type": "ROR",
+"asserted-by": "crossref"
+}
+]
+}
+],
+"content-domain": {
+"domain": [],
+"crossmark-restriction": false
+},
+"published-print": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+},
+"abstract": "<jats:sec>\n                    <jats:title/>\n                    <jats:p>Studies urgently needed to assess effects of Personal Assistance for children and teens with physical impairments.</jats:p>\n                    <jats:p>Personal assistance is here defined as paid support of at least 20 hours per week for people with impairments. This review investigated the effectiveness of personal assistance versus any other form of care for children and adolescents with physical impairments. A literature search identified no studies that met the inclusion criteria.</jats:p>\n                    <jats:p>This review is part of a series of reviews; evidence from related reviews about different populations might be informative to researchers and practitioners.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Abstract</jats:title>\n                    <jats:sec>\n                      <jats:title>Background</jats:title>\n                      <jats:p>There is a high and increasing prevalence of impairments among children and adolescents in the West. Many countries offer personal assistance in the form of individualised support for people living in the community by a paid assistant other than a healthcare professional for at least 20 hours per week.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Objectives</jats:title>\n                      <jats:p>To assess the effectiveness of personal assistance for children and adolescents with both physical and intellectual impairments, and the impacts of personal assistance on others, compared to other interventions.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Search methods</jats:title>\n                      <jats:p>Electronic databases including CENTRAL, MEDLINE, EMBASE, CINAHL, PsycINFO, ERIC, Dissertation Abstracts International and a variety of specialist Swedish databases were searched from 1980 to June 2005; reference lists were checked; 345 experts, organisations, government bodies and charities were contacted in an attempt to locate relevant research.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Selection criteria</jats:title>\n                      <jats:p>Children and adolescents with both physical and intellectual impairments (0-18 years) living in the community who require assistance to perform tasks of daily living (e.g., bathing and eating) and participate in normal activities due to permanent impairments. Controlled studies of personal assistance in which participants were prospectively assigned to study groups and in which control group outcomes were measured concurrently with intervention group outcomes were included.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Data collection and analysis</jats:title>\n                      <jats:p>Titles and abstracts were examined by two reviewers. 130 full papers were examined. None met the inclusion criteria.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Results</jats:title>\n                      <jats:p>No eligible studies were found.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Authors’ conclusions</jats:title>\n                      <jats:p>Research in this field is limited, though one related review provides some evidence of the effectiveness of personal assistance for children and adolescents with intellectual impairments. When implementing new programmes, recipients could be randomly assigned to different forms of assistance. While advocates may support personal assistance for myriad reasons, this review demonstrates that further studies are required to determine which models of personal assistance are most effective and efficient for particular people.</jats:p>\n                    </jats:sec>\n                  </jats:sec>",
+"DOI": "10.4073/csr.2008.5",
+"type": "journal-article",
+"created": {
+"date-parts": [
+[
+2013,
+6,
+27
+]
+],
+"date-time": "2013-06-27T09:14:00Z",
+"timestamp": 1372324440000
+},
+"source": "Crossref",
+"is-referenced-by-count": 1,
+"title": "Personal Assistance for Children and Adolescents (0-18) with Both Physical and Intellectual Impairments",
+"prefix": "10.1177",
+"volume": "4",
+"author": [
+{
+"given": "Evan",
+"family": "Mayo-Wilson",
+"sequence": "first",
+"affiliation": [
+{
+"name": "The Centre for Evidence-Based Intervention, University of Oxford, Oxford, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Paul",
+"family": "Montgomery",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Centre for Evidence-Based Intervention, University of Oxford, Oxford, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jane",
+"family": "Dennis",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "School for Policy Studies, University of Bristol, Bristol, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"member": "179",
+"published-online": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+]
+},
+"reference": [
+{
+"key": "e_1_3_4_2_2_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/02674648766780021"
+},
+{
+"key": "e_1_3_4_2_3_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/adc.66.11.1304"
+},
+{
+"key": "e_1_3_4_2_4_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1056/NEJM199311253292201"
+},
+{
+"key": "e_1_3_4_2_5_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/0968759032000052897"
+},
+{
+"key": "e_1_3_4_2_6_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2005.tb01078.x"
+},
+{
+"issue": "6970",
+"key": "e_1_3_4_2_7_2",
+"first-page": "1677",
+"article-title": "The miracle of DICE therapy for acute stroke: fact or fictional product of subgroup analysis?",
+"volume": "309",
+"author": "Counsell C",
+"year": "1994",
+"unstructured": "Counsell C, Clarke M, Slattery J, Sandercock P. The miracle of DICE therapy for acute stroke: fact or fictional product of subgroup analysis? BMJ Clinical Research 1994;309(6970):1677–81.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_4_2_8_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0272-7358(97)00043-3"
+},
+{
+"key": "e_1_3_4_2_9_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3310/hta7270"
+},
+{
+"key": "e_1_3_4_2_10_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/j.jclinepi.2005.01.016"
+},
+{
+"key": "e_1_3_4_2_11_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/jech.2003.008466"
+},
+{
+"key": "e_1_3_4_2_12_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.5694/j.1326-5377.1995.tb126079.x"
+},
+{
+"issue": "7109",
+"key": "e_1_3_4_2_13_2",
+"first-page": "629",
+"article-title": "Bias in meta-analysis detected by a simple, graphical test",
+"volume": "315",
+"author": "Egger M",
+"year": "1997",
+"unstructured": "Egger M, Davey Smith G, Schneider M, Minder C. Bias in meta-analysis detected by a simple, graphical test. BMJ Clinical Research 1997;315(7109):629–34.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_4_2_14_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3233/NRE-2004-19205"
+},
+{
+"key": "e_1_3_4_2_15_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2004.tb00488.x"
+},
+{
+"key": "e_1_3_4_2_16_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1002/sim.1186"
+},
+{
+"key": "e_1_3_4_2_17_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/bmj.327.7414.557"
+},
+{
+"key": "e_1_3_4_2_18_2",
+"volume-title": "The Cochrane Library",
+"author": "Higgins JPT",
+"year": "2005",
+"unstructured": "Higgins JPT, Green S, editors. Cochrane Handbook for Systematic Reviews of Interventions 4.2.5 [updated May 2005]. In: The Cochrane Library, Issue 3. Chichester, UK: John Wiley & Sons, Ltd, 2005."
+},
+{
+"key": "e_1_3_4_2_19_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1023/A:1022354126797"
+},
+{
+"key": "e_1_3_4_2_20_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1093/heapro/dai022"
+},
+{
+"issue": "7303",
+"key": "e_1_3_4_2_21_2",
+"first-page": "42",
+"article-title": "Systematic reviews in health care: Assessing the quality of controlled clinical trials",
+"volume": "323",
+"author": "Juni P",
+"year": "2001",
+"unstructured": "Juni P, Altman DG, Egger M. Systematic reviews in health care: Assessing the quality of controlled clinical trials. BMJ Clinical Research 2001;323(7303):42–6.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_4_2_22_2",
+"first-page": "1",
+"article-title": "Trends in disability rates in the United States, 1970-1994",
+"volume": "17",
+"author": "Kaye H",
+"year": "1996",
+"unstructured": "Kaye H, LaPlante M, Carlson D, Wenger B. Trends in disability rates in the United States, 1970-1994. Disability Statistics Abstracts 1996;17:1–6.",
+"journal-title": "Disability Statistics Abstracts"
+},
+{
+"key": "e_1_3_4_2_23_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/107937390002300202"
+},
+{
+"key": "e_1_3_4_2_24_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0140-6736(08)60380-3"
+},
+{
+"key": "e_1_3_4_2_25_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1097/00004703-199304000-00007"
+},
+{
+"issue": "3",
+"key": "e_1_3_4_2_26_2",
+"article-title": "Personal assistance for children and adolescents (0-18) with physical impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for children and adolescents (0-18) with physical impairments. Cochrane Database of Systematic Reviews 2008, Issue 3.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"issue": "2",
+"key": "e_1_3_4_2_27_2",
+"article-title": "Personal assistance for adults (19-64) with both physical and intellectual impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for adults (19-64) with both physical and intellectual impairments. Cochrane Database of Systematic Reviews 2008, Issue 2. Art. No.: CD006860. https://doi.org/10.1002/14651858.CD006860.pub2.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"issue": "3",
+"key": "e_1_3_4_2_28_2",
+"article-title": "Personal assistance for adults (19-64) with physical impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for adults (19-64) with physical impairments. Cochrane Database of Systematic Reviews 2008, Issue 3.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"key": "e_1_3_4_2_29_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.105.5.1090"
+},
+{
+"key": "e_1_3_4_2_30_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1365-2214.1996.tb00422.x"
+},
+{
+"key": "e_1_3_4_2_31_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2004.tb00489.x"
+},
+{
+"key": "e_1_3_4_2_32_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0197-2456(94)00031-W"
+},
+{
+"key": "e_1_3_4_2_33_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0140-6736(99)04149-5"
+},
+{
+"issue": "2",
+"key": "e_1_3_4_2_34_2",
+"article-title": "Personal assistance for adults (65+) without dementia",
+"author": "Montgomery P",
+"year": "2008",
+"unstructured": "Montgomery P, Mayo-Wilson E, Dennis J. Personal assistance for adults (65+) without dementia. Cochrane Database of Systematic Reviews 2008, Issue 2. Art. No.: CD006855. https://doi.org/10.1002/14651858.CD006855.pub2. [Other: DOI]",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"issue": "3",
+"key": "e_1_3_4_2_35_2",
+"article-title": "Personal assistance for children and adolescents (0-18) with intellectual impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for children and adolescents (0-18) with intellectual impairments. Cochrane Database of Systematic Reviews 2008, Issue 3.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"key": "e_1_3_4_2_36_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1527-2001.2001.tb00750.x"
+},
+{
+"key": "e_1_3_4_2_37_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.2005-1286"
+},
+{
+"key": "e_1_3_4_2_38_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1192/bjp.177.5.452"
+},
+{
+"key": "e_1_3_4_2_39_2",
+"article-title": "A framework for development and evaluation of RCTs for complex interventions to improve health",
+"author": "MRC",
+"year": "2000",
+"unstructured": "MRC. A framework for development and evaluation of RCTs for complex interventions to improve health. Medical Research Council 2000.",
+"journal-title": "Medical Research Council"
+},
+{
+"key": "e_1_3_4_2_40_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1352/0047-6765(2004)42<284:PIOCDO>2.0.CO;2"
+},
+{
+"key": "e_1_3_4_2_41_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.82.3.462"
+},
+{
+"key": "e_1_3_4_2_42_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.114.1.79"
+},
+{
+"key": "e_1_3_4_2_43_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/104420739100200201"
+},
+{
+"key": "e_1_3_4_2_44_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1007/978-1-349-20895-1"
+},
+{
+"key": "e_1_3_4_2_45_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.7326/0003-4819-116-1-78"
+},
+{
+"key": "e_1_3_4_2_46_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/09503150008415184"
+},
+{
+"key": "e_1_3_4_2_47_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2002.tb00818.x"
+},
+{
+"key": "e_1_3_4_2_48_2",
+"volume-title": "Independent living and attendant care in Sweden: A consumer perspective: Monograph no. 34",
+"author": "Ratzka A",
+"year": "1986",
+"unstructured": "Ratzka A. Independent living and attendant care in Sweden: A consumer perspective: Monograph no. 34. New York: World Rehabilitation Fund, 1986."
+},
+{
+"key": "e_1_3_4_2_49_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.102.2.308"
+},
+{
+"key": "e_1_3_4_2_50_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3310/hta5060"
+},
+{
+"key": "e_1_3_4_2_51_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1023/A:1016629500708"
+},
+{
+"key": "e_1_3_4_2_52_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1093/jpepsy/27.8.699"
+},
+{
+"key": "e_1_3_4_2_53_2",
+"volume-title": "Personlig assistans. En inventering av forskningslaget. (Sweden) [Personal assistance. An overview of research)",
+"author": "Socialstyrelsen",
+"year": "2005",
+"unstructured": "Socialstyrelsen. Personlig assistans. En inventering av forskningslaget. (Sweden) [Personal assistance. An overview of research). Stockholm: The Swedish National Board of Health and Welfare (Socialstyrelsen), 2005."
+},
+{
+"key": "e_1_3_4_2_54_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0895-4356(01)00377-8"
+},
+{
+"key": "e_1_3_4_2_55_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1007/BF01046389"
+},
+{
+"key": "e_1_3_4_2_56_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1097/00004703-199808000-00006"
+},
+{
+"key": "e_1_3_4_2_57_2",
+"volume-title": "Disability Statistics Compendium (Statistics on Special Population Groups)",
+"author": "UN",
+"year": "1990",
+"unstructured": "UN. Disability Statistics Compendium (Statistics on Special Population Groups). Department of International Economic and Social Affairs Statistical Office, United Nations 1990."
+},
+{
+"key": "e_1_3_4_2_58_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2005.tb01209.x"
+},
+{
+"key": "e_1_3_4_2_59_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1097/00005650-199206000-00002"
+},
+{
+"key": "e_1_3_4_2_60_2",
+"volume-title": "Disabilities Among Children",
+"author": "Wenger B",
+"year": "1995",
+"unstructured": "Wenger B, Kaye S, LaPlante M. Disabilities Among Children. Disability Statistics Abstract No 15:. U.S. Department of Education 1995."
+},
+{
+"key": "e_1_3_4_2_61_2",
+"volume-title": "International classification of functioning, disability and health",
+"author": "WHO",
+"year": "2003",
+"unstructured": "WHO. International classification of functioning, disability and health. Geneva: World Health Organization, 2003."
+},
+{
+"key": "e_1_3_4_2_62_2",
+"first-page": "1181",
+"article-title": "Survival of low-birth-weight infants with neonatal intraventricular hemorrhage: outcome in the preschool years",
+"volume": "137",
+"author": "Williamson W",
+"year": "1983",
+"unstructured": "Williamson W, Desmond M, Wilson G, Murphy M, Rozelle J, Garcia-Prats J. Survival of low-birth-weight infants with neonatal intraventricular hemorrhage: outcome in the preschool years. American Journal of Disabilities in Childhood 1983;137:1181–4.",
+"journal-title": "American Journal of Disabilities in Childhood"
+},
+{
+"key": "e_1_3_4_2_63_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.2004-0221"
+},
+{
+"key": "e_1_3_4_2_64_2",
+"volume-title": "Family stressors, psychosocial functioning, and mental health care utilization among disabled children: Results from the 1994 -1995 national health interview survey, disability supplement [PhD]",
+"author": "Witt WP",
+"year": "2001",
+"unstructured": "Witt WP. Family stressors, psychosocial functioning, and mental health care utilization among disabled children: Results from the 1994 -1995 national health interview survey, disability supplement [PhD]. Baltimore: The Johns Hopkins University, 2001."
+},
+{
+"key": "e_1_3_4_2_65_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1001/jama.1991.03470010097038"
+},
+{
+"key": "e_1_3_4_2_66_2",
+"first-page": "64",
+"volume-title": "Direct payments for personal assistance",
+"author": "Zarb G",
+"year": "1994",
+"unstructured": "Zarb G, Nadash P. Direct payments for personal assistance. Findings: Social Policy Research 1994;64."
+}
+],
+"container-title": "Campbell Systematic Reviews: Better Evidence for a Better World",
+"original-title": [],
+"language": "en",
+"link": [
+{
+"URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.4073%2Fcsr.2008.5",
+"content-type": "application/pdf",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.5",
+"content-type": "application/pdf",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/full-xml/10.4073/csr.2008.5",
+"content-type": "application/xml",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.5",
+"content-type": "unspecified",
+"content-version": "vor",
+"intended-application": "similarity-checking"
+}
+],
+"deposited": {
+"date-parts": [
+[
+2026,
+11,
+18
+]
+],
+"date-time": "2026-11-18T05:35:19Z",
+"timestamp": 1794980119000
+},
+"score": 1,
+"resource": {
+"primary": {
+"URL": "https://journals.sagepub.com/doi/10.4073/csr.2008.5"
+}
+},
+"subtitle": [],
+"short-title": [],
+"issued": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+]
+},
+"references-count": 65,
+"journal-issue": {
+"issue": "1",
+"published-print": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+}
+},
+"alternative-id": [
+"10.4073/csr.2008.5"
+],
+"URL": "http://dx.doi.org/10.4073/csr.2008.5",
+"relation": {},
+"ISSN": [
+"1891-1803",
+"1891-1803"
+],
+"subject": [],
+"container-title-short": "Campbell Systematic Reviews: Better Evidence for a Better World",
+"published": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+]
+},
+"article-number": "csr.2008.5"
+},
+"doi:10.4073/csr.2008.6": {
+"indexed": {
+"date-parts": [
+[
+2026,
+11,
+18
+]
+],
+"date-time": "2026-11-18T06:18:21Z",
+"timestamp": 1794982701452,
+"version": "4.9.1"
+},
+"reference-count": 60,
+"publisher": "SAGE Publications",
+"issue": "1",
+"license": [
+{
+"start": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+],
+"date-time": "2008-02-20T00:00:00Z",
+"timestamp": 1203465600000
+},
+"content-version": "vor",
+"delay-in-days": 0,
+"URL": "https://creativecommons.org/licenses/by/3.0/"
+},
+{
+"start": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+],
+"date-time": "2008-02-20T00:00:00Z",
+"timestamp": 1203465600000
+},
+"content-version": "tdm",
+"delay-in-days": 0,
+"URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+}
+],
+"funder": [
+{
+"name": "Unit for Disabilities Issues, The Swedish National Board of Health and Welfare (Socialstyrelsen), Sweden",
+"id": [
+{
+"id": "https://ror.org/01v4pc162",
+"id-type": "ROR",
+"asserted-by": "crossref"
+}
+]
+},
+{
+"name": "The Institute for Evidence-Based Social Work Practice, The Swedish National Board of Health and Welfare (Socialstyrelsen), Sweden",
+"id": [
+{
+"id": "https://ror.org/01v4pc162",
+"id-type": "ROR",
+"asserted-by": "crossref"
+}
+]
+}
+],
+"content-domain": {
+"domain": [],
+"crossmark-restriction": false
+},
+"published-print": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+},
+"abstract": "<jats:sec>\n                    <jats:title/>\n                    <jats:p>Studies urgently needed to assess effects of Personal Assistance for children and teens with physical impairments.</jats:p>\n                    <jats:p>Personal assistance is here defined as paid support of at least 20 hours per week for people with impairments. This review investigated the effectiveness of personal assistance versus any other form of care for children and adolescents with physical impairments. A literature search identified no studies that met the inclusion criteria.</jats:p>\n                    <jats:p>This review is part of a series of reviews; evidence from related reviews about different populations might be informative to researchers and practitioners.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Abstract</jats:title>\n                    <jats:sec>\n                      <jats:title>Background</jats:title>\n                      <jats:p>There is a high and increasing prevalence of impairments among children and adolescents in the West. Many countries offer personal assistance in the form of individualised support for people living in the community by a paid assistant other than a healthcare professional for at least 20 hours per week.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Objectives</jats:title>\n                      <jats:p>To assess the effectiveness of personal assistance for children and adolescents with physical impairments, and the impacts of personal assistance on others, compared to other interventions.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Search methods</jats:title>\n                      <jats:p>Electronic databases including CENTRAL, MEDLINE, EMBASE, CINAHL, PsycINFO, ERIC, Dissertation Abstracts International and a variety of specialist Swedish databases were searched from 1980 to June 2005; reference lists were checked; 345 experts, organisations, government bodies and charities were contacted in an attempt to locate relevant research.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Selection criteria</jats:title>\n                      <jats:p>Children and adolescents with physical impairments (0-18 years) living in the community who require assistance to perform tasks of daily living (e.g., bathing and eating) and participate in normal activities due to permanent impairments. Controlled studies of personal assistance in which participants were prospectively assigned to study groups and in which control group outcomes were measured concurrently with intervention group outcomes were included.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Data collection and analysis</jats:title>\n                      <jats:p>Titles and abstracts were examined by two reviewers. 130 full papers were examined. None met the inclusion criteria.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Results</jats:title>\n                      <jats:p>No eligible studies were found.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Authors’ conclusions</jats:title>\n                      <jats:p>Research in this field is limited. When implementing new programmes, recipients could be randomly assigned to different forms of assistance. While advocates may support personal assistance for myriad reasons, this review demonstrates that further studies are required to determine which models of personal assistance are most effective and efficient for particular people.</jats:p>\n                    </jats:sec>\n                  </jats:sec>",
+"DOI": "10.4073/csr.2008.6",
+"type": "journal-article",
+"created": {
+"date-parts": [
+[
+2013,
+6,
+27
+]
+],
+"date-time": "2013-06-27T09:08:12Z",
+"timestamp": 1372324092000
+},
+"source": "Crossref",
+"is-referenced-by-count": 2,
+"title": "Personal Assistance for Children and Adolescents (0-18) with Physical Impairments",
+"prefix": "10.1177",
+"volume": "4",
+"author": [
+{
+"given": "Evan",
+"family": "Mayo-Wilson",
+"sequence": "first",
+"affiliation": [
+{
+"name": "The Centre for Evidence-Based Intervention, University of Oxford, Oxford, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Paul",
+"family": "Montgomery",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Centre for Evidence-Based Intervention, University of Oxford, Oxford, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jane",
+"family": "Dennis",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "School for Policy Studies, University of Bristol, Bristol, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"member": "179",
+"published-online": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+]
+},
+"reference": [
+{
+"key": "e_1_3_4_2_2_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/02674648766780021"
+},
+{
+"key": "e_1_3_4_2_3_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1093/geront/43.3.335"
+},
+{
+"key": "e_1_3_4_2_4_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2005.tb01078.x"
+},
+{
+"issue": "6970",
+"key": "e_1_3_4_2_5_2",
+"first-page": "1677",
+"article-title": "The miracle of DICE therapy for acute stroke: fact or fictional product of subgroup analysis?",
+"volume": "309",
+"author": "Counsell C",
+"year": "1994",
+"unstructured": "Counsell C, Clarke M, Slattery J, Sandercock P. The miracle of DICE therapy for acute stroke: fact or fictional product of subgroup analysis? BMJ Clinical Research 1994;309(6970):1677–81.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_4_2_6_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0272-7358(97)00043-3"
+},
+{
+"key": "e_1_3_4_2_7_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3310/hta7270"
+},
+{
+"key": "e_1_3_4_2_8_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/j.jclinepi.2005.01.016"
+},
+{
+"key": "e_1_3_4_2_9_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/jech.2003.008466"
+},
+{
+"key": "e_1_3_4_2_10_2",
+"volume-title": "EuroStat",
+"author": "Dupré Karjalainen A",
+"year": "2003",
+"unstructured": "Dupré Karjalainen A. Employment of disabled people in Europe in 2002. EuroStat, European Union; 25 November 2003."
+},
+{
+"issue": "7109",
+"key": "e_1_3_4_2_11_2",
+"first-page": "629",
+"article-title": "Bias in meta-analysis detected by a simple, graphical test",
+"volume": "315",
+"author": "Egger M",
+"year": "1997",
+"unstructured": "Egger M, Davey Smith G, Schneider M, Minder C. Bias in meta-analysis detected by a simple, graphical test. BMJ Clinical Research 1997;315(7109):629–34.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_4_2_12_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0168-8510(90)90421-9"
+},
+{
+"key": "e_1_3_4_2_13_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1007/s007870050057"
+},
+{
+"key": "e_1_3_4_2_14_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/1469-7610.00494"
+},
+{
+"key": "e_1_3_4_2_15_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3233/NRE-2004-19205"
+},
+{
+"key": "e_1_3_4_2_16_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2004.tb00488.x"
+},
+{
+"key": "e_1_3_4_2_17_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1002/sim.1186"
+},
+{
+"key": "e_1_3_4_2_18_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/bmj.327.7414.557"
+},
+{
+"key": "e_1_3_4_2_19_2",
+"volume-title": "The Cochrane Library",
+"author": "Higgins JPT",
+"year": "2005",
+"unstructured": "Higgins JPT, Green S, editors. Cochrane Handbook for Systematic Reviews of Interventions 4.2.5 [updated May 2005]. In: The Cochrane Library, Issue 3. Chichester, UK: John Wiley & Sons, Ltd, 2005."
+},
+{
+"key": "e_1_3_4_2_20_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1023/A:1022354126797"
+},
+{
+"key": "e_1_3_4_2_21_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1093/heapro/dai022"
+},
+{
+"issue": "7303",
+"key": "e_1_3_4_2_22_2",
+"first-page": "42",
+"article-title": "Systematic reviews in health care: Assessing the quality of controlled clinical trials",
+"volume": "323",
+"author": "Juni P",
+"year": "2001",
+"unstructured": "Juni P, Altman DG, Egger M. Systematic reviews in health care: Assessing the quality of controlled clinical trials. BMJ Clinical Research 2001;323(7303):42–6.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_4_2_23_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/107937390002300202"
+},
+{
+"key": "e_1_3_4_2_24_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/08870449708406744"
+},
+{
+"key": "e_1_3_4_2_25_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0140-6736(08)60380-3"
+},
+{
+"key": "e_1_3_4_2_26_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1097/00004703-199304000-00007"
+},
+{
+"key": "e_1_3_4_2_27_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1046/j.1365-2214.1998.00083.x"
+},
+{
+"issue": "2",
+"key": "e_1_3_4_2_28_2",
+"article-title": "Personal assistance for adults (19-64) with both physical and intellectual impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for adults (19-64) with both physical and intellectual impairments. Cochrane Database of Systematic Reviews 2008, Issue 2. Art. No.: CD006860. https://doi.org/10.1002/14651858.CD006860.pub2.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"issue": "3",
+"key": "e_1_3_4_2_29_2",
+"article-title": "Personal assistance for childreon (0 - 18) with both physical and intellectual impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for childreon (0 - 18) with both physical and intellectual impairments. Cochrane Database of Systematic Reviews 2008, Issue 3.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"issue": "3",
+"key": "e_1_3_4_2_30_2",
+"article-title": "Personal assistance for adults (19 - 64) with physical impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for adults (19 - 64) with physical impairments. Cochrane Database of Systematic Reviews 2008, Issue 3.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"key": "e_1_3_4_2_31_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.105.5.1090"
+},
+{
+"key": "e_1_3_4_2_32_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/104973150001000506"
+},
+{
+"key": "e_1_3_4_2_33_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2004.tb00489.x"
+},
+{
+"key": "e_1_3_4_2_34_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0197-2456(94)00031-W"
+},
+{
+"key": "e_1_3_4_2_35_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0140-6736(99)04149-5"
+},
+{
+"issue": "2",
+"key": "e_1_3_4_2_36_2",
+"article-title": "Personal assistance for adults (65+) without dementia",
+"author": "Montgomery P",
+"year": "2008",
+"unstructured": "Montgomery P, Mayo-Wilson E, Dennis J. Personal assistance for adults (65+) without dementia. Cochrane Database of Systematic Reviews 2008, Issue 2. Art. No.: CD006855. https://doi.org/10.1002/14651858.CD006855.pub2. [Other: DOI]",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"issue": "3",
+"key": "e_1_3_4_2_37_2",
+"article-title": "Personal assistance for children and adolescents (0-18) with intellectual impairments",
+"author": "Montgomery P",
+"year": "2008",
+"unstructured": "Montgomery P, Mayo-Wilson E, Dennis J. Personal assistance for children and adolescents (0-18) with intellectual impairments. Cochrane Database of Systematic Reviews 2008, Issue 3.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"key": "e_1_3_4_2_38_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.2005-1286"
+},
+{
+"key": "e_1_3_4_2_39_2",
+"article-title": "A framework for development and evaluation of RCTs for complex interventions to improve health",
+"author": "MRC",
+"unstructured": "MRC. A framework for development and evaluation of RCTs for complex interventions to improve health. Medical Research Council.",
+"journal-title": "Medical Research Council"
+},
+{
+"key": "e_1_3_4_2_40_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1352/0047-6765(2004)42<284:PIOCDO>2.0.CO;2"
+},
+{
+"key": "e_1_3_4_2_41_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.82.3.462"
+},
+{
+"key": "e_1_3_4_2_42_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.114.1.79"
+},
+{
+"key": "e_1_3_4_2_43_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/104420739100200201"
+},
+{
+"key": "e_1_3_4_2_44_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1007/978-1-349-20895-1"
+},
+{
+"key": "e_1_3_4_2_45_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.7326/0003-4819-116-1-78"
+},
+{
+"key": "e_1_3_4_2_46_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2002.tb00818.x"
+},
+{
+"key": "e_1_3_4_2_47_2",
+"volume-title": "Independent living and attendant care in Sweden: A consumer perspective: Monograph no. 34",
+"author": "Ratzka A",
+"year": "1986",
+"unstructured": "Ratzka A. Independent living and attendant care in Sweden: A consumer perspective: Monograph no. 34. New York: World Rehabilitation Fund, 1986."
+},
+{
+"key": "e_1_3_4_2_48_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.102.2.308"
+},
+{
+"key": "e_1_3_4_2_49_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1023/A:1016629500708"
+},
+{
+"key": "e_1_3_4_2_50_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1093/jpepsy/27.8.699"
+},
+{
+"key": "e_1_3_4_2_51_2",
+"volume-title": "En inventering av forskningslaget. [personal assistance. An overview of research]",
+"author": "Socialstyrelsen",
+"unstructured": "Socialstyrelsen. Personlig assistans. En inventering av forskningslaget. [personal assistance. An overview of research]. Stockholm, The Swedish National Board of Health and Welfare (Socialstyrelsen)."
+},
+{
+"key": "e_1_3_4_2_52_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0895-4356(01)00377-8"
+},
+{
+"key": "e_1_3_4_2_53_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1097/00004703-199808000-00006"
+},
+{
+"key": "e_1_3_4_2_54_2",
+"volume-title": "Disability Statistics Compendium (Statistics on Special Population Groups)",
+"author": "UN",
+"unstructured": "UN. Disability Statistics Compendium (Statistics on Special Population Groups). Department of International Economic and Social Affairs Statistical Office, United Nations."
+},
+{
+"key": "e_1_3_4_2_55_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2005.tb01209.x"
+},
+{
+"key": "e_1_3_4_2_56_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1097/00005650-199206000-00002"
+},
+{
+"key": "e_1_3_4_2_57_2",
+"volume-title": "Disabilities Among Children",
+"author": "Wenger B",
+"year": "1995",
+"unstructured": "Wenger B, Kaye S, LaPlante M. Disabilities Among Children. Disability Statistics Abstract No 15:. U.S. Department of Education 1995."
+},
+{
+"key": "e_1_3_4_2_58_2",
+"volume-title": "International classification of functioning, disability and health",
+"author": "WHO",
+"year": "2003",
+"unstructured": "WHO. International classification of functioning, disability and health. Geneva: World Health Organization, 2003."
+},
+{
+"key": "e_1_3_4_2_59_2",
+"volume-title": "Family stressors, psychosocial functioning, and mental health care utilization among disabled children: Results from the 1994 -1995 national health interview survey, disability supplement [PhD]",
+"author": "Witt W-P",
+"year": "2001",
+"unstructured": "Witt W-P. Family stressors, psychosocial functioning, and mental health care utilization among disabled children: Results from the 1994 -1995 national health interview survey, disability supplement [PhD]. The Johns Hopkins University; 2001."
+},
+{
+"key": "e_1_3_4_2_60_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1001/jama.1991.03470010097038"
+},
+{
+"key": "e_1_3_4_2_61_2",
+"first-page": "64",
+"volume-title": "Direct payments for personal assistance",
+"author": "Zarb G",
+"year": "1994",
+"unstructured": "Zarb G, Nadash P. Direct payments for personal assistance. Findings: Social Policy Research 1994;64."
+}
+],
+"container-title": "Campbell Systematic Reviews: Better Evidence for a Better World",
+"original-title": [],
+"language": "en",
+"link": [
+{
+"URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.4073%2Fcsr.2008.6",
+"content-type": "application/pdf",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.6",
+"content-type": "application/pdf",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/full-xml/10.4073/csr.2008.6",
+"content-type": "application/xml",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.6",
+"content-type": "unspecified",
+"content-version": "vor",
+"intended-application": "similarity-checking"
+}
+],
+"deposited": {
+"date-parts": [
+[
+2026,
+11,
+18
+]
+],
+"date-time": "2026-11-18T05:35:22Z",
+"timestamp": 1794980122000
+},
+"score": 1,
+"resource": {
+"primary": {
+"URL": "https://journals.sagepub.com/doi/10.4073/csr.2008.6"
+}
+},
+"subtitle": [],
+"short-title": [],
+"issued": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+]
+},
+"references-count": 60,
+"journal-issue": {
+"issue": "1",
+"published-print": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+}
+},
+"alternative-id": [
+"10.4073/csr.2008.6"
+],
+"URL": "http://dx.doi.org/10.4073/csr.2008.6",
+"relation": {},
+"ISSN": [
+"1891-1803",
+"1891-1803"
+],
+"subject": [],
+"container-title-short": "Campbell Systematic Reviews: Better Evidence for a Better World",
+"published": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+]
+},
+"article-number": "csr.2008.6"
+},
+"doi:10.4073/csr.2008.3": {
+"indexed": {
+"date-parts": [
+[
+2026,
+11,
+18
+]
+],
+"date-time": "2026-11-18T06:18:27Z",
+"timestamp": 1794982707221,
+"version": "4.9.1"
+},
+"reference-count": 73,
+"publisher": "SAGE Publications",
+"issue": "1",
+"license": [
+{
+"start": {
+"date-parts": [
+[
+2008,
+6,
+1
+]
+],
+"date-time": "2008-06-01T00:00:00Z",
+"timestamp": 1212278400000
+},
+"content-version": "vor",
+"delay-in-days": 0,
+"URL": "https://creativecommons.org/licenses/by/3.0/"
+},
+{
+"start": {
+"date-parts": [
+[
+2008,
+6,
+1
+]
+],
+"date-time": "2008-06-01T00:00:00Z",
+"timestamp": 1212278400000
+},
+"content-version": "tdm",
+"delay-in-days": 0,
+"URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+}
+],
+"funder": [
+{
+"name": "Unit for Disabilities Issues, The Swedish National Board of Health and Welfare (Socialstyrelsen), Sweden",
+"id": [
+{
+"id": "https://ror.org/01v4pc162",
+"id-type": "ROR",
+"asserted-by": "crossref"
+}
+]
+},
+{
+"name": "The Institute for Evidence-Based Social Work Practice, The Swedish National Board of Health and Welfare (Socialstyrelsen), Sweden",
+"id": [
+{
+"id": "https://ror.org/01v4pc162",
+"id-type": "ROR",
+"asserted-by": "crossref"
+}
+]
+}
+],
+"content-domain": {
+"domain": [],
+"crossmark-restriction": false
+},
+"published-print": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+},
+"abstract": "<jats:sec>\n                    <jats:title/>\n                    <jats:p>This systematic review investigated the effectiveness of personal assistance versus any other form of care for adults with physical impairments. A literature search identified one study that met the inclusion criteria, which included 817 participants. It suggests that personal assistance may be preferred over other services; however, some people prefer other models of care.</jats:p>\n                    <jats:p>This review indicates that personal assistance may have some benefits for some recipients and their informal caregivers. Paid assistance might substitute for informal care and cost government more than alternative arrangements; however, the relative total costs to recipients and society are unknown.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Abstract</jats:title>\n                    <jats:sec>\n                      <jats:title>Background</jats:title>\n                      <jats:p>There is a high incidence of impairments among working age adults. Many countries offer personal assistance in the form of individualised support for people living in the community by a paid assistant other than a healthcare professional for at least 20 hours per week.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Objectives</jats:title>\n                      <jats:p>To assess the effectiveness of personal assistance for adults with physical impairments, and the impacts of personal assistance on others, compared to other interventions.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Search methods</jats:title>\n                      <jats:p>Electronic databases including CENTRAL, MEDLINE, EMBASE, CINAHL, PsycINFO, ERIC, Dissertation Abstracts International and a variety of specialist Swedish databases were searched from 1980 to June 2005; reference lists were checked; 345 experts, organisations, government bodies and charities were contacted in an attempt to locate relevant research.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Selection criteria</jats:title>\n                      <jats:p>Adults (19-64) with physical impairments living in the community who require assistance to perform tasks of daily living (e.g., bathing and eating) and participate in normal activities due to permanent impairments. Controlled studies of personal assistance in which participants were prospectively assigned to study groups and in which control group outcomes were measured concurrently with intervention group outcomes were included.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Data collection and analysis</jats:title>\n                      <jats:p>Titles and abstracts were examined by two reviewers. Outcome data were extracted. Studies were assessed for the possibility of bias. Results and potential sources of bias are presented for included studies.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Results</jats:title>\n                      <jats:p>One randomised controlled trial involving 817 participants compared personal assistance versus usual care was identified. Whilst personal assistance was generally preferred over other services, some people prefer other models of care. This review indicates that personal assistance may have some benefits for some recipients and may benefit caregivers. Whilst paid assistance probably substitutes for informal care and may cost government more than alternatives, the total costs to recipients and society are currently unknown.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Authors’ conclusions</jats:title>\n                      <jats:p>Research in this field is limited. When implementing new programmes, recipients could be randomly assigned to different forms of assistance. While advocates may support personal assistance for myriad reasons, this review demonstrates that further studies are required to determine which models of personal assistance are most effective and efficient for particular people.</jats:p>\n                    </jats:sec>\n                  </jats:sec>",
+"DOI": "10.4073/csr.2008.3",
+"type": "journal-article",
+"created": {
+"date-parts": [
+[
+2013,
+6,
+27
+]
+],
+"date-time": "2013-06-27T09:17:03Z",
+"timestamp": 1372324623000
+},
+"source": "Crossref",
+"is-referenced-by-count": 0,
+"title": "Personal Assistance for Adults (19-64) with Physical Impairments",
+"prefix": "10.1177",
+"volume": "4",
+"author": [
+{
+"given": "Evan",
+"family": "Mayo-Wilson",
+"sequence": "first",
+"affiliation": [
+{
+"name": "The Centre for Evidence-Based Intervention, University of Oxford, Oxford, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Paul",
+"family": "Montgomery",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Centre for Evidence-Based Intervention, University of Oxford, Oxford, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jane",
+"family": "Dennis",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "School for Policy Studies, University of Bristol, Bristol, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"member": "179",
+"published-online": {
+"date-parts": [
+[
+2008,
+9,
+28
+]
+]
+},
+"reference": [
+{
+"key": "e_1_3_6_2_2_2_2",
+"unstructured": "Published and unpublished data"
+},
+{
+"key": "e_1_3_6_2_2_3_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00671.x"
+},
+{
+"key": "e_1_3_6_2_2_4_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00673.x"
+},
+{
+"key": "e_1_3_6_2_2_5_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00680.x"
+},
+{
+"key": "e_1_3_6_2_2_6_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00672.x"
+},
+{
+"issue": "1",
+"key": "e_1_3_6_2_2_7_1",
+"article-title": "Consumer enrollment and experiences in the cash and counseling program",
+"volume": "42",
+"author": "Schore J",
+"year": "2007",
+"unstructured": "Schore J, Foster L, Phillips B. Consumer enrollment and experiences in the cash and counseling program. Health Services Research 2007;42 (1 S1): https://doi.org/10.1111/j.475-6773.2006.00679.x.",
+"journal-title": "Health Services Research"
+},
+{
+"key": "e_1_3_6_2_3_2_2",
+"unstructured": "Published and unpublished data"
+},
+{
+"key": "e_1_3_6_2_3_3_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00671.x"
+},
+{
+"key": "e_1_3_6_2_3_4_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00673.x"
+},
+{
+"key": "e_1_3_6_2_3_5_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00680.x"
+},
+{
+"key": "e_1_3_6_2_3_6_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00672.x"
+},
+{
+"issue": "1",
+"key": "e_1_3_6_2_3_7_1",
+"article-title": "Consumer enrollment and experiences in the cash and counseling program",
+"volume": "42",
+"author": "Schore J",
+"year": "2007",
+"unstructured": "Schore J, Foster L, Phillips B. Consumer enrollment and experiences in the cash and counseling program. Health Services Research 2007;42 (1 S1): https://doi.org/10.1111/j.475-6773.2006.00679.x.",
+"journal-title": "Health Services Research"
+},
+{
+"key": "e_1_3_6_2_3_8_2",
+"unstructured": "Published and unpublished data"
+},
+{
+"key": "e_1_3_6_2_3_9_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00671.x"
+},
+{
+"key": "e_1_3_6_2_3_10_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00673.x"
+},
+{
+"key": "e_1_3_6_2_3_11_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00680.x"
+},
+{
+"key": "e_1_3_6_2_3_12_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00672.x"
+},
+{
+"issue": "1",
+"key": "e_1_3_6_2_3_13_1",
+"article-title": "Consumer enrollment and experiences in the cash and counseling program",
+"volume": "42",
+"author": "Schore J",
+"year": "2007",
+"unstructured": "Schore J, Foster L, Phillips B. Consumer enrollment and experiences in the cash and counseling program. Health Services Research 2007;42 (1 S1): https://doi.org/10.1111/j.475-6773.2006.00679.x.",
+"journal-title": "Health Services Research"
+},
+{
+"key": "e_1_3_6_2_3_14_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.2105/AJPH.73.6.654"
+},
+{
+"key": "e_1_3_6_2_3_15_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.2105/AJPH.73.6.646"
+},
+{
+"key": "e_1_3_6_3_2_2_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/02674648766780021"
+},
+{
+"key": "e_1_3_6_3_2_3_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/0968759032000052897"
+},
+{
+"key": "e_1_3_6_3_2_4_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1001/archpsyc.1961.01710120031004"
+},
+{
+"issue": "12",
+"key": "e_1_3_6_3_2_5_2",
+"first-page": "1571",
+"article-title": "Prevalence of disabilities and associated health conditions among adults-United States, 1999",
+"volume": "285",
+"author": "Centers for Disease Control and Prevention",
+"year": "2001",
+"unstructured": "Centers for Disease Control and Prevention. Prevalence of disabilities and associated health conditions among adults-United States, 1999. JAMA 2001;285(12):1571–2.",
+"journal-title": "JAMA"
+},
+{
+"issue": "7",
+"key": "e_1_3_6_3_2_6_2",
+"first-page": "120",
+"article-title": "Prevalence of disabilities and associated health conditions among adults-United States, 1999",
+"volume": "50",
+"author": "Centers for Disease Control and Prevention",
+"year": "2001",
+"unstructured": "Centers for Disease Control and Prevention. Prevalence of disabilities and associated health conditions among adults-United States, 1999. Morbidity and Mortality Weekly Report 2001;50(7):120–5.",
+"journal-title": "Morbidity and Mortality Weekly Report"
+},
+{
+"key": "e_1_3_6_3_2_7_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2005.tb01078.x"
+},
+{
+"issue": "6970",
+"key": "e_1_3_6_3_2_8_2",
+"first-page": "1677",
+"article-title": "The miracle of DICE therapy for acute stroke: fact or fictional product of subgroup analysis?",
+"volume": "309",
+"author": "Counsell C",
+"year": "1994",
+"unstructured": "Counsell C, Clarke M, Slattery J, Sandercock P. The miracle of DICE therapy for acute stroke: fact or fictional product of subgroup analysis? BMJ Clinical Research 1994;309(6970):1677–81.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_6_3_2_9_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0272-7358(97)00043-3"
+},
+{
+"key": "e_1_3_6_3_2_10_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3310/hta7270"
+},
+{
+"key": "e_1_3_6_3_2_11_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/j.jclinepi.2005.01.016"
+},
+{
+"key": "e_1_3_6_3_2_12_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/jech.2003.008466"
+},
+{
+"key": "e_1_3_6_3_2_13_2",
+"volume-title": "European Union",
+"author": "Dupré D",
+"year": "2003",
+"unstructured": "Dupré D, Karjalainen A. European Union. Luxembourg: EuroStat, 2003 (25 Nov)."
+},
+{
+"issue": "7109",
+"key": "e_1_3_6_3_2_14_2",
+"first-page": "629",
+"article-title": "Bias in meta-analysis detected by a simple, graphical test",
+"volume": "315",
+"author": "Egger M",
+"year": "1997",
+"unstructured": "Egger M, Davey Smith G, Schneider M, Minder C. Bias in meta-analysis detected by a simple, graphical test. BMJ Clinical Research 1997;315(7109):629–34.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_6_3_2_15_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3233/NRE-2004-19205"
+},
+{
+"issue": "9",
+"key": "e_1_3_6_3_2_16_2",
+"first-page": "456",
+"article-title": "Functional performance assessment: a program approach",
+"volume": "62",
+"author": "Harvey RF",
+"year": "1981",
+"unstructured": "Harvey RF, Jellinek HM. Functional performance assessment: a program approach. Archives of Physical Medicine and Rehabilitation 1981;62(9):456–60.",
+"journal-title": "Archives of Physical Medicine and Rehabilitation"
+},
+{
+"key": "e_1_3_6_3_2_17_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0003-9993(93)90153-2"
+},
+{
+"key": "e_1_3_6_3_2_18_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1002/sim.1186"
+},
+{
+"issue": "7414",
+"key": "e_1_3_6_3_2_19_2",
+"first-page": "557",
+"article-title": "Measuring inconsistency in meta-analyses BMJ Clinical Research",
+"volume": "327",
+"author": "Higgins J",
+"year": "2003",
+"unstructured": "Higgins J, Thompson S, Deeks J, Altman D. Measuring inconsistency in meta-analyses BMJ Clinical Research. BMJ Clinical Research 2003;327(7414):557–60.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_6_3_2_20_2",
+"volume-title": "The Cochrane Library",
+"author": "Higgins JPT",
+"year": "2005",
+"unstructured": "Higgins JPT, Green S, editors. Cochrane Handbook for Systematic Reviews of Interventions 4.2.5 [updated May 2005]. In: The Cochrane Library, Issue 3. Chichester, UK: John Wiley & Sons, Ltd, 2005."
+},
+{
+"key": "e_1_3_6_3_2_21_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1093/heapro/dai022"
+},
+{
+"issue": "7303",
+"key": "e_1_3_6_3_2_22_2",
+"first-page": "42",
+"article-title": "Systematic reviews in health care: Assessing the quality of controlled clinical trials",
+"volume": "323",
+"author": "Juni P",
+"year": "2001",
+"unstructured": "Juni P, Altman DG, Egger M. Systematic reviews in health care: Assessing the quality of controlled clinical trials. BMJ Clinical Research 2001;323(7303):42–6.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_6_3_2_23_2",
+"first-page": "1",
+"article-title": "Trends in disability rates in the United States, 1970-1994",
+"volume": "17",
+"author": "Kaye H",
+"year": "1996",
+"unstructured": "Kaye H, LaPlante M, Carlson D, Wenger B. Trends in disability rates in the United States, 1970-1994. Disability Statistics Abstracts 1996;17:1–6.",
+"journal-title": "Disability Statistics Abstracts"
+},
+{
+"key": "e_1_3_6_3_2_24_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/107937390002300202"
+},
+{
+"key": "e_1_3_6_3_2_25_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/1475-6773.029"
+},
+{
+"key": "e_1_3_6_3_2_26_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0003-9993(94)90384-0"
+},
+{
+"key": "e_1_3_6_3_2_27_2",
+"first-page": "61",
+"article-title": "Functional evaluation: The Barthel Index",
+"volume": "14",
+"author": "Mahoney F",
+"year": "1965",
+"unstructured": "Mahoney F, Barthel D. Functional evaluation: The Barthel Index. Maryland State Medical Journal 1965;14:61–5.",
+"journal-title": "Maryland State Medical Journal"
+},
+{
+"issue": "2",
+"key": "e_1_3_6_3_2_28_2",
+"article-title": "Personal assistance for adults (19-64) with both physical and intellectual impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for adults (19-64) with both physical and intellectual impairments. Cochrane Database of Systematic Reviews 2008, Issue 2. Art. No.: CD006860. https://doi.org/10.1002/14651858.CD006860.pub2.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"issue": "3",
+"key": "e_1_3_6_3_2_29_2",
+"article-title": "Personal assistance for children and adolescents (0-18) with both physical and intellectual impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for children and adolescents (0-18) with both physical and intellectual impairments. Cochrane Database of Systematic Reviews 2008, Issue 3.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"issue": "3",
+"key": "e_1_3_6_3_2_30_2",
+"article-title": "Personal assistance for children and adolescents (0-18) with physical impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for children and adolescents (0-18) with physical impairments. Cochrane Database of Systematic Reviews 2008, Issue 3.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"key": "e_1_3_6_3_2_31_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/104973150001000506"
+},
+{
+"key": "e_1_3_6_3_2_32_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1053/apmr.2000.20629"
+},
+{
+"key": "e_1_3_6_3_2_33_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0197-2456(94)00031-W"
+},
+{
+"key": "e_1_3_6_3_2_34_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0140-6736(99)04149-5"
+},
+{
+"issue": "2",
+"key": "e_1_3_6_3_2_35_2",
+"article-title": "Personal assistance for adults (65+) without dementia",
+"author": "Montgomery P",
+"year": "2008",
+"unstructured": "Montgomery P, Mayo-Wilson E, Dennis J. Personal assistance for adults (65+) without dementia. Cochrane Database of Systematic Reviews 2008, Issue 2. [Other: 10.1002/14651858.CD006855.pub2]",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"issue": "3",
+"key": "e_1_3_6_3_2_36_2",
+"article-title": "Personal assistance for children and adolescents (0-18) with intellectual impairments",
+"author": "Montgomery P",
+"year": "2008",
+"unstructured": "Montgomery P, Mayo-Wilson E, Dennis J. Personal assistance for children and adolescents (0-18) with intellectual impairments. Cochrane Database of Systematic Reviews 2008, Issue 3.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"key": "e_1_3_6_3_2_37_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1527-2001.2001.tb00750.x"
+},
+{
+"key": "e_1_3_6_3_2_38_2",
+"article-title": "A framework for development and evaluation of RCTs for complex interventions to improve health",
+"author": "MRC",
+"year": "2000",
+"unstructured": "MRC. A framework for development and evaluation of RCTs for complex interventions to improve health. Medical Research Council 2000.",
+"journal-title": "Medical Research Council"
+},
+{
+"key": "e_1_3_6_3_2_39_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/104420739100200201"
+},
+{
+"key": "e_1_3_6_3_2_40_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/104420739100200201"
+},
+{
+"key": "e_1_3_6_3_2_41_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1007/978-1-349-20895-1"
+},
+{
+"key": "e_1_3_6_3_2_42_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.7326/0003-4819-116-1-78"
+},
+{
+"key": "e_1_3_6_3_2_43_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/09503150008415184"
+},
+{
+"key": "e_1_3_6_3_2_44_2",
+"volume-title": "Independent living and attendant care in Sweden: A consumer perspective: Monograph no. 34",
+"author": "Ratzka A",
+"year": "1986",
+"unstructured": "Ratzka A. Independent living and attendant care in Sweden: A consumer perspective: Monograph no. 34. New York: World Rehabilitation Fund, 1986."
+},
+{
+"key": "e_1_3_6_3_2_45_2",
+"volume-title": "Personlig assistans. En inventering av forskningslaget [Swedish]. [Personal assistance. An overview of research]",
+"author": "Socialstyrelsen",
+"year": "2005",
+"unstructured": "Socialstyrelsen. Personlig assistans. En inventering av forskningslaget [Swedish]. [Personal assistance. An overview of research]. Stockholm: The Swedish National Board of Health and Welfare (Socialstyrelsen), 2005."
+},
+{
+"key": "e_1_3_6_3_2_46_2",
+"volume-title": "State-Trait Anxiety Inventory (Form Y)",
+"author": "Spielberger C",
+"year": "1983",
+"unstructured": "Spielberger C, Gorsuch RL, Lushene R, Vagg PR, Jacobs GA. State-Trait Anxiety Inventory (Form Y). Palo Alto, CA: Consulting Psychologists Press, 1983."
+},
+{
+"key": "e_1_3_6_3_2_47_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0895-4356(01)00377-8"
+},
+{
+"key": "e_1_3_6_3_2_48_2",
+"volume-title": "Disability Statistics Compendium (Statistics on Special Population Groups)",
+"author": "UN",
+"year": "1990",
+"unstructured": "UN. Disability Statistics Compendium (Statistics on Special Population Groups). Department of International Economic and Social Affairs Statistical Office, United Nations 1990."
+},
+{
+"key": "e_1_3_6_3_2_49_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.2105/AJPH.87.3.384"
+},
+{
+"key": "e_1_3_6_3_2_50_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1097/00005650-199206000-00002"
+},
+{
+"issue": "6",
+"key": "e_1_3_6_3_2_51_2",
+"first-page": "519",
+"article-title": "Quantifying handicap: a new measure of long-term rehabilitation outcomes",
+"volume": "73",
+"author": "Whiteneck GG",
+"year": "1992",
+"unstructured": "Whiteneck GG, Charlifue SW, Gerhart AK, Overholser JD, Richardson GN. Quantifying handicap: a new measure of long-term rehabilitation outcomes. Archives of Physical Medicine and Rehabilitation 1992;73(6):519–526.",
+"journal-title": "Archives of Physical Medicine and Rehabilitation"
+},
+{
+"key": "e_1_3_6_3_2_52_2",
+"volume-title": "International classification of functioning, disability and health",
+"author": "WHO",
+"year": "2003",
+"unstructured": "WHO. International classification of functioning, disability and health. Geneva: World Health Organization, 2003."
+},
+{
+"key": "e_1_3_6_3_2_53_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1001/jama.1991.03470010097038"
+},
+{
+"key": "e_1_3_6_3_2_54_2",
+"first-page": "64",
+"article-title": "Direct payments for personal assistance. Findings",
+"author": "Zarb G",
+"year": "1994",
+"unstructured": "Zarb G, Nadash P. Direct payments for personal assistance. Findings: Social Policy Research 1994;64.",
+"journal-title": "Social Policy Research"
+}
+],
+"container-title": "Campbell Systematic Reviews: Better Evidence for a Better World",
+"original-title": [],
+"language": "en",
+"link": [
+{
+"URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.4073%2Fcsr.2008.3",
+"content-type": "application/pdf",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.3",
+"content-type": "application/pdf",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/full-xml/10.4073/csr.2008.3",
+"content-type": "application/xml",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.3",
+"content-type": "unspecified",
+"content-version": "vor",
+"intended-application": "similarity-checking"
+}
+],
+"deposited": {
+"date-parts": [
+[
+2026,
+11,
+18
+]
+],
+"date-time": "2026-11-18T05:36:22Z",
+"timestamp": 1794980182000
+},
+"score": 1,
+"resource": {
+"primary": {
+"URL": "https://journals.sagepub.com/doi/10.4073/csr.2008.3"
+}
+},
+"subtitle": [],
+"short-title": [],
+"issued": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+},
+"references-count": 73,
+"journal-issue": {
+"issue": "1",
+"published-print": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+}
+},
+"alternative-id": [
+"10.4073/csr.2008.3"
+],
+"URL": "http://dx.doi.org/10.4073/csr.2008.3",
+"relation": {},
+"ISSN": [
+"1891-1803",
+"1891-1803"
+],
+"subject": [],
+"container-title-short": "Campbell Systematic Reviews: Better Evidence for a Better World",
+"published": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+},
+"article-number": "csr.2008.3"
+},
+"doi:10.4073/csr.2008.2": {
+"indexed": {
+"date-parts": [
+[
+2026,
+11,
+18
+]
+],
+"date-time": "2026-11-18T06:18:28Z",
+"timestamp": 1794982708904,
+"version": "4.9.1"
+},
+"reference-count": 58,
+"publisher": "SAGE Publications",
+"issue": "1",
+"license": [
+{
+"start": {
+"date-parts": [
+[
+2008,
+6,
+1
+]
+],
+"date-time": "2008-06-01T00:00:00Z",
+"timestamp": 1212278400000
+},
+"content-version": "vor",
+"delay-in-days": 0,
+"URL": "https://creativecommons.org/licenses/by/3.0/"
+},
+{
+"start": {
+"date-parts": [
+[
+2008,
+6,
+1
+]
+],
+"date-time": "2008-06-01T00:00:00Z",
+"timestamp": 1212278400000
+},
+"content-version": "tdm",
+"delay-in-days": 0,
+"URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+}
+],
+"funder": [
+{
+"name": "Unit for Disabilities Issues, The Swedish National Board of Health and Welfare (Socialstyrelsen), Sweden",
+"id": [
+{
+"id": "https://ror.org/01v4pc162",
+"id-type": "ROR",
+"asserted-by": "crossref"
+}
+]
+},
+{
+"name": "The Institute for Evidence-Based Social Work Practice, The Swedish National Board of Health and Welfare (Socialstyrelsen), Sweden",
+"id": [
+{
+"id": "https://ror.org/01v4pc162",
+"id-type": "ROR",
+"asserted-by": "crossref"
+}
+]
+}
+],
+"content-domain": {
+"domain": [],
+"crossmark-restriction": false
+},
+"published-print": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+},
+"abstract": "<jats:sec>\n                    <jats:title/>\n                    <jats:p>Personal assistance is here defined as paid support of at least 20 hours per week for people with impairments. This Cochrane/Campbell systematic review investigated the effectiveness of personal assistance versus any other form of care for adults with both physical and intellectual impairments.</jats:p>\n                    <jats:p>A literature search identified 2 studies that met the inclusion criteria, which included 1,002 participants. They suggested that personal assistance may be preferred over other services; however, some people prefer other models of care.</jats:p>\n                    <jats:p>This review indicates that personal assistance may have some benefits for some recipients and their informal caregivers. Paid assistance might substitute for informal care and cost government more than alternative arrangements; however, the relative total costs to recipients and society are unknown.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Abstract</jats:title>\n                    <jats:sec>\n                      <jats:title>Background</jats:title>\n                      <jats:p>There is a high incidence of impairments among working age adults, and their prevalence is increasing in the West. Many countries offer personal assistance in the form of individualised support for people living in the community by a paid assistant other than a healthcare professional for at least 20 hours per week.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Objectives</jats:title>\n                      <jats:p>To assess the effectiveness of personal assistance for adults with physical and intellectual impairments, and the impacts of personal assistance on others, compared to other interventions.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Search methods</jats:title>\n                      <jats:p>Electronic databases including CENTRAL, MEDLINE, EMBASE, CINAHL, PsycINFO, ERIC, Dissertation Abstracts International and a variety of specialist Swedish databases were searched from 1980 to June 2005; reference lists were checked; 345 experts, organisations, government bodies and charities were contacted in an attempt to locate relevant research.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Selection criteria</jats:title>\n                      <jats:p>Adults (19-64) with permanent physical and intellectual impairments living in the community who require assistance to perform tasks of daily living (e.g., bathing and eating) and participate in normal activities. Controlled studies of personal assistance in which participants were prospectively assigned to study groups and in which control group outcomes were measured concurrently with intervention group outcomes were included.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Data collection and analysis</jats:title>\n                      <jats:p>Titles and abstracts were examined by two reviewers. Outcome data were extracted. Because no two studies made the same comparison, studies were not combined for meta-analyses. Studies were assessed for bias. Results and potential sources of bias are presented for included studies.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Results</jats:title>\n                      <jats:p>Two studies involving 1002 participants compared personal assistance versus usual care. Whilst personal assistance was generally preferred over other services, some people prefer other services. Personal assistance may have some benefits for some recipients and may benefit caregivers. Paid assistance probably substitutes for informal care and may cost government more than alternatives; however, some evidence suggests it may reduce costs. The total costs to recipients and society are unknown.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Authors’ conclusions</jats:title>\n                      <jats:p>Research in this field is limited. Personal assistance is expensive and difficult to organise, especially in places that do not already have services in place, but its total cost relative to other services is unknown. When implementing new programmes, recipients could be randomly assigned to different forms of assistance (e.g. organised by individual users versus organised through a cooperative). While advocates may support personal assistance for myriad reasons, this review demonstrates that further studies are required to determine which models of assistance are most effective and efficient for particular people.</jats:p>\n                    </jats:sec>\n                  </jats:sec>",
+"DOI": "10.4073/csr.2008.2",
+"type": "journal-article",
+"created": {
+"date-parts": [
+[
+2013,
+6,
+27
+]
+],
+"date-time": "2013-06-27T09:17:04Z",
+"timestamp": 1372324624000
+},
+"source": "Crossref",
+"is-referenced-by-count": 3,
+"title": "Personal Assistance for Adults (19-64) with both Physical and Intellectual Impairments",
+"prefix": "10.1177",
+"volume": "4",
+"author": [
+{
+"given": "Evan",
+"family": "Mayo-Wilson",
+"sequence": "first",
+"affiliation": [
+{
+"name": "The Centre for Evidence-Based Intervention, University of Oxford, Oxford, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Paul",
+"family": "Montgomery",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Centre for Evidence-Based Intervention, University of Oxford, Oxford, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jane",
+"family": "Dennis",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "School for Policy Studies, University of Bristol, Bristol, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"member": "179",
+"published-online": {
+"date-parts": [
+[
+2008,
+12,
+31
+]
+]
+},
+"reference": [
+{
+"key": "e_1_3_7_2_2_2_2",
+"unstructured": "Published and unpublished data"
+},
+{
+"key": "e_1_3_7_2_2_3_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00671.x"
+},
+{
+"key": "e_1_3_7_2_2_4_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00673.x"
+},
+{
+"key": "e_1_3_7_2_2_5_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00680.x"
+},
+{
+"key": "e_1_3_7_2_2_6_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00672.x"
+},
+{
+"issue": "1",
+"key": "e_1_3_7_2_2_7_1",
+"article-title": "Consumer enrollment and experiences in the cash and counseling program",
+"volume": "42",
+"author": "Schore J",
+"year": "2007",
+"unstructured": "Schore J, Foster L, Phillips B. Consumer enrollment and experiences in the cash and counseling program. Health Services Research 2007;42 (1 S1): https://doi.org/10.1111/j.475-6773.2006.00679.x.",
+"journal-title": "Health Services Research"
+},
+{
+"key": "e_1_3_7_2_2_8_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.2105/AJPH.73.6.654"
+},
+{
+"key": "e_1_3_7_2_2_9_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.2105/AJPH.73.6.646"
+},
+{
+"key": "e_1_3_7_2_3_2_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00673.x"
+},
+{
+"key": "e_1_3_7_2_3_3_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00673.x"
+},
+{
+"key": "e_1_3_7_3_2_2_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/02674648766780021"
+},
+{
+"key": "e_1_3_7_3_2_3_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/0968759032000052897"
+},
+{
+"key": "e_1_3_7_3_2_4_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/104973159400400209"
+},
+{
+"issue": "12",
+"key": "e_1_3_7_3_2_5_2",
+"first-page": "1571",
+"article-title": "Prevalence of disabilities and associated health conditions among adults-United States, 1999",
+"volume": "285",
+"author": "Centers for Disease Control and Prevention",
+"year": "2001",
+"unstructured": "Centers for Disease Control and Prevention. Prevalence of disabilities and associated health conditions among adults-United States, 1999. JAMA 2001;285(12):1571–2.",
+"journal-title": "JAMA"
+},
+{
+"issue": "7",
+"key": "e_1_3_7_3_2_6_2",
+"first-page": "120",
+"article-title": "Prevalence of disabilities and associated health conditions among adults-United States, 1999",
+"volume": "50",
+"author": "Centers for Disease Control and Prevention",
+"year": "2001",
+"unstructured": "Centers for Disease Control and Prevention. Prevalence of disabilities and associated health conditions among adults-United States, 1999. Morbidity and Mortality Weekly Report 2001;50(7):120–5.",
+"journal-title": "Morbidity and Mortality Weekly Report"
+},
+{
+"key": "e_1_3_7_3_2_7_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2005.tb01078.x"
+},
+{
+"issue": "6970",
+"key": "e_1_3_7_3_2_8_2",
+"first-page": "1677",
+"article-title": "The miracle of DICE therapy for acute stroke: fact or fictional product of subgroup analysis?",
+"volume": "309",
+"author": "Counsell C",
+"year": "1994",
+"unstructured": "Counsell C, Clarke M, Slattery J, Sandercock P. The miracle of DICE therapy for acute stroke: fact or fictional product of subgroup analysis? BMJ Clinical Research 1994;309(6970):1677–81.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_7_3_2_9_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0272-7358(97)00043-3"
+},
+{
+"key": "e_1_3_7_3_2_10_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3310/hta7270"
+},
+{
+"key": "e_1_3_7_3_2_11_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/j.jclinepi.2005.01.016"
+},
+{
+"key": "e_1_3_7_3_2_12_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/jech.2003.008466"
+},
+{
+"key": "e_1_3_7_3_2_13_2",
+"volume-title": "European Union",
+"author": "Dupré D",
+"year": "2003",
+"unstructured": "Dupré D, Karjalainen A. European Union. Luxembourg: EuroStat, 2003 (25 Nov)."
+},
+{
+"issue": "7109",
+"key": "e_1_3_7_3_2_14_2",
+"first-page": "629",
+"article-title": "Bias in meta-analysis detected by a simple, graphical test",
+"volume": "315",
+"author": "Egger M",
+"year": "1997",
+"unstructured": "Egger M, Davey Smith G, Schneider M, Minder C. Bias in meta-analysis detected by a simple, graphical test. BMJ Clinical Research 1997;315(7109):629–34.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"issue": "9",
+"key": "e_1_3_7_3_2_15_2",
+"first-page": "456",
+"article-title": "Functional performance assessment: a program approach",
+"volume": "62",
+"author": "Harvey RF",
+"year": "1981",
+"unstructured": "Harvey RF, Jellinek HM. Functional performance assessment: a program approach. Archives of Physical Medicine and Rehabilitation 1981;62(9):456–60.",
+"journal-title": "Archives of Physical Medicine and Rehabilitation"
+},
+{
+"key": "e_1_3_7_3_2_16_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0003-9993(93)90153-2"
+},
+{
+"key": "e_1_3_7_3_2_17_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1002/sim.1186"
+},
+{
+"key": "e_1_3_7_3_2_18_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/bmj.327.7414.557"
+},
+{
+"key": "e_1_3_7_3_2_19_2",
+"volume-title": "The Cochrane Library",
+"author": "Higgins JPT",
+"year": "2005",
+"unstructured": "Higgins JPT, Green S, editors. Cochrane Handbook for Systematic Reviews of Interventions 4.2.5 [updated May 2005]. In: The Cochrane Library, Issue 3. Chichester, UK: John Wiley & Sons, Ltd, 2005."
+},
+{
+"key": "e_1_3_7_3_2_20_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1093/heapro/dai022"
+},
+{
+"issue": "7303",
+"key": "e_1_3_7_3_2_21_2",
+"first-page": "42",
+"article-title": "Systematic reviews in health care: Assessing the quality of controlled clinical trials",
+"volume": "323",
+"author": "Juni P",
+"year": "2001",
+"unstructured": "Juni P, Altman DG, Egger M. Systematic reviews in health care: Assessing the quality of controlled clinical trials. BMJ Clinical Research 2001;323(7303):42–6.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_7_3_2_22_2",
+"first-page": "1",
+"article-title": "Trends in disability rates in the United States, 1970-1994",
+"volume": "17",
+"author": "Kaye H",
+"year": "1996",
+"unstructured": "Kaye H, LaPlante M, Carlson D, Wenger B. Trends in disability rates in the United States, 1970-1994. Disability Statistics Abstracts 1996;17:1–6.",
+"journal-title": "Disability Statistics Abstracts"
+},
+{
+"key": "e_1_3_7_3_2_23_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/107937390002300202"
+},
+{
+"key": "e_1_3_7_3_2_24_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/1475-6773.029"
+},
+{
+"key": "e_1_3_7_3_2_25_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0003-9993(94)90384-0"
+},
+{
+"key": "e_1_3_7_3_2_26_2",
+"first-page": "61",
+"article-title": "Functional evaluation: The Barthel Index",
+"volume": "14",
+"author": "Mahoney F",
+"year": "1965",
+"unstructured": "Mahoney F, Barthel D. Functional evaluation: The Barthel Index. Maryland State Medical Journal 1965;14:61–5.",
+"journal-title": "Maryland State Medical Journal"
+},
+{
+"key": "e_1_3_7_3_2_27_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0197-2456(94)00031-W"
+},
+{
+"key": "e_1_3_7_3_2_28_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0140-6736(99)04149-5"
+},
+{
+"key": "e_1_3_7_3_2_29_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1527-2001.2001.tb00750.x"
+},
+{
+"key": "e_1_3_7_3_2_30_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1046/j.1365-2788.1998.00116.x"
+},
+{
+"key": "e_1_3_7_3_2_31_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1192/bjp.177.5.452"
+},
+{
+"key": "e_1_3_7_3_2_32_2",
+"article-title": "A framework for development and evaluation of RCTs for complex interventions to improve health",
+"author": "MRC",
+"year": "2000",
+"unstructured": "MRC. A framework for development and evaluation of RCTs for complex interventions to improve health. Medical Research Council 2000.",
+"journal-title": "Medical Research Council"
+},
+{
+"key": "e_1_3_7_3_2_33_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/104420739100200201"
+},
+{
+"key": "e_1_3_7_3_2_34_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1007/978-1-349-20895-1"
+},
+{
+"key": "e_1_3_7_3_2_35_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.7326/0003-4819-116-1-78"
+},
+{
+"key": "e_1_3_7_3_2_36_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/09503150008415184"
+},
+{
+"key": "e_1_3_7_3_2_37_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1046/j.1365-2788.1998.00146.x"
+},
+{
+"key": "e_1_3_7_3_2_38_2",
+"volume-title": "Independent living and attendant care in Sweden: A consumer perspective: Monograph no. 34",
+"author": "Ratzka A",
+"year": "1986",
+"unstructured": "Ratzka A. Independent living and attendant care in Sweden: A consumer perspective: Monograph no. 34. New York: World Rehabilitation Fund, 1986."
+},
+{
+"key": "e_1_3_7_3_2_39_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3310/hta5060"
+},
+{
+"key": "e_1_3_7_3_2_40_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1192/bjp.180.1.61"
+},
+{
+"key": "e_1_3_7_3_2_41_2",
+"volume-title": "Personlig assistans. En inventering av forskningslaget (Swedish). [Personal assistance. An overview of research]",
+"author": "Socialstyrelsen",
+"year": "2005",
+"unstructured": "Socialstyrelsen. Personlig assistans. En inventering av forskningslaget (Swedish). [Personal assistance. An overview of research]. Stockholm: The Swedish National Board of Health and Welfare (Socialstyrelsen), 2005."
+},
+{
+"key": "e_1_3_7_3_2_42_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0895-4356(01)00377-8"
+},
+{
+"key": "e_1_3_7_3_2_43_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1093/oxfordjournals.aje.a009539"
+},
+{
+"key": "e_1_3_7_3_2_44_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1007/BF01046389"
+},
+{
+"key": "e_1_3_7_3_2_45_2",
+"volume-title": "Department of International Economic and Social Affairs Statistical Office",
+"author": "UN. Disability Statistics Compendium (Statistics on Special Population Groups)",
+"year": "1990",
+"unstructured": "UN. Disability Statistics Compendium (Statistics on Special Population Groups). Department of International Economic and Social Affairs Statistical Office, United Nations 1990."
+},
+{
+"key": "e_1_3_7_3_2_46_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1097/00005650-199206000-00002"
+},
+{
+"key": "e_1_3_7_3_2_47_2",
+"volume-title": "International classification of functioning, disability and health",
+"author": "WHO",
+"year": "2003",
+"unstructured": "WHO. International classification of functioning, disability and health. Geneva: World Health Organization, 2003."
+},
+{
+"key": "e_1_3_7_3_2_48_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1001/jama.1991.03470010097038"
+},
+{
+"key": "e_1_3_7_3_2_49_2",
+"first-page": "64",
+"volume-title": "Direct payments for personal assistance",
+"author": "Zarb G",
+"year": "1994",
+"unstructured": "Zarb G, Nadash P. Direct payments for personal assistance. Findings: Social Policy Research 1994;64."
+}
+],
+"container-title": "Campbell Systematic Reviews: Better Evidence for a Better World",
+"original-title": [],
+"language": "en",
+"link": [
+{
+"URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.4073%2Fcsr.2008.2",
+"content-type": "application/pdf",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.2",
+"content-type": "application/pdf",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/full-xml/10.4073/csr.2008.2",
+"content-type": "application/xml",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.2",
+"content-type": "unspecified",
+"content-version": "vor",
+"intended-application": "similarity-checking"
+}
+],
+"deposited": {
+"date-parts": [
+[
+2026,
+11,
+18
+]
+],
+"date-time": "2026-11-18T05:36:05Z",
+"timestamp": 1794980165000
+},
+"score": 1,
+"resource": {
+"primary": {
+"URL": "https://journals.sagepub.com/doi/10.4073/csr.2008.2"
+}
+},
+"subtitle": [],
+"short-title": [],
+"issued": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+},
+"references-count": 58,
+"journal-issue": {
+"issue": "1",
+"published-print": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+}
+},
+"alternative-id": [
+"10.4073/csr.2008.2"
+],
+"URL": "http://dx.doi.org/10.4073/csr.2008.2",
+"relation": {},
+"ISSN": [
+"1891-1803",
+"1891-1803"
+],
+"subject": [],
+"container-title-short": "Campbell Systematic Reviews: Better Evidence for a Better World",
+"published": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+},
+"article-number": "csr.2008.2"
+},
+"doi:10.4073/csr.2008.1": {
+"indexed": {
+"date-parts": [
+[
+2026,
+11,
+18
+]
+],
+"date-time": "2026-11-18T12:17:02Z",
+"timestamp": 1795004222266,
+"version": "4.9.1"
+},
+"reference-count": 74,
+"publisher": "SAGE Publications",
+"issue": "1",
+"license": [
+{
+"start": {
+"date-parts": [
+[
+2008,
+3,
+2
+]
+],
+"date-time": "2008-03-02T00:00:00Z",
+"timestamp": 1204416000000
+},
+"content-version": "vor",
+"delay-in-days": 0,
+"URL": "https://creativecommons.org/licenses/by/3.0/"
+},
+{
+"start": {
+"date-parts": [
+[
+2008,
+3,
+2
+]
+],
+"date-time": "2008-03-02T00:00:00Z",
+"timestamp": 1204416000000
+},
+"content-version": "tdm",
+"delay-in-days": 0,
+"URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+}
+],
+"funder": [
+{
+"name": "Centre for Evidence-Based Intervention, University of Oxford, United Kingdom"
+},
+{
+"name": "Unit for Disabilities Issues, The National Board of Health and Welfare (Socialstyrelsen), Sweden",
+"id": [
+{
+"id": "https://ror.org/01v4pc162",
+"id-type": "ROR",
+"asserted-by": "crossref"
+}
+]
+},
+{
+"name": "The Institute for Evidence-Based Social Work Practice, The National Board of Health and Welfare (Socialstyrelsen), Sweden",
+"id": [
+{
+"id": "https://ror.org/01v4pc162",
+"id-type": "ROR",
+"asserted-by": "crossref"
+}
+]
+}
+],
+"content-domain": {
+"domain": [],
+"crossmark-restriction": false
+},
+"published-print": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+},
+"abstract": "<jats:sec>\n                    <jats:title/>\n                    <jats:p>Personal assistance is paid support of at least 20 hours per week for people with impairments. This review investigated the effectiveness of personal assistance versus any other form of care for older adults (65+).</jats:p>\n                    <jats:p>An exhaustive literature search identified 4 studies that met the inclusion criteria, which included 1,642 participants. They suggested that personal assistance may be preferred over other services; however, some people prefer other models of care. This review indicates that personal assistance probably has some benefits for some recipients and their informal caregivers. Paid assistance might substitute for informal care and cost government more than alternative arrangements; however, the relative total costs to recipients and society are unknown.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Abstract</jats:title>\n                    <jats:sec>\n                      <jats:title>Background</jats:title>\n                      <jats:p>There is a high prevalence of impairments among people 65+, and the elderly population is increasing in the West. Many countries offer personal assistance, individualised support for people living in the community by a paid assistant other than a healthcare professional for at least 20 hours per week.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Objectives</jats:title>\n                      <jats:p>To assess the effectiveness of personal assistance for older adults with impairments, and the impacts of personal assistance on others, compared to other interventions.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Search strategy</jats:title>\n                      <jats:p>Electronic databases including CENTRAL, MEDLINE, EMBASE, CINAHL, PsycINFO, ERIC, Dissertation Abstracts International and a variety of specialist Swedish databases were searched from 1980 to June 2005; reference lists were checked; 345 experts, organisations, government bodies and charities were contacted in an attempt to locate relevant research.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Selection criteria</jats:title>\n                      <jats:p>This review included older adults (65+) living in the community who require assistance to perform tasks of daily living (e.g., bathing and eating) and participate in normal activities due to permanent impairments. Controlled studies of personal assistance in which participants were prospectively assigned to study groups and in which control group outcomes were measured concurrently with intervention group outcomes were included.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Data collection &amp; analysis</jats:title>\n                      <jats:p>Titles and abstracts were examined by two reviewers. Outcomes data were extracted. Because they made different comparisons, studies were not combined for meta-analyses. Studies were assessed for the possibility of bias. Results and potential sources of bias are presented for included studies.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Main results</jats:title>\n                      <jats:p>Four studies involving 1642 participants made three eligible comparisons: (i) personal assistance versus usual care, (ii) personal assistance versus nursing homes, and (iii) personal assistance versus ‘cluster care’. One was an RCT, three were non-randomised. Personal assistance was generally preferred over other services; however, some people prefer other models of care. This review indicates that personal assistance probably has some benefits for some recipients and caregivers. Paid assistance probably substitutes for informal care and may cost government more than alternatives; however, the total costs to recipients and society are currently unknown.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Reviewers’ conclusions</jats:title>\n                      <jats:p>Research in this field is limited. Personal assistance is expensive and difficult to organise, especially in places that do not already have services in place. When implementing new programmes, recipients could be randomly assigned to different forms of assistance. While advocates may support personal assistance for myriad reasons, this review demonstrates that further studies are required to determine which models of personal assistance are most effective and efficient.</jats:p>\n                    </jats:sec>\n                  </jats:sec>",
+"DOI": "10.4073/csr.2008.1",
+"type": "journal-article",
+"created": {
+"date-parts": [
+[
+2013,
+6,
+27
+]
+],
+"date-time": "2013-06-27T09:18:02Z",
+"timestamp": 1372324682000
+},
+"source": "Crossref",
+"is-referenced-by-count": 2,
+"title": "Personal Assistance for Older Adults (65+) Without Dementia",
+"prefix": "10.1177",
+"volume": "4",
+"author": [
+{
+"given": "Paul",
+"family": "Montgomery",
+"sequence": "first",
+"affiliation": [
+{
+"name": "The Centre for Evidence-Based Intervention, University of Oxford, Barnett House, 32 Wellington Square, Oxford, UK, OX1 2ER"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Evan",
+"family": "Mayo-Wilson",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Centre for Evidence-Based Intervention, University of Oxford, Barnett House, 32 Wellington Square, Oxford, UK, OX1 2ER"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jane",
+"family": "Dennis",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "School for Policy Studies, University of Bristol, 8 Priory Road, Bristol, UK, BS8 1TZ"
+},
+{
+"name": "86 Cranbrook Road, Bristol, UK, BS6 7DB"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"member": "179",
+"published-online": {
+"date-parts": [
+[
+2008,
+3,
+2
+]
+]
+},
+"reference": [
+{
+"key": "e_1_3_8_2_2_2_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1532-5415.1987.tb04659.x"
+},
+{
+"key": "e_1_3_8_2_2_3_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00671.x"
+},
+{
+"key": "e_1_3_8_2_2_4_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00673.x"
+},
+{
+"key": "e_1_3_8_2_2_5_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00680.x"
+},
+{
+"key": "e_1_3_8_2_2_6_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00672.x"
+},
+{
+"issue": "1",
+"key": "e_1_3_8_2_2_7_1",
+"article-title": "Consumer enrollment and experiences in the cash and counseling program",
+"volume": "42",
+"author": "Schore J",
+"year": "2007",
+"unstructured": "Schore J, Foster L, Phillips B. Consumer enrollment and experiences in the cash and counseling program. Health Services Research 2007;42 (1 S1): https://doi.org/10.1111/j.475-6773.2006.00679.x.",
+"journal-title": "Health Services Research"
+},
+{
+"issue": "4",
+"key": "e_1_3_8_2_2_8_2",
+"first-page": "489",
+"article-title": "Medicaid-funded home care for the frail elderly and disabled: Evaluating the cost savings and outcomes of a service delivery reform",
+"volume": "31",
+"author": "Feldman PH",
+"year": "1996",
+"unstructured": "* Feldman PH, Latimer E, Davidson H. Medicaid-funded home care for the frail elderly and disabled: Evaluating the cost savings and outcomes of a service delivery reform. Health Services Research 1996;31(4):489–508.",
+"journal-title": "Health Services Research"
+},
+{
+"key": "e_1_3_8_2_2_9_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.2105/AJPH.73.6.654"
+},
+{
+"key": "e_1_3_8_2_2_10_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.2105/AJPH.73.6.646"
+},
+{
+"issue": "1",
+"key": "e_1_3_8_2_3_2_2",
+"first-page": "143",
+"article-title": "The evaluation of the national long term care demonstration: 9. The effect of channeling on mortality, functioning, and well-being",
+"volume": "23",
+"author": "Applebaum R",
+"year": "1988",
+"unstructured": "Applebaum R, Christianson J, Harrigan M, Schore J. The evaluation of the national long term care demonstration: 9. The effect of channeling on mortality, functioning, and well-being. Health Services Research 1988;23(1):143–60.",
+"journal-title": "Health Services Research"
+},
+{
+"issue": "1",
+"key": "e_1_3_8_2_3_3_1",
+"first-page": "51",
+"article-title": "The evaluation of the national long-term care demonstration: 3. Recruitment and characteristics of channeling clients",
+"volume": "23",
+"author": "Applebaum R",
+"year": "1988",
+"unstructured": "Applebaum R. The evaluation of the national long-term care demonstration: 3. Recruitment and characteristics of channeling clients. Health Services Research 1988;23(1):51–66.",
+"journal-title": "Health Services Research"
+},
+{
+"issue": "1",
+"key": "e_1_3_8_2_3_4_1",
+"first-page": "23",
+"article-title": "The evaluation of the national long term care demonstration: 2. Estimation methodology",
+"volume": "23",
+"author": "Brown R",
+"year": "1988",
+"unstructured": "Brown R. The evaluation of the national long term care demonstration: 2. Estimation methodology. Health Services Research 1988;23(1):23–50.",
+"journal-title": "Health Services Research"
+},
+{
+"issue": "1",
+"key": "e_1_3_8_2_3_5_1",
+"first-page": "1",
+"article-title": "The evaluation of the national long term care demonstration: 1. An overview of the channeling demonstration and its evaluation",
+"volume": "23",
+"author": "Carcagno G",
+"year": "1988",
+"unstructured": "* Carcagno G, Kemper P. The evaluation of the national long term care demonstration: 1. An overview of the channeling demonstration and its evaluation. Health Services Research 1988;23(1):1–22.",
+"journal-title": "Health Services Research"
+},
+{
+"issue": "1",
+"key": "e_1_3_8_2_3_6_1",
+"first-page": "99",
+"article-title": "The evaluation of the national long-term care demonstration: 6. The effect of channeling on informal caregiving",
+"volume": "23",
+"author": "Christianson JB",
+"year": "1988",
+"unstructured": "Christianson JB. The evaluation of the national long-term care demonstration: 6. The effect of channeling on informal caregiving. Health Services Research 1988;23(1):99–118.",
+"journal-title": "Health Services Research"
+},
+{
+"issue": "1",
+"key": "e_1_3_8_2_3_7_1",
+"first-page": "83",
+"article-title": "The evaluation of the national long-term care demonstration: 5. Formal community services under channeling",
+"volume": "23",
+"author": "Corson W",
+"year": "1988",
+"unstructured": "Corson W, Grannemann T, Holden N. The evaluation of the national long-term care demonstration: 5. Formal community services under channeling. Health Services Research 1988;23(1):83–98.",
+"journal-title": "Health Services Research"
+},
+{
+"issue": "1",
+"key": "e_1_3_8_2_3_8_1",
+"first-page": "67",
+"article-title": "The evaluation of the national long-term care demonstration: 4. Case management under channeling",
+"volume": "23",
+"author": "Phillips B",
+"year": "1988",
+"unstructured": "Phillips B, Kemper P, Applebaum R. The evaluation of the national long-term care demonstration: 4. Case management under channeling. Health Services Research 1988;23(1):67–82.",
+"journal-title": "Health Services Research"
+},
+{
+"issue": "1",
+"key": "e_1_3_8_2_3_9_1",
+"first-page": "129",
+"article-title": "The evaluation of the national long term care demonstration: 8. The effect of channeling on health and long-term care costs",
+"volume": "23",
+"author": "Thornton C",
+"year": "1988",
+"unstructured": "Thornton C, Dunstan S, Kemper P. The evaluation of the national long term care demonstration: 8. The effect of channeling on health and long-term care costs. Health Services Research 1988;23(1):129–42.",
+"journal-title": "Health Services Research"
+},
+{
+"issue": "1",
+"key": "e_1_3_8_2_3_10_1",
+"first-page": "119",
+"article-title": "The evaluation of the national long term care demonstration: 7. The effect of channeling on the use of nursing homes, hospitals, and other medical services",
+"volume": "23",
+"author": "Wooldridge J",
+"year": "1988",
+"unstructured": "Wooldridge J, Schore J. The evaluation of the national long term care demonstration: 7. The effect of channeling on the use of nursing homes, hospitals, and other medical services. Health Services Research 1988;23(1):119–28.",
+"journal-title": "Health Services Research"
+},
+{
+"key": "e_1_3_8_2_3_11_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1097/00005650-198405000-00010"
+},
+{
+"key": "e_1_3_8_2_3_12_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1300/J027v15n02_07"
+},
+{
+"key": "e_1_3_8_2_3_13_2",
+"volume-title": "School of Social Work",
+"author": "Sherwood D",
+"year": "1980",
+"unstructured": "Sherwood D. The effects of homemaker and day care services of the associtation of elderly recipients with their family networks. School of Social Work. The University of Texas at Austin 1980."
+},
+{
+"key": "e_1_3_8_2_3_14_1",
+"volume-title": "Department of Health, Education, and Welfare. Office of Health Research, Statistics, and Technology",
+"author": "Weissert W",
+"unstructured": "* Weissert W, Wan T, Livieratos B. Effects and costs of day care and homemaker services for the chronically ill: A randomized experiment; NCHSR research report series. Department of Health, Education, and Welfare. Office of Health Research, Statistics, and Technology. National Center for Health Services Research. Hayattsville, Maryland:DHEW Publication No (PHS) 79-3258."
+},
+{
+"key": "e_1_3_8_3_2_2_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/02674648766780021"
+},
+{
+"key": "e_1_3_8_3_2_3_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1093/geront/43.3.335"
+},
+{
+"issue": "1",
+"key": "e_1_3_8_3_2_4_2",
+"first-page": "37",
+"article-title": "On the relationship of adult daughters to their mothers",
+"volume": "21",
+"author": "Barnett R",
+"year": "1988",
+"unstructured": "Barnett R. On the relationship of adult daughters to their mothers. Journal of Geriatric Psychiatry 1988;21(1):37–72.",
+"journal-title": "Journal of Geriatric Psychiatry"
+},
+{
+"issue": "12",
+"key": "e_1_3_8_3_2_5_2",
+"first-page": "1571",
+"article-title": "Prevalence of disabilities and associated health conditions among adults-United States, 1999",
+"volume": "285",
+"author": "Centers for Disease Control and Prevention",
+"year": "2001",
+"unstructured": "Centers for Disease Control and Prevention. Prevalence of disabilities and associated health conditions among adults-United States, 1999. JAMA 2001;285(12):1571–2.",
+"journal-title": "JAMA"
+},
+{
+"key": "e_1_3_8_3_2_6_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1532-5415.1986.tb04303.x"
+},
+{
+"key": "e_1_3_8_3_2_7_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2005.tb01078.x"
+},
+{
+"issue": "6970",
+"key": "e_1_3_8_3_2_8_2",
+"first-page": "1677",
+"article-title": "The miracle of DICE therapy for acute stroke: fact or fictional product of subgroup analysis?",
+"volume": "309",
+"author": "Counsell C",
+"year": "1994",
+"unstructured": "Counsell C, Clarke M, Slattery J, Sandercock P. The miracle of DICE therapy for acute stroke: fact or fictional product of subgroup analysis? BMJ Clinical Research 1994;309(6970):1677–81.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_8_3_2_9_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0272-7358(97)00043-3"
+},
+{
+"key": "e_1_3_8_3_2_10_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3310/hta7270"
+},
+{
+"key": "e_1_3_8_3_2_11_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/j.jclinepi.2005.01.016"
+},
+{
+"key": "e_1_3_8_3_2_12_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/jech.2003.008466"
+},
+{
+"issue": "7109",
+"key": "e_1_3_8_3_2_13_2",
+"first-page": "629",
+"article-title": "Bias in meta-analysis detected by a simple, graphical test",
+"volume": "315",
+"author": "Egger M",
+"year": "1997",
+"unstructured": "Egger M, Davey Smith G, Schneider M, Minder C. Bias in meta-analysis detected by a simple, graphical test. BMJ Clinical Research 1997;315(7109):629–34.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_8_3_2_14_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0022-3956(75)90026-6"
+},
+{
+"key": "e_1_3_8_3_2_15_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1017/S0033291700021644"
+},
+{
+"key": "e_1_3_8_3_2_16_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3233/NRE-2004-19205"
+},
+{
+"key": "e_1_3_8_3_2_17_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0003-9993(93)90153-2"
+},
+{
+"key": "e_1_3_8_3_2_18_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1002/sim.1186"
+},
+{
+"key": "e_1_3_8_3_2_19_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/bmj.327.7414.557"
+},
+{
+"key": "e_1_3_8_3_2_20_2",
+"volume-title": "The Cochrane Library",
+"author": "Higgins JPT",
+"year": "2005",
+"unstructured": "Higgins JPT, Green S, editors. Cochrane Handbook for Systematic Reviews of Interventions 4.2.5 [updated May 2005]. In: The Cochrane Library, Issue 3. Chichester, UK: John Wiley & Sons, Ltd, 2005."
+},
+{
+"key": "e_1_3_8_3_2_21_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1093/heapro/dai022"
+},
+{
+"issue": "7303",
+"key": "e_1_3_8_3_2_22_2",
+"first-page": "42",
+"article-title": "Systematic reviews in health care: Assessing the quality of controlled clinical trials",
+"volume": "323",
+"author": "Juni P",
+"year": "2001",
+"unstructured": "Juni P, Altman DG, Egger M. Systematic reviews in health care: Assessing the quality of controlled clinical trials. BMJ Clinical Research 2001;323(7303):42–6.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_8_3_2_23_2",
+"volume-title": "Research, planning and action for the elderly",
+"author": "Kastenbaum R",
+"year": "1972",
+"unstructured": "Kastenbaum R, Sherwood S. VIRO: A scale for assessing interview behavior of elderly people. In: Kent D, Kastenbaum R, editor(s). Research, planning and action for the elderly. New York: Behavioral Publications, 1972."
+},
+{
+"key": "e_1_3_8_3_2_24_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1001/jama.1963.03060120024016"
+},
+{
+"key": "e_1_3_8_3_2_25_2",
+"first-page": "1",
+"article-title": "Trends in disability rates in the United States, 1970-1994",
+"volume": "17",
+"author": "Kaye H",
+"year": "1996",
+"unstructured": "Kaye H, LaPlante M, Carlson D, Wenger B. Trends in disability rates in the United States, 1970-1994. Disability Statistics Abstracts 1996;17:1–6.",
+"journal-title": "Disability Statistics Abstracts"
+},
+{
+"key": "e_1_3_8_3_2_26_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/107937390002300202"
+},
+{
+"key": "e_1_3_8_3_2_27_2",
+"first-page": "1",
+"article-title": "Who cares for the elderly: A comparative study among EU countries",
+"volume": "24",
+"author": "Ko CF",
+"year": "2002",
+"unstructured": "Ko CF. Who cares for the elderly: A comparative study among EU countries. Journal of Population Studies 2002;24:1–32.",
+"journal-title": "Journal of Population Studies"
+},
+{
+"key": "e_1_3_8_3_2_28_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/1475-6773.029"
+},
+{
+"key": "e_1_3_8_3_2_29_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0003-9993(94)90384-0"
+},
+{
+"key": "e_1_3_8_3_2_30_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0197-2456(94)00031-W"
+},
+{
+"key": "e_1_3_8_3_2_31_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0140-6736(99)04149-5"
+},
+{
+"key": "e_1_3_8_3_2_32_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1600-0447.1991.tb01429.x"
+},
+{
+"key": "e_1_3_8_3_2_33_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1527-2001.2001.tb00750.x"
+},
+{
+"key": "e_1_3_8_3_2_34_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1046/j.1365-2788.1998.00116.x"
+},
+{
+"key": "e_1_3_8_3_2_35_2",
+"article-title": "A framework for development and evaluation of RCTs for complex interventions to improve health",
+"author": "MRC",
+"year": "2000",
+"unstructured": "MRC. A framework for development and evaluation of RCTs for complex interventions to improve health. Medical Research Council 2000.",
+"journal-title": "Medical Research Council"
+},
+{
+"key": "e_1_3_8_3_2_36_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/104420739100200201"
+},
+{
+"key": "e_1_3_8_3_2_37_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1007/978-1-349-20895-1"
+},
+{
+"key": "e_1_3_8_3_2_38_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.7326/0003-4819-116-1-78"
+},
+{
+"key": "e_1_3_8_3_2_39_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/09503150008415184"
+},
+{
+"key": "e_1_3_8_3_2_40_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1046/j.1365-2788.1998.00146.x"
+},
+{
+"key": "e_1_3_8_3_2_41_2",
+"volume-title": "Independent living and attendant care in Sweden: A consumer perspective: Monograph no. 34",
+"author": "Ratzka A",
+"year": "1986",
+"unstructured": "Ratzka A. Independent living and attendant care in Sweden: A consumer perspective: Monograph no. 34. New York: World Rehabilitation Fund, 1986."
+},
+{
+"key": "e_1_3_8_3_2_42_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3310/hta5060"
+},
+{
+"key": "e_1_3_8_3_2_43_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3109/03790797909164024"
+},
+{
+"key": "e_1_3_8_3_2_44_2",
+"volume-title": "Personlig assistans. En inventering av forskningslaget. (Sweden) (Personal assistance. An overview of research]",
+"author": "Socialstyrelsen",
+"year": "2005",
+"unstructured": "Socialstyrelsen. Personlig assistans. En inventering av forskningslaget. (Sweden) (Personal assistance. An overview of research]. Stockholm: The Swedish National Board of Health and Welfare (Socialstyrelsen), 2005."
+},
+{
+"key": "e_1_3_8_3_2_45_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0895-4356(01)00377-8"
+},
+{
+"key": "e_1_3_8_3_2_46_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1179/bjms.1987.002"
+},
+{
+"key": "e_1_3_8_3_2_47_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1532-5415.1992.tb01992.x"
+},
+{
+"key": "e_1_3_8_3_2_48_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.2105/AJPH.87.3.384"
+},
+{
+"key": "e_1_3_8_3_2_49_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1097/00005650-199206000-00002"
+},
+{
+"key": "e_1_3_8_3_2_50_2",
+"volume-title": "International classification of functioning, disability and health",
+"author": "WHO",
+"year": "2003",
+"unstructured": "WHO. International classification of functioning, disability and health. Geneva: World Health Organization, 2003."
+},
+{
+"key": "e_1_3_8_3_2_51_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0022-3956(82)90033-4"
+},
+{
+"key": "e_1_3_8_3_2_52_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1001/jama.1991.03470010097038"
+},
+{
+"key": "e_1_3_8_3_2_53_2",
+"first-page": "64",
+"article-title": "Direct payments for personal assistance",
+"author": "Zarb G",
+"year": "1994",
+"unstructured": "Zarb G, Nadash P. Direct payments for personal assistance. Findings: Social Policy Research 1994;64.",
+"journal-title": "Findings: Social Policy Research"
+}
+],
+"container-title": "Campbell Systematic Reviews: Better Evidence for a Better World",
+"original-title": [],
+"language": "en",
+"link": [
+{
+"URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.4073%2Fcsr.2008.1",
+"content-type": "application/pdf",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.1",
+"content-type": "application/pdf",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/full-xml/10.4073/csr.2008.1",
+"content-type": "application/xml",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.1",
+"content-type": "unspecified",
+"content-version": "vor",
+"intended-application": "similarity-checking"
+}
+],
+"deposited": {
+"date-parts": [
+[
+2026,
+11,
+18
+]
+],
+"date-time": "2026-11-18T11:23:17Z",
+"timestamp": 1795000997000
+},
+"score": 1,
+"resource": {
+"primary": {
+"URL": "https://journals.sagepub.com/doi/10.4073/csr.2008.1"
+}
+},
+"subtitle": [],
+"short-title": [],
+"issued": {
+"date-parts": [
+[
+2008,
+3,
+2
+]
+]
+},
+"references-count": 74,
+"journal-issue": {
+"issue": "1",
+"published-print": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+}
+},
+"alternative-id": [
+"10.4073/csr.2008.1"
+],
+"URL": "http://dx.doi.org/10.4073/csr.2008.1",
+"relation": {},
+"ISSN": [
+"1891-1803",
+"1891-1803"
+],
+"subject": [],
+"container-title-short": "Campbell Systematic Reviews: Better Evidence for a Better World",
+"published": {
+"date-parts": [
+[
+2008,
+3,
+2
+]
+]
+},
+"article-number": "csr.2008.1"
+},
+"doi:10.4073/csr.2008.4": {
+"indexed": {
+"date-parts": [
+[
+2026,
+10,
+24
+]
+],
+"date-time": "2026-10-24T02:09:14Z",
+"timestamp": 1792807754974,
+"version": "4.5.0"
+},
+"reference-count": 69,
+"publisher": "SAGE Publications",
+"issue": "1",
+"license": [
+{
+"start": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+],
+"date-time": "2008-02-20T00:00:00Z",
+"timestamp": 1203465600000
+},
+"content-version": "vor",
+"delay-in-days": 0,
+"URL": "https://creativecommons.org/licenses/by/3.0/"
+},
+{
+"start": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+],
+"date-time": "2008-02-20T00:00:00Z",
+"timestamp": 1203465600000
+},
+"content-version": "tdm",
+"delay-in-days": 0,
+"URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+}
+],
+"funder": [
+{
+"name": "Unit for Disabilities Issues, The Swedish National Board of Health and Welfare (Socialstyrelsen), Sweden",
+"id": [
+{
+"id": "https://ror.org/01v4pc162",
+"id-type": "ROR",
+"asserted-by": "crossref"
+}
+]
+},
+{
+"name": "The Institute for Evidence-Based Social Work Practice, The Swedish National Board of Health and Welfare (Socialstyrelsen), Sweden",
+"id": [
+{
+"id": "https://ror.org/01v4pc162",
+"id-type": "ROR",
+"asserted-by": "crossref"
+}
+]
+}
+],
+"content-domain": {
+"domain": [],
+"crossmark-restriction": false
+},
+"published-print": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+},
+"abstract": "<jats:sec>\n                    <jats:title/>\n                    <jats:p>This review investigated the effectiveness of personal assistance versus any other form of care for children and adolescents with intellectual impairments. Personal assistance is here defined as paid support of at least 20 hours per week for people with impairments.</jats:p>\n                    <jats:p>A literature search identified one study that met the inclusion criteria, which included 1,002 participants. It suggested that personal assistance may be preferred over other services; however, some people prefer other models of care. This review indicates that personal assistance may have some benefits for some recipients and their informal caregivers. Paid assistance might substitute for informal care and cost government more than alternative arrangements; however, the relative total costs to recipients and society are unknown. One study supports use of Personal Assistance for children and teens with intellectual impairments: more research is needed.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Abstract</jats:title>\n                    <jats:sec>\n                      <jats:title>Background</jats:title>\n                      <jats:p>There is a high and increasing prevalence of intellectual impairments among children and adolescents in the West. Many countries offer personal assistance in the form of individualised support for people living in the community by a paid assistant other than a healthcare professional for at least 20 hours per week.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Objectives</jats:title>\n                      <jats:p>To assess the effectiveness of personal assistance for children and adolescents with intellectual impairments, and the impacts of personal assistance on others, compared to other interventions.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Search methods</jats:title>\n                      <jats:p>Electronic databases including CENTRAL, MEDLINE, EMBASE, CINAHL, PsycINFO, ERIC, Dissertation Abstracts International and a variety of specialist Swedish databases were searched from 1980 to June 2005; reference lists were checked; 345 experts, organisations, government bodies and charities were contacted in an attempt to locate relevant research.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Selection criteria</jats:title>\n                      <jats:p>Children and adolescents with intellectual impairments (0-18 years) living in the community who require assistance to perform tasks of daily living (e.g., bathing and eating) and participate in normal activities due to permanent impairments. Controlled studies of personal assistance in which participants were prospectively assigned to study groups and in which control group outcomes were measured concurrently with intervention group outcomes were included.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Data collection and analysis</jats:title>\n                      <jats:p>Titles and abstracts were examined by two reviewers. Outcome data were extracted. Studies were assessed for the possibility of bias. Results and potential sources of bias are presented for included studies.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Results</jats:title>\n                      <jats:p>One included study randomised 1002 participants to personal assistance or usual care. Whilst personal assistance was generally preferred over other services, some people prefer other models of care. This review indicates that personal assistance may have some benefits for some recipients and may benefit caregivers. However, near complete dependence on proxy respondents raises concerns about the validity of these results. Paid assistance probably substitutes for informal care and may cost government more than alternatives; however, the total costs to recipients and society are currently unknown.</jats:p>\n                    </jats:sec>\n                    <jats:sec>\n                      <jats:title>Authors’ conclusions</jats:title>\n                      <jats:p>Research in this field is limited. When implementing new programmes, recipients could be randomly assigned to different forms of assistance. While advocates may support personal assistance for myriad reasons, this review demonstrates that further studies are required to determine which models of personal assistance are most effective and efficient for particular people.</jats:p>\n                    </jats:sec>\n                  </jats:sec>",
+"DOI": "10.4073/csr.2008.4",
+"type": "journal-article",
+"created": {
+"date-parts": [
+[
+2013,
+6,
+27
+]
+],
+"date-time": "2013-06-27T09:16:57Z",
+"timestamp": 1372324617000
+},
+"source": "Crossref",
+"is-referenced-by-count": 3,
+"title": "Personal Assistance for Children and Adolescents (0-18) with Intellectual Impairments",
+"prefix": "10.1177",
+"volume": "4",
+"author": [
+{
+"given": "Evan",
+"family": "Mayo-Wilson",
+"sequence": "first",
+"affiliation": [
+{
+"name": "The Centre for Evidence-Based Intervention, University of Oxford, Oxford, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Paul",
+"family": "Montgomery",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Centre for Evidence-Based Intervention, University of Oxford, Oxford, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jane",
+"family": "Dennis",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "School for Policy Studies, University of Bristol, Bristol, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"member": "179",
+"published-online": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+]
+},
+"reference": [
+{
+"key": "e_1_3_6_2_2_2_2",
+"unstructured": "Published and unpublished data"
+},
+{
+"key": "e_1_3_6_2_2_3_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00671.x"
+},
+{
+"key": "e_1_3_6_2_2_4_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00673.x"
+},
+{
+"key": "e_1_3_6_2_2_5_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00680.x"
+},
+{
+"key": "e_1_3_6_2_2_6_1",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1475-6773.2006.00672.x"
+},
+{
+"issue": "1",
+"key": "e_1_3_6_2_2_7_1",
+"article-title": "Consumer enrollment and experiences in the cash and counseling program",
+"volume": "42",
+"author": "Schore J",
+"year": "2007",
+"unstructured": "Schore J, Foster L, Phillips B. Consumer enrollment and experiences in the cash and counseling program. Health Services Research 2007;42 (1 S1): https://doi.org/10.1111/j.475-6773.2006.00679.x.",
+"journal-title": "Health Services Research"
+},
+{
+"key": "e_1_3_6_3_2_2_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/02674648766780021"
+},
+{
+"key": "e_1_3_6_3_2_3_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/adc.66.11.1304"
+},
+{
+"key": "e_1_3_6_3_2_4_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1056/NEJM199311253292201"
+},
+{
+"key": "e_1_3_6_3_2_5_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/0968759032000052897"
+},
+{
+"key": "e_1_3_6_3_2_6_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2005.tb01078.x"
+},
+{
+"issue": "6970",
+"key": "e_1_3_6_3_2_7_2",
+"first-page": "1677",
+"article-title": "The miracle of DICE therapy for acute stroke: fact or fictional product of subgroup analysis?",
+"volume": "309",
+"author": "Counsell C",
+"year": "1994",
+"unstructured": "Counsell C, Clarke M, Slattery J, Sandercock P. The miracle of DICE therapy for acute stroke: fact or fictional product of subgroup analysis? BMJ Clinical Research 1994;309(6970):1677–81.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_6_3_2_8_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0272-7358(97)00043-3"
+},
+{
+"key": "e_1_3_6_3_2_9_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3310/hta7270"
+},
+{
+"key": "e_1_3_6_3_2_10_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/j.jclinepi.2005.01.016"
+},
+{
+"key": "e_1_3_6_3_2_11_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/jech.2003.008466"
+},
+{
+"key": "e_1_3_6_3_2_12_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.5694/j.1326-5377.1995.tb126079.x"
+},
+{
+"issue": "7109",
+"key": "e_1_3_6_3_2_13_2",
+"first-page": "629",
+"article-title": "Bias in meta-analysis detected by a simple, graphical test",
+"volume": "315",
+"author": "Egger M",
+"year": "1997",
+"unstructured": "Egger M, Davey Smith G, Schneider M, Minder C. Bias in meta-analysis detected by a simple, graphical test. BMJ Clinical Research 1997;315(7109):629–34.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_6_3_2_14_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3233/NRE-2004-19205"
+},
+{
+"key": "e_1_3_6_3_2_15_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2004.tb00488.x"
+},
+{
+"key": "e_1_3_6_3_2_16_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1002/sim.1186"
+},
+{
+"key": "e_1_3_6_3_2_17_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/bmj.327.7414.557"
+},
+{
+"key": "e_1_3_6_3_2_18_2",
+"volume-title": "The Cochrane Library",
+"author": "Higgins JPT",
+"year": "2005",
+"unstructured": "Higgins JPT, Green S, editors. Cochrane Handbook for Systematic Reviews of Interventions 4.2.5 [updated May 2005]. In: The Cochrane Library, Issue 3. Chichester, UK: John Wiley & Sons, Ltd, 2005."
+},
+{
+"key": "e_1_3_6_3_2_19_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1023/A:1022354126797"
+},
+{
+"key": "e_1_3_6_3_2_20_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1093/heapro/dai022"
+},
+{
+"issue": "7303",
+"key": "e_1_3_6_3_2_21_2",
+"first-page": "42",
+"article-title": "Systematic reviews in health care: Assessing the quality of controlled clinical trials",
+"volume": "323",
+"author": "Juni P",
+"year": "2001",
+"unstructured": "Juni P, Altman DG, Egger M. Systematic reviews in health care: Assessing the quality of controlled clinical trials. BMJ Clinical Research 2001;323(7303):42–6.",
+"journal-title": "BMJ Clinical Research"
+},
+{
+"key": "e_1_3_6_3_2_22_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/107937390002300202"
+},
+{
+"key": "e_1_3_6_3_2_23_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0140-6736(08)60380-3"
+},
+{
+"issue": "3",
+"key": "e_1_3_6_3_2_24_2",
+"article-title": "Personal assistance for adults (19-64) with physical impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for adults (19-64) with physical impairments. Cochrane Database of Systematic Reviews 2008, Issue 3.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"issue": "3",
+"key": "e_1_3_6_3_2_25_2",
+"article-title": "Personal assistance for children and adolescents (0-18) with both physical and intellectual impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for children and adolescents (0-18) with both physical and intellectual impairments. Cochrane Database of Systematic Reviews 2008, Issue 3.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"issue": "2",
+"key": "e_1_3_6_3_2_26_2",
+"article-title": "Personal assistance for adults (19-64) with both physical and intellectual impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for adults (19-64) with both physical and intellectual impairments. Cochrane Database of Systematic Reviews 2008, Issue 2. Art. No.: CD006860. https://doi.org/10.1002/14651858.CD006860.pub2.",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"issue": "3",
+"key": "e_1_3_6_3_2_27_2",
+"article-title": "Personal assistance for children and adolescents (0-18) with physical impairments",
+"author": "Mayo-Wilson E",
+"year": "2008",
+"unstructured": "Mayo-Wilson E, Montgomery P, Dennis J. Personal assistance for children and adolescents (0-18) with physical impairments. Cochrane Database of Systematic Reviews 2008, Issue 3. [Other: DOI]",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"key": "e_1_3_6_3_2_28_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.105.5.1090"
+},
+{
+"key": "e_1_3_6_3_2_29_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1365-2214.1996.tb00422.x"
+},
+{
+"key": "e_1_3_6_3_2_30_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2004.tb00489.x"
+},
+{
+"key": "e_1_3_6_3_2_31_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/0197-2456(94)00031-W"
+},
+{
+"key": "e_1_3_6_3_2_32_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0140-6736(99)04149-5"
+},
+{
+"issue": "2",
+"key": "e_1_3_6_3_2_33_2",
+"article-title": "Personal assistance for adults (65+) without dementia",
+"author": "Montgomery P",
+"year": "2008",
+"unstructured": "Montgomery P, Mayo-Wilson E, Dennis J. Personal assistance for adults (65+) without dementia. Cochrane Database of Systematic Reviews 2008, Issue 2. Art. No.: CD006855. https://doi.org/10.1002/14651858.CD006855.pub2. [Other:; Other: DOI]",
+"journal-title": "Cochrane Database of Systematic Reviews"
+},
+{
+"key": "e_1_3_6_3_2_34_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1527-2001.2001.tb00750.x"
+},
+{
+"key": "e_1_3_6_3_2_35_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.2005-1286"
+},
+{
+"key": "e_1_3_6_3_2_36_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1192/bjp.177.5.452"
+},
+{
+"key": "e_1_3_6_3_2_37_2",
+"article-title": "A framework for development and evaluation of RCTs for complex interventions to improve health",
+"author": "MRC",
+"year": "2000",
+"unstructured": "MRC. A framework for development and evaluation of RCTs for complex interventions to improve health. Medical Research Council 2000.",
+"journal-title": "Medical Research Council"
+},
+{
+"key": "e_1_3_6_3_2_38_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1352/0047-6765(2004)42<284:PIOCDO>2.0.CO;2"
+},
+{
+"key": "e_1_3_6_3_2_39_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.114.1.79"
+},
+{
+"key": "e_1_3_6_3_2_40_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/104420739100200201"
+},
+{
+"key": "e_1_3_6_3_2_41_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1007/978-1-349-20895-1"
+},
+{
+"key": "e_1_3_6_3_2_42_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.7326/0003-4819-116-1-78"
+},
+{
+"key": "e_1_3_6_3_2_43_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1080/09503150008415184"
+},
+{
+"key": "e_1_3_6_3_2_44_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2002.tb00818.x"
+},
+{
+"key": "e_1_3_6_3_2_45_2",
+"volume-title": "Independent living and attendant care in Sweden: A consumer perspective: Monograph no. 34",
+"author": "Ratzka A",
+"year": "1986",
+"unstructured": "Ratzka A. Independent living and attendant care in Sweden: A consumer perspective: Monograph no. 34. New York: World Rehabilitation Fund, 1986."
+},
+{
+"key": "e_1_3_6_3_2_46_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.102.2.308"
+},
+{
+"key": "e_1_3_6_3_2_47_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.3310/hta5060"
+},
+{
+"key": "e_1_3_6_3_2_48_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1023/A:1016629500708"
+},
+{
+"key": "e_1_3_6_3_2_49_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1093/jpepsy/27.8.699"
+},
+{
+"key": "e_1_3_6_3_2_50_2",
+"volume-title": "Personlig assistans. En inventering av forskningslaget. (Swedish) [Personal assistance. An overview of research]",
+"author": "Socialstyrelsen",
+"year": "2005",
+"unstructured": "Socialstyrelsen. Personlig assistans. En inventering av forskningslaget. (Swedish) [Personal assistance. An overview of research]. Stockholm: The Swedish National Board of Health and Welfare (Socialstyrelsen), 2005."
+},
+{
+"key": "e_1_3_6_3_2_51_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1016/S0895-4356(01)00377-8"
+},
+{
+"key": "e_1_3_6_3_2_52_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1007/BF01046389"
+},
+{
+"key": "e_1_3_6_3_2_53_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1097/00004703-199808000-00006"
+},
+{
+"key": "e_1_3_6_3_2_54_2",
+"volume-title": "Disability Statistics Compendium (Statistics on Special Population Groups)",
+"author": "UN",
+"year": "1990",
+"unstructured": "UN. Disability Statistics Compendium (Statistics on Special Population Groups). Department of International Economic and Social Affairs Statistical Office, United Nations 1990."
+},
+{
+"key": "e_1_3_6_3_2_55_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1111/j.1469-8749.2005.tb01209.x"
+},
+{
+"key": "e_1_3_6_3_2_56_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1097/00005650-199206000-00002"
+},
+{
+"key": "e_1_3_6_3_2_57_2",
+"volume-title": "Disabilities Among Children",
+"author": "Wenger B",
+"year": "1995",
+"unstructured": "Wenger B, Kaye S, LaPlante M. Disabilities Among Children. Disability Statistics Abstract No 15:. U.S. Department of Education 1995."
+},
+{
+"key": "e_1_3_6_3_2_58_2",
+"volume-title": "International classification of functioning, disability and health",
+"author": "WHO",
+"year": "2003",
+"unstructured": "WHO. International classification of functioning, disability and health. Geneva: World Health Organization, 2003."
+},
+{
+"key": "e_1_3_6_3_2_59_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1177/146900470000400403"
+},
+{
+"key": "e_1_3_6_3_2_60_2",
+"first-page": "1181",
+"article-title": "Survival of low-birth-weight infants with neonatal intraventricular hemorrhage: outcome in the preschool years",
+"volume": "137",
+"author": "Williamson W",
+"year": "1983",
+"unstructured": "Williamson W, Desmond M, Wilson G, Murphy M, Rozelle J, Garcia-Prats J. Survival of low-birth-weight infants with neonatal intraventricular hemorrhage: outcome in the preschool years. American Journal of Disabilities in Childhood 1983;137:1181–4.",
+"journal-title": "American Journal of Disabilities in Childhood"
+},
+{
+"key": "e_1_3_6_3_2_61_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1542/peds.2004-0221"
+},
+{
+"key": "e_1_3_6_3_2_62_2",
+"volume-title": "Family stressors, psychosocial functioning, and mental health care utilization among disabled children: Results from the 1994 -1995 national health interview survey, disability supplement [PhD]",
+"author": "Witt WP",
+"year": "2001",
+"unstructured": "Witt WP. Family stressors, psychosocial functioning, and mental health care utilization among disabled children: Results from the 1994 -1995 national health interview survey, disability supplement [PhD]. Baltimore: The Johns Hopkins University, 2001."
+},
+{
+"key": "e_1_3_6_3_2_63_2",
+"doi-asserted-by": "publisher",
+"DOI": "10.1001/jama.1991.03470010097038"
+},
+{
+"key": "e_1_3_6_3_2_64_2",
+"first-page": "64",
+"volume-title": "Direct payments for personal assistance",
+"author": "Zarb G",
+"year": "1994",
+"unstructured": "Zarb G, Nadash P. Direct payments for personal assistance. Findings: Social Policy Research 1994;64."
+}
+],
+"container-title": "Campbell Systematic Reviews: Better Evidence for a Better World",
+"original-title": [],
+"language": "en",
+"link": [
+{
+"URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.4073%2Fcsr.2008.4",
+"content-type": "application/pdf",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.4",
+"content-type": "application/pdf",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/full-xml/10.4073/csr.2008.4",
+"content-type": "application/xml",
+"content-version": "vor",
+"intended-application": "text-mining"
+},
+{
+"URL": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2008.4",
+"content-type": "unspecified",
+"content-version": "vor",
+"intended-application": "similarity-checking"
+}
+],
+"deposited": {
+"date-parts": [
+[
+2026,
+10,
+22
+]
+],
+"date-time": "2026-10-22T16:07:04Z",
+"timestamp": 1792685224000
+},
+"score": 1,
+"resource": {
+"primary": {
+"URL": "https://journals.sagepub.com/doi/10.4073/csr.2008.4"
+}
+},
+"subtitle": [],
+"short-title": [],
+"issued": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+]
+},
+"references-count": 69,
+"journal-issue": {
+"issue": "1",
+"published-print": {
+"date-parts": [
+[
+2008,
+6
+]
+]
+}
+},
+"alternative-id": [
+"10.4073/csr.2008.4"
+],
+"URL": "http://dx.doi.org/10.4073/csr.2008.4",
+"relation": {},
+"ISSN": [
+"1891-1803",
+"1891-1803"
+],
+"subject": [],
+"container-title-short": "Campbell Systematic Reviews: Better Evidence for a Better World",
+"published": {
+"date-parts": [
+[
+2008,
+2,
+20
+]
+]
+},
+"article-number": "csr.2008.4"
 }
 }

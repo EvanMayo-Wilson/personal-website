@@ -4,6 +4,25 @@ _Point-in-time snapshot for picking up mid-project. The durable, always-current
 reference is `CLAUDE.md`; if the two disagree, trust `CLAUDE.md` and treat this
 as stale._
 
+## 2026-12-22 — PDF buttons: the publisher's free copy (waits for Evan's yes)
+
+Desk prompt p-mxw6pgsw (Evan, 20 Dec: publishers should see the reads; the Download button should save citations only), session cli:23fe7af4.
+- **Built, not live:** this section rides on branch `pending/publisher-pdfs` with the change; it reaches `main` only on Evan's answer to Desk
+  `pw-publisher-pdfs-approve` (list: https://claude.ai/artifact/HfLBQ7fKSFj4nKxAmPLG4G). That step's note is the brief for the push.
+- **What changes:** 67 papers whose published version is free at the publisher (Unpaywall `host_type` publisher, `publishedVersion`)
+  get a `content/pdf-overrides.json` entry with the publisher's PDF: 48 were hosted in `docs/papers/`, 12 linked a repository or preprint,
+  7 had no button. 3 more already at the publisher are pinned. 54 hosted papers stay. The hosted files stay on the server.
+- **Download button:** already citations only (RIS, BibTeX, EndNote, CSL-JSON, text); unchanged.
+- **Verification limits:** only 15 of the 67 links pass the script's `%PDF-` check; the rest are bot-walled (Cloudflare, Incapsula, AWS WAF).
+  Evan's Chrome rewrites publisher URLs to `*.libproxy.lib.unc.edu`, so Chrome cannot show public access either.
+- **Review** (Opus, adversarial): 7 findings. Fixed: Campbell (10.4073) DOIs now resolve to SAGE, not Wiley (9 links); two ScienceDirect
+  "free" copies were accepted manuscripts, so those keep the hosted copy; `publisher_oa_pdf()` needs `publishedVersion`; the APA link.
+  Not built: a recurring check of override links (bot walls make it report "needs a person"); NOTE lines show only when someone runs the
+  script, not in the Action's log.
+- **Recorded, not fixed:** some hosted PDFs look like the first page of a full article only (1 page, ~500-900 words): e.g.
+  `10_1016_j_jclinepi_2023_08_004.pdf`, `10_1016_s2215_0366_22_00041_4.pdf`; list with
+  `cd docs/papers && for f in *.pdf; do echo "$(pdfinfo "$f" | awk '/^Pages/{print $2}') $f"; done | sort -n | head -25`. Desk `pw-hosted-pdf-first-page`.
+
 ## 2026-12-11 — Viewing stats: Evan's own traffic left out
 
 Evan, 11 Dec ("exclude my traffic from these analyses"), project-manager session "who is behind the paper-download spikes". How it works: `CLAUDE.md`, "Evan's own traffic".
