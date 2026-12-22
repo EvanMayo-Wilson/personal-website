@@ -4,11 +4,11 @@ _Point-in-time snapshot for picking up mid-project. The durable, always-current
 reference is `CLAUDE.md`; if the two disagree, trust `CLAUDE.md` and treat this
 as stale._
 
-## 2026-12-22 — PDF buttons: the publisher's free copy (waits for Evan's yes)
+## 2026-12-22 — PDF buttons: the publisher's free copy (live)
 
 Desk prompt p-mxw6pgsw (Evan, 20 Dec: publishers should see the reads; the Download button should save citations only), session cli:23fe7af4.
-- **Built, not live:** this section rides on branch `pending/publisher-pdfs` with the change; it reaches `main` only on Evan's answer to Desk
-  `pw-publisher-pdfs-approve` (list: https://claude.ai/artifact/HfLBQ7fKSFj4nKxAmPLG4G). That step's note is the brief for the push.
+- **Live since 22 Dec:** Evan approved the list on Desk `pw-publisher-pdfs-approve` ("Approve all 67", 22 Dec 14:56; list:
+  https://claude.ai/artifact/HfLBQ7fKSFj4nKxAmPLG4G). Check: `git log --oneline -1 --grep "Approve all 67"`.
 - **What changes:** 67 papers whose published version is free at the publisher (Unpaywall `host_type` publisher, `publishedVersion`)
   get a `content/pdf-overrides.json` entry with the publisher's PDF: 48 were hosted in `docs/papers/`, 12 linked a repository or preprint,
   7 had no button. 3 more already at the publisher are pinned. 54 hosted papers stay. The hosted files stay on the server.
