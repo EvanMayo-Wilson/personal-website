@@ -4,8 +4,7 @@
 "pdf": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2858309/ninan_2026_oi_261322_1797009880.61987.pdf"
 },
 "doi:10.1007/s10940-014-9222-9": {
-"citations": 312,
-"pdf": "https://link.springer.com/content/pdf/10.1007/s10940-014-9222-9.pdf"
+"citations": 313
 },
 "doi:10.1007/s11292-005-1615-1": {
 "citations": 252,
@@ -35,7 +34,7 @@
 },
 "doi:10.1038/s41746-026-03318-6": {
 "citations": 1,
-"pdf": "https://www.nature.com/articles/s41746-026-03318-6_reference.pdf"
+"pdf": "https://www.medrxiv.org/content/medrxiv/early/2026/06/15/2026.06.06.26354746.full.pdf"
 },
 "doi:10.1093/bjsw/bct129": {
 "citations": 8,
@@ -198,11 +197,11 @@
 "pdf": "papers/10_1002_14651858_cd008524_pub2.pdf"
 },
 "pmid:21868478": {
-"citations": 409,
+"citations": 411,
 "pdf": "https://www.bmj.com/content/bmj/343/bmj.d5094.full.pdf"
 },
 "pmid:22209829": {
-"citations": 2084,
+"citations": 2087,
 "pdf": "https://www.jmir.org/2011/4/e126/PDF"
 },
 "pmid:23335473": {
@@ -230,8 +229,7 @@
 "pdf": "papers/10_1016_j_jclinepi_2013_03_006.pdf"
 },
 "pmid:23915044": {
-"citations": 53,
-"pdf": "https://trialsjournal.biomedcentral.com/counter/pdf/10.1186/1745-6215-14-242"
+"citations": 53
 },
 "pmid:23947317": {
 "citations": 20,
@@ -242,8 +240,7 @@
 "pdf": "papers/10_1016_s0140_6736_13_61739_0.pdf"
 },
 "pmid:24004579": {
-"citations": 122,
-"pdf": "https://implementationscience.biomedcentral.com/counter/pdf/10.1186/1748-5908-8-99"
+"citations": 122
 },
 "pmid:24018460": {
 "citations": 139,
@@ -258,8 +255,7 @@
 "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/32AC4481B546BF29B23EA4D85B2252DB/S0007125000053034a.pdf/div-class-title-developing-a-reporting-guideline-for-social-and-psychological-intervention-trials-div.pdf"
 },
 "pmid:24528545": {
-"citations": 656,
-"pdf": "https://bmcpsychiatry.biomedcentral.com/counter/pdf/10.1186/1471-244X-14-39"
+"citations": 657
 },
 "pmid:24622676": {
 "citations": 167,
@@ -321,14 +317,14 @@
 },
 "pmid:26346461": {
 "citations": 35,
-"pdf": "https://bmcmedresmethodol.biomedcentral.com/counter/pdf/10.1186/s12874-015-0037-7"
+"pdf": "https://lirias.kuleuven.be/retrieve/d8b7768e-d72a-43fd-840a-61ce7e7b1587"
 },
 "pmid:26360072": {
 "citations": 0,
 "pdf": "https://www.thelancet.com/article/S2215036615000905/pdf"
 },
 "pmid:26361000": {
-"citations": 837,
+"citations": 838,
 "pdf": "https://www.thelancet.com/article/S2215036614703293/pdf"
 },
 "pmid:26407814": {
@@ -340,8 +336,7 @@
 "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140704&type=printable"
 },
 "pmid:26525044": {
-"citations": 17,
-"pdf": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-015-0134-z"
+"citations": 17
 },
 "pmid:26932483": {
 "citations": 180,
@@ -376,15 +371,14 @@
 "pdf": "https://www.jclinepi.com/article/S0895435617307217/pdf"
 },
 "pmid:28870179": {
-"citations": 29,
-"pdf": "https://bmcophthalmol.biomedcentral.com/track/pdf/10.1186/s12886-017-0561-9"
+"citations": 29
 },
 "pmid:29057573": {
 "citations": 159,
 "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jrsm.1277"
 },
 "pmid:29345484": {
-"citations": 2035,
+"citations": 2039,
 "pdf": "https://psycnet.apa.org/fulltext/2018-00750-002.pdf"
 },
 "pmid:29531086": {
@@ -392,8 +386,7 @@
 "pdf": "papers/10_1073_pnas_1708273114.pdf"
 },
 "pmid:29716585": {
-"citations": 42,
-"pdf": "https://bmcmedicine.biomedcentral.com/counter/pdf/10.1186/s12916-018-1042-6"
+"citations": 42
 },
 "pmid:29718639": {
 "citations": 7,
@@ -404,40 +397,36 @@
 "pdf": "https://link.springer.com/content/pdf/10.1186/s40814-018-0284-6.pdf"
 },
 "pmid:30060754": {
-"citations": 376,
-"pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-018-2733-1"
+"citations": 376
 },
 "pmid:30060763": {
-"citations": 424,
-"pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-018-2735-z"
+"citations": 424
 },
 "pmid:30223876": {
-"citations": 21,
-"pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-018-2888-9"
+"citations": 21
 },
 "pmid:30284892": {
 "citations": 2,
 "pdf": "papers/10_1037_amp0000370.pdf"
 },
 "pmid:30565151": {
-"citations": 232,
-"pdf": "https://link.springer.com/content/pdf/10.1007/s11606-018-4738-6.pdf"
+"citations": 232
 },
 "pmid:30826377": {
 "citations": 215,
 "pdf": "papers/10_1016_j_jclinepi_2019_02_011.pdf"
 },
 "pmid:31055175": {
-"citations": 51,
+"citations": 53,
 "pdf": "https://www.jclinepi.com/article/S0895435618311077/pdf"
 },
 "pmid:31055176": {
-"citations": 99,
+"citations": 100,
 "pdf": "https://www.jclinepi.com/article/S0895435618311090/pdf"
 },
 "pmid:31488200": {
-"citations": 40,
-"pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-019-3581-3"
+"citations": 41,
+"pdf": "https://www.researchsquare.com/article/rs-268/v2.pdf?c=1631840346000"
 },
 "pmid:31657841": {
 "citations": 8,
@@ -468,32 +457,33 @@
 "pdf": "https://f1000research.com/articles/9-1235/v1/pdf"
 },
 "pmid:33780438": {
-"citations": 5413,
+"citations": 5421,
 "pdf": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003583&type=printable"
 },
 "pmid:33781348": {
-"citations": 16215,
-"pdf": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-021-01626-4"
+"citations": 16226,
+"pdf": "https://pure.bond.edu.au/ws/files/70523715/The_PRISMA_2020_statement_Syst_rev_.pdf"
 },
 "pmid:33781993": {
-"citations": 16928,
+"citations": 16952,
 "pdf": "https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf"
 },
 "pmid:33782057": {
-"citations": 174540,
+"citations": 175200,
 "pdf": "https://www.bmj.com/content/bmj/372/bmj.n71.full.pdf"
 },
 "pmid:33789819": {
-"citations": 3722,
+"citations": 3727,
 "pdf": "https://www.jclinepi.com/article/S0895435621000731/pdf"
 },
 "pmid:33789826": {
-"citations": 12587,
+"citations": 12595,
 "pdf": "https://www.sciencedirect.com/science/article/pii/S1743919121000406/pdf"
 },
 "pmid:34078479": {
 "citations": 54,
-"pdf": "https://researchintegrityjournal.biomedcentral.com/track/pdf/10.1186/s41073-021-00112-8"
+"pdf": "https://osf.io/b3wju/download",
+"type": "docx"
 },
 "pmid:34193496": {
 "citations": 4,
@@ -505,7 +495,8 @@
 },
 "pmid:34357509": {
 "citations": 29,
-"pdf": "https://link.springer.com/content/pdf/10.1007/s11121-021-01284-x.pdf"
+"pdf": "https://osf.io/pn2ux/download",
+"type": "docx"
 },
 "pmid:34474960": {
 "citations": 3,
@@ -520,7 +511,7 @@
 "pdf": "papers/10_1016_j_arthro_2021_09_005.pdf"
 },
 "pmid:34742788": {
-"citations": 73,
+"citations": 75,
 "pdf": "https://www.jclinepi.com/article/S0895435621003474/pdf"
 },
 "pmid:34742789": {
@@ -533,22 +524,20 @@
 },
 "pmid:34847946": {
 "citations": 4,
-"pdf": "https://researchintegrityjournal.biomedcentral.com/counter/pdf/10.1186/s41073-021-00119-1"
+"pdf": "https://osf.io/xknhp/download"
 },
 "pmid:35092443": {
-"citations": 15,
-"pdf": "https://link.springer.com/content/pdf/10.1007/s00167-022-06893-9.pdf"
+"citations": 15
 },
 "pmid:35171463": {
-"citations": 3,
-"pdf": "https://link.springer.com/content/pdf/10.1007/s11121-022-01354-8.pdf"
+"citations": 3
 },
 "pmid:35175501": {
 "citations": 54,
-"pdf": "https://link.springer.com/content/pdf/10.1007/s11121-022-01336-w.pdf"
+"pdf": "https://osf.io/d2y43/download"
 },
 "pmid:35294044": {
-"citations": 157,
+"citations": 158,
 "pdf": "papers/10_1002_14651858_cd008524_pub4.pdf"
 },
 "pmid:35525252": {
@@ -556,19 +545,18 @@
 "pdf": "papers/10_1016_s2215_0366_22_00041_4.pdf"
 },
 "pmid:35932429": {
-"citations": 14,
-"pdf": "https://sportsmedicine-open.springeropen.com/counter/pdf/10.1186/s40798-022-00496-x"
+"citations": 14
 },
 "pmid:36065832": {
 "citations": 13,
 "pdf": "https://academic.oup.com/epirev/advance-article-pdf/doi/10.1093/epirev/mxac005/46214015/mxac005.pdf"
 },
 "pmid:36511921": {
-"citations": 890,
+"citations": 891,
 "pdf": "https://jamanetwork.com/journals/jama/articlepdf/2799401/jama_butcher_2022_sc_220005_1670262078.21329.pdf"
 },
 "pmid:36512367": {
-"citations": 310,
+"citations": 311,
 "pdf": "papers/10_1001_jama_2022_21243.pdf"
 },
 "pmid:36756061": {
@@ -576,7 +564,7 @@
 "pdf": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.221093"
 },
 "pmid:36994923": {
-"citations": 296,
+"citations": 297,
 "pdf": "papers/10_1002_14651858_cd009384_pub3.pdf"
 },
 "pmid:37043591": {
@@ -584,15 +572,14 @@
 "pdf": "https://www.pcori.org/sites/default/files/Dickersin038-Final-Research-Report.pdf"
 },
 "pmid:37061724": {
-"citations": 13,
-"pdf": "https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-023-02234-0"
+"citations": 13
 },
 "pmid:37094878": {
-"citations": 389,
+"citations": 395,
 "pdf": "https://www.bmj.com/content/bmj/381/bmj-2022-073725.full.pdf"
 },
 "pmid:37100738": {
-"citations": 97,
+"citations": 98,
 "pdf": "https://www.jclinepi.com/article/S0895435623000902/pdf"
 },
 "pmid:37178346": {
@@ -608,7 +595,7 @@
 "pdf": "papers/10_1016_j_jclinepi_2023_10_014.pdf"
 },
 "pmid:37984978": {
-"citations": 192,
+"citations": 195,
 "pdf": "https://www.bmj.com/content/bmj/383/bmj-2023-076754.full.pdf"
 },
 "pmid:38051324": {
@@ -625,7 +612,7 @@
 },
 "pmid:38360805": {
 "citations": 32,
-"pdf": "https://researchintegrityjournal.biomedcentral.com/counter/pdf/10.1186/s41073-023-00141-5"
+"pdf": "https://jyx.jyu.fi/bitstreams/77c2cbda-a41e-4713-bc09-bea1106d79f9/download"
 },
 "pmid:38849061": {
 "citations": 183,
@@ -637,7 +624,7 @@
 },
 "pmid:38977535": {
 "citations": 31,
-"pdf": "https://jpro.springeropen.com/counter/pdf/10.1186/s41687-024-00727-7"
+"pdf": "https://pure.amsterdamumc.nl/ws/files/143292891/Guideline-for-reporting-systematic-reviews-of-outcome-measurement-instruments-omis.pdf"
 },
 "pmid:38978063": {
 "citations": 46,
@@ -645,14 +632,14 @@
 },
 "pmid:38980635": {
 "citations": 129,
-"pdf": "https://link.springer.com/content/pdf/10.1007/s11136-024-03634-y.pdf"
+"pdf": "https://pure-oai.bham.ac.uk/ws/files/231821014/ElsmanEBM2024Guideline.pdf"
 },
 "pmid:39008854": {
 "citations": 15,
 "pdf": "papers/10_7326_m24_0771.pdf"
 },
 "pmid:39312602": {
-"citations": 28
+"citations": 29
 },
 "pmid:40021657": {
 "citations": 13,
@@ -663,7 +650,7 @@
 "pdf": "https://www.bmj.com/content/bmj/389/bmj.r494.full.pdf"
 },
 "pmid:40780848": {
-"citations": 84,
+"citations": 85,
 "pdf": "https://www.bmj.com/content/bmj/390/bmj-2024-083405.full.pdf"
 },
 "pmid:41573527": {
