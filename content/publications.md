@@ -12,7 +12,7 @@ Ying X, Ninan K, Oberste JP, Vorland CJ, Li T, Brown AW, Menke JD, Qureshi R, De
 Ying X, Li T, McKenzie JE, Page MJ, Ninan K, Oberste JP, Vorland CJ, Brown AW, Qureshi R, DeVito NJ, Saldanha IJ, Offringa M, Butcher NJ, Zhang S, Nguyen PY, Menke JD, Lai VKW, Kilicoglu H, **Mayo-Wilson E**. *PLoS Med* 23(10):e1005275. PMID: [42905861](https://pubmed.ncbi.nlm.nih.gov/42905861/). [[Preprint on MetaArXiv](https://osf.io/preprints/metaarxiv/5wrsm_v2)]
 
 - [**Outcome definitions in clinical trial registrations**](https://doi.org/10.1001/jamanetworkopen.2026.49995)  
-Ninan K, Oberste JP, Ying X, DeVito NJ, Li T, Blanco D, Grana C, Boutron I, Baldwin-SoRelle C, Kilicoglu H, **Mayo-Wilson E**. *JAMA Netw Open* 9(12):e2649995. DOI: [10.1001/jamanetworkopen.2026.49995](https://doi.org/10.1001/jamanetworkopen.2026.49995). [[Preprint on MetaArXiv](https://osf.io/preprints/metaarxiv/hkudx_v1); [Protocol on OSF](https://doi.org/10.17605/OSF.IO/XRMS8); [OSF archive includes data and code](https://osf.io/rzfyd/)]
+Ninan K, Oberste JP, Ying X, DeVito NJ, Li T, Blanco D, Grana C, Boutron I, Baldwin-SoRelle C, Kilicoglu H, **Mayo-Wilson E**. *JAMA Netw Open* 9(12):e2649995. PMID: [43222199](https://pubmed.ncbi.nlm.nih.gov/43222199/). [[Preprint on MetaArXiv](https://osf.io/preprints/metaarxiv/hkudx_v1); [Protocol on OSF](https://doi.org/10.17605/OSF.IO/XRMS8); [OSF archive includes data and code](https://osf.io/rzfyd/)]
 
 - [**PRISMA-trAIce: A name without endorsement**](https://doi.org/10.2196/104210)  
 Moher D, Page MJ, McKenzie JE, Takwoingi Y, **Mayo-Wilson E**. *JMIR AI* 5:e104210. PMID: [42612062](https://pubmed.ncbi.nlm.nih.gov/42612062/).

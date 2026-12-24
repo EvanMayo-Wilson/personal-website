@@ -276,6 +276,63 @@ def verified_pdf(url):
         return False
 
 
+def probe_pdf(url):
+    """
+    Like verified_pdf(), but tells a host that did not answer from a link that
+    is really gone: "pdf" (still a real PDF), "unreachable" (5xx, 429, a
+    timeout, a refused or failed connection: the host is down or busy, so the
+    link says nothing about the paper) or "gone" (a 4xx, or a page that is
+    not a PDF). Used only to judge last run's link before replacing it (see
+    keep_last_good()).
+    """
+    req = urllib.request.Request(
+        url, headers={"User-Agent": UA, "Range": "bytes=0-8"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20, context=SSL_CONTEXT) as r:
+            return "pdf" if r.read(8).startswith(b"%PDF-") else "gone"
+    except urllib.error.HTTPError as e:
+        return "unreachable" if e.code >= 500 or e.code == 429 else "gone"
+    except (urllib.error.URLError, OSError):
+        return "unreachable"
+
+
+def keep_last_good(prev_entry, new, probe=None):
+    """
+    Decide between last run's PDF button and this run's (Evan, 2026-12-24,
+    after a Springer Nature outage made one run drop 26 publisher PDFs and put
+    preprints and Word files in 6 of them).
+
+    prev_entry: last run's record for the id (dict or None).
+    new: this run's (url, ext, source) or None; source is "published" or
+         "preprint" (the entry's own [Preprint] link was the fallback).
+    Returns ((url, ext) or None, reason), reason "" when this run's result
+    stands, else why last run's link was kept.
+
+    Last run's link is kept when (a) its host does not answer now (5xx, 429,
+    timeout: an outage, not a lost paper), or (b) it is still a real PDF and
+    this run found nothing, or only a preprint or Word file. This run's result
+    stands when last run had no link, when the link is unchanged, when last
+    run's link is really gone (4xx, not a PDF), and when it found another real
+    PDF of the published version while last run's still works (the resolver's
+    order prefers it).
+    """
+    probe = probe or probe_pdf
+    prev_url = (prev_entry or {}).get("pdf") if isinstance(prev_entry, dict) else None
+    if not prev_url or (new and new[0] == prev_url):
+        return ((new[0], new[1]) if new else None), ""
+    prev = (prev_url, prev_entry.get("type", "pdf"))
+    if prev_url.startswith("papers/") or prev_url.startswith("/"):
+        return ((new[0], new[1]) if new else None), ""   # a hosted copy: local, never down
+    state = probe(prev_url)
+    if state == "unreachable":
+        return prev, "its host did not answer"
+    if state == "pdf" and (new is None or new[2] == "preprint" or new[1] != "pdf"):
+        return prev, "still a real PDF; this run found " + (
+            "nothing" if new is None else "only a preprint or Word file")
+    return ((new[0], new[1]) if new else None), ""
+
+
 def smart_pdf(candidate_url):
     """A same-domain PDF URL guess for a location Unpaywall gave no url_for_pdf
     for - only medRxiv/bioRxiv and OSF today. Verified before use, never
@@ -484,8 +541,9 @@ def publisher_oa_pdf(doi):
 
 def resolve_pdf(doi, title_url, preprint_url=""):
     """
-    Best real full text for this DOI: (url, ext) with ext "pdf" or "docx", or
-    (None, None) if nothing exists / everything found is the same page the
+    Best real full text for this DOI: (url, ext, source) with ext "pdf" or
+    "docx" and source "published" or "preprint" (the entry's own [Preprint]
+    link), or (None, None, None) if nothing exists / everything found is the same page the
     title already links to. docx only ever comes from the preprint-link
     fallback, tried last and only once every PDF-only avenue has failed.
     """
@@ -546,12 +604,13 @@ def resolve_pdf(doi, title_url, preprint_url=""):
         # a citation_pdf_url even though Unpaywall's own record has nothing.
         pdf = citation_pdf_url("https://doi.org/" + urllib.parse.quote(doi, safe="/"))
 
-    ext = "pdf"
+    ext, source = "pdf", "published"
     if not pdf and preprint_url:
         # The published version has no free copy anywhere, but the entry's
         # own "[Preprint on X]" link might - PDF preferred, a Word-doc
         # manuscript accepted only if no PDF is available anywhere, there
         # either (see smart_fulltext()).
+        source = "preprint"
         pdf = smart_pdf(preprint_url) or citation_pdf_url(preprint_url)
         if not pdf:
             cand, cand_ext = smart_fulltext(preprint_url)
@@ -559,8 +618,8 @@ def resolve_pdf(doi, title_url, preprint_url=""):
                 pdf, ext = cand, cand_ext
 
     if pdf and title_url and pdf.rstrip("/") == title_url.rstrip("/"):
-        return None, None  # identical to the title link - not worth a button
-    return (pdf, ext) if pdf else (None, None)
+        return None, None, None  # identical to the title link - not worth a button
+    return (pdf, ext, source) if pdf else (None, None, None)
 
 
 def citation_counts(items):
@@ -643,6 +702,7 @@ def main():
 
     print("Resolving PDF links...")
     pdfs = {}   # id -> (url, ext) - ext "docx" only ever from a preprint fallback
+    live = {}   # id -> (url, ext, source) or None: resolved live this run (see keep_last_good())
     local_count = 0
     free_at_publisher = []  # (id, publisher url): hosted here, but free at the publisher
     overrides = {k: v for k, v in json.loads(PDF_OVERRIDES.read_text(encoding="utf-8")).items()
@@ -666,24 +726,35 @@ def main():
             continue
 
         if not doi:
-            candidate, ext = smart_pdf(v["title_url"]), "pdf"
+            candidate, ext, source = smart_pdf(v["title_url"]), "pdf", "published"
             if not candidate and doi_nbk[1]:
                 candidate = bookshelf_pdf(doi_nbk[1])
             if not candidate:
                 candidate = nice_full_guideline_pdf(v["title_url"])
             if not candidate and v["preprint_url"]:
+                source = "preprint"
                 candidate = smart_pdf(v["preprint_url"]) or citation_pdf_url(v["preprint_url"])
                 if not candidate:
                     candidate, ext = smart_fulltext(v["preprint_url"])
-            if candidate and candidate.rstrip("/") != v["title_url"].rstrip("/"):
-                pdfs[id_] = (candidate, ext)
+            ok = candidate and candidate.rstrip("/") != v["title_url"].rstrip("/")
+            live[id_] = (candidate, ext, source) if ok else None
             continue
-        pdf, ext = resolve_pdf(doi, v["title_url"], v["preprint_url"])
-        if pdf:
-            pdfs[id_] = (pdf, ext)
+        pdf, ext, source = resolve_pdf(doi, v["title_url"], v["preprint_url"])
+        live[id_] = (pdf, ext, source) if pdf else None
         if i % 25 == 0:
             print(f"  {i}/{len(items)}...")
         time.sleep(GAP / 1000)
+    kept = 0
+    for id_, new in live.items():
+        chosen, reason = keep_last_good(previous.get(id_), new)
+        if reason:
+            kept += 1
+            print(f"  KEPT {id_}: last run's {chosen[0]} ({reason}); this run found "
+                  + (new[0] if new else "nothing"))
+        if chosen:
+            pdfs[id_] = chosen
+    if kept:
+        print(f"  kept {kept} PDF links from the previous run")
     docx_count = sum(1 for _u, e in pdfs.values() if e == "docx")
     extras = []
     if docx_count:

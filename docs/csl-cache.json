@@ -149626,5 +149626,767 @@
 ]
 },
 "article-number": "csr.2008.4"
+},
+"pmid:43222199": {
+"indexed": {
+"date-parts": [
+[
+2026,
+12,
+21
+]
+],
+"date-time": "2026-12-21T17:07:08Z",
+"timestamp": 1797872828692,
+"version": "4.11.3"
+},
+"reference-count": 47,
+"publisher": "American Medical Association (AMA)",
+"issue": "12",
+"content-domain": {
+"domain": [],
+"crossmark-restriction": false
+},
+"abstract": "<jats:sec id=\"ab-zoi261322-4\">\n                    <jats:title>Importance</jats:title>\n                    <jats:p>Defining outcomes completely in trial registrations limits opportunities for reporting bias. That is, an incomplete outcome definition might be compatible with multiple results, so investigators could conduct many analyses and calculate different effects, all of which would appear to be consistent with 1 planned outcome.</jats:p>\n                  </jats:sec>\n                  <jats:sec id=\"ab-zoi261322-5\">\n                    <jats:title>Objective</jats:title>\n                    <jats:p>To determine whether outcome definitions were complete in registrations of randomized clinical trials (RCTs).</jats:p>\n                  </jats:sec>\n                  <jats:sec id=\"ab-zoi261322-6\">\n                    <jats:title>Design, Setting, and Participants</jats:title>\n                    <jats:p>This cross-sectional study included RCTs published in International Committee of Medical Journal Editors (ICMJE) member journals from January 1 to June 30, 2025, that had registered outcomes on ClinicalTrials.gov before or soon after participant enrollment began.</jats:p>\n                  </jats:sec>\n                  <jats:sec id=\"ab-zoi261322-7\">\n                    <jats:title>Main Outcomes and Measures</jats:title>\n                    <jats:p>The proportion of outcomes that were defined completely (ie, included a specific measurement, specific metric, cutoff [if applicable], and variable type). Results were explored by outcome priority (ie, primary, secondary, and other outcomes), applicability of the US Food and Drug Administration Amendments Act (ie, applicable clinical trials vs other RCTs), funder (ie, industry, National Institutes of Health, other governmental organizations, or other funder), and journal. Because missing information about variable type was the most common source of incompleteness, a post hoc analysis excluding variable type was conducted.</jats:p>\n                  </jats:sec>\n                  <jats:sec id=\"ab-zoi261322-8\">\n                    <jats:title>Results</jats:title>\n                    <jats:p>Among 210 RCTs including 2543 registered outcomes, 6 RCTs (2.9%) defined all outcomes completely and 326 outcomes (12.8%) were defined completely. Most outcomes defined the specific measurement (1850 outcomes [72.7%]) and metric (2180 outcomes [85.7%]) and the cutoff where applicable (301 of 463 outcomes [65.0%]; 2080 outcomes not applicable). Most outcomes did not define the variable type (569 outcomes [22.4%]). When variable type was excluded, 36 RCTs (17.1%) and 1549 outcomes (60.9%) defined all other elements. In exploratory analyses, outcome definitions were more complete for primary outcomes (64 of 312 outcomes [20.5%]) compared with secondary (234 of 1925 outcomes [12.2%]) and other (28 of 306 outcomes [9.2%]) outcomes. Outcomes in applicable clinical trials were better defined than outcomes in other RCTs (160 of 1031 outcomes [15.5%] vs 166 of 1512 outcomes [11.0%]). Outcomes in RCTs sponsored by industry (165 of 969 outcomes [17.0%]) or funded by the National Institutes of Health (67 of 342 outcomes [19.6%]) were better defined than outcomes in other RCTs (90 of 1216 outcomes [7.4%]). There was no evidence of differences across journals.</jats:p>\n                  </jats:sec>\n                  <jats:sec id=\"ab-zoi261322-9\">\n                    <jats:title>Conclusions and Relevance</jats:title>\n                    <jats:p>In this cross-sectional analysis of RCTs published in ICMJE member journals, most RCTs did not define their outcomes completely in registrations, indicating that more complete outcome definitions in trial registrations are necessary to prevent reporting biases.</jats:p>\n                  </jats:sec>",
+"DOI": "10.1001/jamanetworkopen.2026.49995",
+"type": "journal-article",
+"created": {
+"date-parts": [
+[
+2026,
+12,
+21
+]
+],
+"date-time": "2026-12-21T16:31:16Z",
+"timestamp": 1797870676000
+},
+"page": "e2649995",
+"source": "Crossref",
+"is-referenced-by-count": 0,
+"title": "Outcome Definitions in Clinical Trial Registrations",
+"prefix": "10.1001",
+"volume": "9",
+"author": [
+{
+"given": "Kiran",
+"family": "Ninan",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Department of Epidemiology, University of North Carolina Gillings School of Global Public Health, Chapel Hill"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jean-Pierre",
+"family": "Oberste",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Epidemiology, University of North Carolina Gillings School of Global Public Health, Chapel Hill"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Xiangji",
+"family": "Ying",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Epidemiology, University of North Carolina Gillings School of Global Public Health, Chapel Hill"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Nicholas J.",
+"family": "DeVito",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Nuffild Department of Primary Care Health Sciences, University of Oxford, Oxford, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Tianjing",
+"family": "Li",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Ophthalmology, University of Colorado Anschutz Medical Campus, Aurora"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "David",
+"family": "Blanco",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Physiotherapy, Universitat Internacional de Catalunya, Barcelona, Spain"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Carolina",
+"family": "Grana",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Centre for Research in Epidemiology and Statistics, Université Paris Cité and Université Sorbonne Paris Nord, Inserm, INRAE, Paris, France"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Isabelle",
+"family": "Boutron",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Centre for Research in Epidemiology and Statistics, Université Paris Cité and Université Sorbonne Paris Nord, Inserm, INRAE, Paris, France"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Carrie",
+"family": "Baldwin-SoRelle",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Health Sciences Library, University of North Carolina at Chapel Hill"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Halil",
+"family": "Kilicoglu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "School of Information Sciences, University of Illinois, Urbana-Champaign"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Evan",
+"family": "Mayo-Wilson",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Epidemiology, University of North Carolina Gillings School of Global Public Health, Chapel Hill"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"member": "10",
+"published-online": {
+"date-parts": [
+[
+2026,
+12,
+21
+]
+]
+},
+"reference": [
+{
+"key": "zoi261322r3",
+"doi-asserted-by": "publisher",
+"first-page": "m982",
+"DOI": "10.1136/bmj.m982",
+"article-title": "Prospective registration and reporting of trial number in randomised clinical trials: global cross sectional study of the adoption of ICMJE and Declaration of Helsinki recommendations.",
+"volume": "369",
+"author": "Al-Durra",
+"year": "2020",
+"journal-title": "BMJ"
+},
+{
+"key": "zoi261322r4",
+"doi-asserted-by": "publisher",
+"DOI": "10.3389/fphar.2023.1228148",
+"article-title": "The international clinical trials registry platform (ICTRP): data integrity and the trends in clinical trials, diseases, and drugs.",
+"volume": "14",
+"author": "Namiot",
+"year": "2023",
+"journal-title": "Front Pharmacol"
+},
+{
+"issue": "9",
+"key": "zoi261322r5",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/bmjopen-2015-008932",
+"article-title": "Trends in global clinical trial registration: an analysis of numbers of registered clinical trials in different parts of the world from 2004 to 2013.",
+"volume": "5",
+"author": "Viergever",
+"year": "2015",
+"journal-title": "BMJ Open"
+},
+{
+"issue": "20",
+"key": "zoi261322r6",
+"doi-asserted-by": "publisher",
+"first-page": "1998",
+"DOI": "10.1056/NEJMsr1611785",
+"article-title": "Trial reporting in ClinicalTrials.gov—the final rule.",
+"volume": "375",
+"author": "Zarin",
+"year": "2016",
+"journal-title": "N Engl J Med"
+},
+{
+"key": "zoi261322r8",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/bmj-2023-076316",
+"article-title": "The estimands framework: a primer on the ICH E9(R1) addendum.",
+"volume": "384",
+"author": "Kahan",
+"year": "2024",
+"journal-title": "BMJ"
+},
+{
+"issue": "9",
+"key": "zoi261322r10",
+"doi-asserted-by": "publisher",
+"first-page": "852",
+"DOI": "10.1056/NEJMsa1012065",
+"article-title": "The ClinicalTrials.gov results database—update and key issues.",
+"volume": "364",
+"author": "Zarin",
+"year": "2011",
+"journal-title": "N Engl J Med"
+},
+{
+"issue": "10491",
+"key": "zoi261322r11",
+"doi-asserted-by": "publisher",
+"first-page": "e19",
+"DOI": "10.1016/S0140-6736(25)00770-6",
+"article-title": "SPIRIT 2025 statement: updated guideline for protocols of randomised trials.",
+"volume": "405",
+"author": "Chan",
+"year": "2025",
+"journal-title": "Lancet"
+},
+{
+"key": "zoi261322r12",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/bmj-2024-081123",
+"article-title": "CONSORT 2025 statement: updated guideline for reporting randomised trials.",
+"volume": "389",
+"author": "Hopewell",
+"year": "2025",
+"journal-title": "BMJ"
+},
+{
+"issue": "22",
+"key": "zoi261322r13",
+"doi-asserted-by": "publisher",
+"first-page": "2252",
+"DOI": "10.1001/jama.2022.21022",
+"article-title": "Guidelines for reporting outcomes in trial reports: the CONSORT-outcomes 2022 extension.",
+"volume": "328",
+"author": "Butcher",
+"year": "2022",
+"journal-title": "JAMA"
+},
+{
+"issue": "23",
+"key": "zoi261322r14",
+"doi-asserted-by": "publisher",
+"first-page": "2345",
+"DOI": "10.1001/jama.2022.21243",
+"article-title": "Guidelines for reporting outcomes in trial protocols: the SPIRIT-outcomes 2022 extension.",
+"volume": "328",
+"author": "Butcher",
+"year": "2022",
+"journal-title": "JAMA"
+},
+{
+"issue": "10",
+"key": "zoi261322r15",
+"doi-asserted-by": "publisher",
+"DOI": "10.1371/journal.pmed.1005275",
+"article-title": "Guidance for defining outcomes in clinical trials.",
+"volume": "23",
+"author": "Ying",
+"year": "2026",
+"journal-title": "PLoS Med"
+},
+{
+"key": "zoi261322r16",
+"doi-asserted-by": "publisher",
+"DOI": "10.1038/s41746-026-03045-y",
+"article-title": "An automated approach to improve clinical trial registration and to identify outcome changes on ClinicalTrials.gov.",
+"author": "Ying",
+"year": "2026",
+"journal-title": "NPJ Digit Med"
+},
+{
+"issue": "3",
+"key": "zoi261322r17",
+"doi-asserted-by": "publisher",
+"first-page": "8S",
+"DOI": "10.1177/0022034514552492",
+"article-title": "Clinical trial registration in oral health journals.",
+"volume": "94",
+"author": "Smaïl-Faugeron",
+"year": "2015",
+"journal-title": "J Dent Res"
+},
+{
+"issue": "7",
+"key": "zoi261322r18",
+"doi-asserted-by": "publisher",
+"first-page": "1273",
+"DOI": "10.1016/j.jpedsurg.2017.10.049",
+"article-title": "Trial registration in pediatric surgery trials.",
+"volume": "53",
+"author": "Rokhsefat",
+"year": "2018",
+"journal-title": "J Pediatr Surg"
+},
+{
+"issue": "1",
+"key": "zoi261322r19",
+"doi-asserted-by": "publisher",
+"first-page": "65",
+"DOI": "10.1111/acps.12647",
+"article-title": "A systematic review of trial registration and selective outcome reporting in psychotherapy randomized controlled trials.",
+"volume": "135",
+"author": "Bradley",
+"year": "2017",
+"journal-title": "Acta Psychiatr Scand"
+},
+{
+"issue": "5",
+"key": "zoi261322r20",
+"doi-asserted-by": "publisher",
+"first-page": "556",
+"DOI": "10.1111/anae.14103",
+"article-title": "Adherence to guidance on registration of randomised controlled trials published in Anaesthesia.",
+"volume": "73",
+"author": "El-Boghdadly",
+"year": "2018",
+"journal-title": "Anaesthesia"
+},
+{
+"issue": "1",
+"key": "zoi261322r21",
+"doi-asserted-by": "publisher",
+"first-page": "448",
+"DOI": "10.1186/s13063-018-2825-y",
+"article-title": "Adherence to the International Committee of Medical Journal Editors’ (ICMJE) prospective registration policy and implications for outcome integrity: a cross-sectional analysis of trials published in high-impact specialty society journals.",
+"volume": "19",
+"author": "Gopal",
+"year": "2018",
+"journal-title": "Trials"
+},
+{
+"issue": "1",
+"key": "zoi261322r22",
+"doi-asserted-by": "publisher",
+"first-page": "100",
+"DOI": "10.1186/s12916-016-0639-x",
+"article-title": "Association between trial registration and treatment effect estimates: a meta-epidemiological study.",
+"volume": "14",
+"author": "Dechartres",
+"year": "2016",
+"journal-title": "BMC Med"
+},
+{
+"issue": "9",
+"key": "zoi261322r23",
+"doi-asserted-by": "publisher",
+"first-page": "1827",
+"DOI": "10.1093/humrep/dex251",
+"article-title": "Clinical trial registration in fertility trials—a case for improvement?",
+"volume": "32",
+"author": "Farquhar",
+"year": "2017",
+"journal-title": "Hum Reprod"
+},
+{
+"issue": "9",
+"key": "zoi261322r24",
+"doi-asserted-by": "publisher",
+"DOI": "10.1371/journal.pone.0025258",
+"article-title": "Completeness and changes in registered data and reporting bias of randomized controlled trials in ICMJE journals after trial registration policy.",
+"volume": "6",
+"author": "Huic",
+"year": "2011",
+"journal-title": "PLoS One"
+},
+{
+"key": "zoi261322r25",
+"doi-asserted-by": "publisher",
+"first-page": "100",
+"DOI": "10.1016/j.jclinepi.2016.01.017",
+"article-title": "Compliance with prospective trial registration guidance remained low in high-impact journals and has implications for primary end point reporting.",
+"volume": "75",
+"author": "Dal-Ré",
+"year": "2016",
+"journal-title": "J Clin Epidemiol"
+},
+{
+"issue": "6",
+"key": "zoi261322r26",
+"doi-asserted-by": "publisher",
+"first-page": "872",
+"DOI": "10.1093/ageing/afu086",
+"article-title": "Compliance with trial registration in five core journals of clinical geriatrics: a survey of original publications on randomised controlled trials from 2008 to 2012.",
+"volume": "43",
+"author": "Mann",
+"year": "2014",
+"journal-title": "Age Ageing"
+},
+{
+"issue": "2",
+"key": "zoi261322r27",
+"doi-asserted-by": "publisher",
+"DOI": "10.1136/bmjopen-2011-000430",
+"article-title": "Do urology journals enforce trial registration? A cross-sectional study of published trials.",
+"volume": "1",
+"author": "Kunath",
+"year": "2011",
+"journal-title": "BMJ Open"
+},
+{
+"issue": "e1",
+"key": "zoi261322r28",
+"doi-asserted-by": "publisher",
+"first-page": "e169",
+"DOI": "10.1136/amiajnl-2012-001501",
+"article-title": "Evaluating adherence to the International Committee of Medical Journal Editors’ policy of mandatory, timely clinical trial registration.",
+"volume": "20",
+"author": "Huser",
+"year": "2013",
+"journal-title": "J Am Med Inform Assoc"
+},
+{
+"issue": "8",
+"key": "zoi261322r29",
+"doi-asserted-by": "publisher",
+"DOI": "10.1371/journal.pone.0133718",
+"article-title": "Is mandatory prospective trial registration working to prevent publication of unregistered trials and selective outcome reporting? An observational study of five psychiatry journals that mandate prospective clinical trial registration.",
+"volume": "10",
+"author": "Scott",
+"year": "2015",
+"journal-title": "PLoS One"
+},
+{
+"issue": "8",
+"key": "zoi261322r30",
+"doi-asserted-by": "publisher",
+"DOI": "10.1371/journal.pone.0182785",
+"article-title": "Randomized clinical trials in orthodontics are rarely registered a priori and often published late or not at all.",
+"volume": "12",
+"author": "Papageorgiou",
+"year": "2017",
+"journal-title": "PLoS One"
+},
+{
+"issue": "8",
+"key": "zoi261322r31",
+"doi-asserted-by": "publisher",
+"first-page": "986",
+"DOI": "10.1111/aas.12575",
+"article-title": "Registration of randomized clinical trials—a challenge.",
+"volume": "59",
+"author": "Østervig",
+"year": "2015",
+"journal-title": "Acta Anaesthesiol Scand"
+},
+{
+"issue": "5",
+"key": "zoi261322r32",
+"doi-asserted-by": "publisher",
+"first-page": "482",
+"DOI": "10.1016/j.jclinepi.2011.09.003",
+"article-title": "Trial registration in Latin America and the Caribbean’s: study of randomized trials published in 2010.",
+"volume": "65",
+"author": "Reveiz",
+"year": "2012",
+"journal-title": "J Clin Epidemiol"
+},
+{
+"issue": "1",
+"key": "zoi261322r33",
+"doi-asserted-by": "publisher",
+"first-page": "187",
+"DOI": "10.1186/s13063-016-1310-8",
+"article-title": "When are clinical trials registered? An analysis of prospective versus retrospective registration.",
+"volume": "17",
+"author": "Harriman",
+"year": "2016",
+"journal-title": "Trials"
+},
+{
+"issue": "26",
+"key": "zoi261322r34",
+"doi-asserted-by": "publisher",
+"first-page": "2779",
+"DOI": "10.1056/NEJMsa053234",
+"article-title": "Trial registration at ClinicalTrials.gov between May and October 2005.",
+"volume": "353",
+"author": "Zarin",
+"year": "2005",
+"journal-title": "N Engl J Med"
+},
+{
+"issue": "9",
+"key": "zoi261322r35",
+"doi-asserted-by": "publisher",
+"first-page": "753",
+"DOI": "10.1037/ccp0000115",
+"article-title": "Improving transparency and reproducibility through registration: the status of intervention trials published in clinical psychology journals.",
+"volume": "84",
+"author": "Cybulski",
+"year": "2016",
+"journal-title": "J Consult Clin Psychol"
+},
+{
+"issue": "4",
+"key": "zoi261322r38",
+"doi-asserted-by": "publisher",
+"first-page": "344",
+"DOI": "10.1016/j.jclinepi.2007.11.008",
+"article-title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies.",
+"volume": "61",
+"author": "von Elm",
+"year": "2008",
+"journal-title": "J Clin Epidemiol"
+},
+{
+"issue": "5",
+"key": "zoi261322r41",
+"first-page": "360",
+"article-title": "Understanding interobserver agreement: the kappa statistic.",
+"volume": "37",
+"author": "Viera",
+"year": "2005",
+"journal-title": "Fam Med"
+},
+{
+"issue": "1",
+"key": "zoi261322r42",
+"doi-asserted-by": "publisher",
+"first-page": "61",
+"DOI": "10.1186/1471-2288-13-61",
+"article-title": "A comparison of Cohen’s Kappa and Gwet’s AC1 when calculating inter-rater reliability coefficients: a study conducted with personality disorder samples.",
+"volume": "13",
+"author": "Wongpakaran",
+"year": "2013",
+"journal-title": "BMC Med Res Methodol"
+},
+{
+"key": "zoi261322r43",
+"doi-asserted-by": "publisher",
+"first-page": "39",
+"DOI": "10.1016/j.jclinepi.2017.05.007",
+"article-title": "Multiple outcomes and analyses in clinical trials create challenges for interpretation and research synthesis.",
+"volume": "86",
+"author": "Mayo-Wilson",
+"year": "2017",
+"journal-title": "J Clin Epidemiol"
+},
+{
+"key": "zoi261322r44",
+"doi-asserted-by": "publisher",
+"first-page": "95",
+"DOI": "10.1016/j.jclinepi.2017.07.014",
+"article-title": "Cherry-picking by trialists and meta-analysts can drive conclusions about intervention efficacy.",
+"volume": "91",
+"author": "Mayo-Wilson",
+"year": "2017",
+"journal-title": "J Clin Epidemiol"
+},
+{
+"issue": "1",
+"key": "zoi261322r47",
+"doi-asserted-by": "publisher",
+"first-page": "282",
+"DOI": "10.1186/s12916-015-0520-3",
+"article-title": "Comparison of registered and published outcomes in randomized controlled trials: a systematic review.",
+"volume": "13",
+"author": "Jones",
+"year": "2015",
+"journal-title": "BMC Med"
+},
+{
+"key": "zoi261322r1",
+"unstructured": "International Committee of Medical Journal Editors. ICMJE recommendations: clinical trials. Accessed December 12, 2025. https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/clinical-trial-registration.html"
+},
+{
+"key": "zoi261322r2",
+"unstructured": "International Committee of Medical Journal Editors. Clinical trials registration. Accessed December 12, 2025. https://www.icmje.org/about-icmje/faqs/clinical-trials-registration/"
+},
+{
+"key": "zoi261322r7",
+"unstructured": "National Library of Medicine. Protocol registration quality control review criteria. Updated June 7, 2024. Accessed December 12, 2025. https://clinicaltrials.gov/submit-studies/prs-help/protocol-registration-quality-control-review-criteria#outcome-measures-module"
+},
+{
+"key": "zoi261322r9",
+"unstructured": "Center for Drug Evaluation and Research. E9(R1) statistical principles for clinical trials: addendum: estimands and sensitivity analysis in clinical trials. Published May 2021. Accessed November 13, 2026. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e9r1-statistical-principles-clinical-trials-addendum-estimands-and-sensitivity-analysis-clinical"
+},
+{
+"key": "zoi261322r36",
+"unstructured": "Public Law No. 110-85 § 801. HR 3580, 110th Cong (2007). Accessed December 12, 2025. https://www.govinfo.gov/content/pkg/PLAW-110publ85/pdf/PLAW-110publ85.pdf"
+},
+{
+"key": "zoi261322r37",
+"unstructured": "Oberste? JP, Ninan? K, Ying? X, Mayo-Wilson? E. Completeness of outcome definitions in registrations of randomized clinical trials (RCTs) published in core ICMJE journals. Open Science Framework. Published 2026. Accessed November 13, 2026. https://osf.io/xrms8"
+},
+{
+"key": "zoi261322r39",
+"unstructured": "International Committee of Medical Journal Editors. ICMJE membership. Accessed December 12, 2025. https://www.icmje.org/about-icmje/faqs/icmje-membership/"
+},
+{
+"key": "zoi261322r40",
+"unstructured": "World Health Organization. ICTRP registry network. Accessed December 12, 2025. https://www.who.int/tools/clinical-trials-registry-platform/network"
+},
+{
+"key": "zoi261322r45",
+"unstructured": "World Health Organization. WHO trial registration data set. Accessed December 12, 2025. https://www.who.int/tools/clinical-trials-registry-platform/network/who-data-set"
+},
+{
+"key": "zoi261322r46",
+"unstructured": "World Medical Association. WMA Declaration of Helsinki—ethical principles for medical research involving human participants. Updated October 19, 2024. Accessed November 13, 2026. https://www.wma.net/policies-post/wma-declaration-of-helsinki/"
+}
+],
+"container-title": "JAMA Network Open",
+"original-title": [],
+"language": "en",
+"link": [
+{
+"URL": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2858309/ninan_2026_oi_261322_1797009880.61987.pdf",
+"content-type": "unspecified",
+"content-version": "vor",
+"intended-application": "similarity-checking"
+}
+],
+"deposited": {
+"date-parts": [
+[
+2026,
+12,
+21
+]
+],
+"date-time": "2026-12-21T16:31:32Z",
+"timestamp": 1797870692000
+},
+"score": 1,
+"resource": {
+"primary": {
+"URL": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858309"
+}
+},
+"subtitle": [],
+"short-title": [],
+"issued": {
+"date-parts": [
+[
+2026,
+12,
+21
+]
+]
+},
+"references-count": 47,
+"journal-issue": {
+"issue": "12",
+"published-print": {
+"date-parts": [
+[
+2026,
+12,
+1
+]
+]
+}
+},
+"URL": "http://dx.doi.org/10.1001/jamanetworkopen.2026.49995",
+"relation": {},
+"ISSN": [
+"2574-3805"
+],
+"subject": [],
+"container-title-short": "JAMA Netw Open",
+"published": {
+"date-parts": [
+[
+2026,
+12,
+21
+]
+]
+}
 }
 }
