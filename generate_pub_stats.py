@@ -115,6 +115,9 @@ live-fetch fallback covers anything not yet baked in.
     python3 generate_pub_stats.py
 """
 
+import datetime
+import hashlib
+from http.client import HTTPException
 import json
 import re
 import ssl
@@ -276,61 +279,111 @@ def verified_pdf(url):
         return False
 
 
-def probe_pdf(url):
+def probe_pdf(url, ext="pdf"):
     """
     Like verified_pdf(), but tells a host that did not answer from a link that
-    is really gone: "pdf" (still a real PDF), "unreachable" (5xx, 429, a
-    timeout, a refused or failed connection: the host is down or busy, so the
-    link says nothing about the paper) or "gone" (a 4xx, or a page that is
-    not a PDF). Used only to judge last run's link before replacing it (see
-    keep_last_good()).
+    is really gone: "ok" (still a real PDF, or for ext "docx" a zip), "unreachable"
+    (5xx, 429, a timeout, a refused or failed connection: the host is down or
+    busy, so the link says nothing about the paper) or "gone" (any other 4xx -
+    a bot wall included - or a page that is not the file). Used only to judge
+    last run's link before replacing it (see keep_last_good()).
     """
-    req = urllib.request.Request(
-        url, headers={"User-Agent": UA, "Range": "bytes=0-8"},
-    )
     try:
+        req = urllib.request.Request(
+            url, headers={"User-Agent": UA, "Range": "bytes=0-8"},
+        )
         with urllib.request.urlopen(req, timeout=20, context=SSL_CONTEXT) as r:
-            return "pdf" if r.read(8).startswith(b"%PDF-") else "gone"
+            head = r.read(8)
     except urllib.error.HTTPError as e:
         return "unreachable" if e.code >= 500 or e.code == 429 else "gone"
-    except (urllib.error.URLError, OSError):
+    except (urllib.error.URLError, OSError, HTTPException):
         return "unreachable"
+    except ValueError:
+        return "gone"   # not a fetchable URL at all
+    if head.startswith(b"%PDF-") or (ext == "docx" and head.startswith(b"PK\x03\x04")):
+        return "ok"
+    return "gone"
 
 
-def keep_last_good(prev_entry, new, probe=None):
+# Source tiers for a PDF button, best first. Last run's working link is never
+# swapped for a lower tier (see keep_last_good()).
+TIER = {"publisher": 0, "repository": 1, "preprint": 2}
+KEEP_DAYS = 7   # an unreachable link is kept this long, then let go
+
+
+def source_of(loc):
+    """Tier of an Unpaywall OA location: the publisher's published version,
+    a submitted version (a preprint, wherever it sits), or a repository copy."""
+    if loc.get("version") == "submittedVersion":
+        return "preprint"
+    if loc.get("host_type") == "publisher" and loc.get("version") in (None, "publishedVersion"):
+        return "publisher"
+    return "repository"
+
+
+def fingerprint(doi, title_url, preprint_url):
+    """Short hash of what a record's PDF is resolved from. When it changes (a
+    corrected DOI, a removed [Preprint] link, a new title link), last run's
+    link is not protected: the change is deliberate."""
+    return hashlib.sha1(f"{doi}|{title_url}|{preprint_url}".encode()).hexdigest()[:10]
+
+
+def keep_last_good(prev_entry, new, fp, today, probe=None):
     """
     Decide between last run's PDF button and this run's (Evan, 2026-12-24,
     after a Springer Nature outage made one run drop 26 publisher PDFs and put
     preprints and Word files in 6 of them).
 
     prev_entry: last run's record for the id (dict or None).
-    new: this run's (url, ext, source) or None; source is "published" or
-         "preprint" (the entry's own [Preprint] link was the fallback).
-    Returns ((url, ext) or None, reason), reason "" when this run's result
-    stands, else why last run's link was kept.
+    new: this run's (url, ext, source) or None; source is a TIER key.
+    fp: this run's fingerprint() of the record; today: a datetime.date.
+    Returns (entry fields to write: {"pdf", "type", "src", "kept"} as they
+    apply, or {} for no button; reason: "" when this run's result stands,
+    else why last run's link was kept or let go).
 
-    Last run's link is kept when (a) its host does not answer now (5xx, 429,
-    timeout: an outage, not a lost paper), or (b) it is still a real PDF and
-    this run found nothing, or only a preprint or Word file. This run's result
-    stands when last run had no link, when the link is unchanged, when last
-    run's link is really gone (4xx, not a PDF), and when it found another real
-    PDF of the published version while last run's still works (the resolver's
-    order prefers it).
+    Last run's link is kept only when the record's inputs are unchanged and
+    (a) its host does not answer now (5xx, 429, timeout, failed connection:
+    an outage, not a lost paper), for up to KEEP_DAYS days ("kept" records
+    since when), or (b) it still works and this run found nothing or a copy
+    of a lower tier (a repository copy for a publisher PDF, a preprint for
+    either). Otherwise this run's result stands: no previous link, the same
+    link, inputs changed, last run's link really gone (any 4xx, not the file),
+    or another copy of the same or a better tier.
     """
     probe = probe or probe_pdf
-    prev_url = (prev_entry or {}).get("pdf") if isinstance(prev_entry, dict) else None
+
+    def fields(url, ext, src, kept=None):
+        f = {"pdf": url, "src": src}
+        if ext != "pdf":
+            f["type"] = ext
+        if kept:
+            f["kept"] = kept
+        return f
+
+    fresh = fields(*new) if new else {}
+    prev = prev_entry if isinstance(prev_entry, dict) else {}
+    prev_url = prev.get("pdf")
     if not prev_url or (new and new[0] == prev_url):
-        return ((new[0], new[1]) if new else None), ""
-    prev = (prev_url, prev_entry.get("type", "pdf"))
+        return fresh, ""
     if prev_url.startswith("papers/") or prev_url.startswith("/"):
-        return ((new[0], new[1]) if new else None), ""   # a hosted copy: local, never down
-    state = probe(prev_url)
+        return fresh, ""   # a hosted copy: local, never down
+    if prev.get("in") and prev["in"] != fp:
+        return fresh, ""   # the record itself changed
+    prev_ext = prev.get("type", "pdf")
+    prev_src = prev.get("src", "publisher")
+    worse = new is None or TIER.get(new[2], 2) > TIER.get(prev_src, 2)
+    if not worse:
+        return fresh, ""
+    state = probe(prev_url, prev_ext)
     if state == "unreachable":
-        return prev, "its host did not answer"
-    if state == "pdf" and (new is None or new[2] == "preprint" or new[1] != "pdf"):
-        return prev, "still a real PDF; this run found " + (
-            "nothing" if new is None else "only a preprint or Word file")
-    return ((new[0], new[1]) if new else None), ""
+        since = prev.get("kept") or today.isoformat()
+        if (today - datetime.date.fromisoformat(since)).days >= KEEP_DAYS:
+            return fresh, f"let go: its host has not answered since {since}"
+        return fields(prev_url, prev_ext, prev_src, since), "its host did not answer"
+    if state == "ok":
+        return fields(prev_url, prev_ext, prev_src), "still works; this run found " + (
+            "nothing" if new is None else f"only a {new[2]} copy")
+    return fresh, "let go: last run's link is gone"
 
 
 def smart_pdf(candidate_url):
@@ -542,8 +595,9 @@ def publisher_oa_pdf(doi):
 def resolve_pdf(doi, title_url, preprint_url=""):
     """
     Best real full text for this DOI: (url, ext, source) with ext "pdf" or
-    "docx" and source "published" or "preprint" (the entry's own [Preprint]
-    link), or (None, None, None) if nothing exists / everything found is the same page the
+    "docx" and source a TIER key ("publisher", "repository" or "preprint":
+    from the Unpaywall location, see source_of(); the entry's own [Preprint]
+    link is "preprint"), or (None, None, None) if nothing exists / everything found is the same page the
     title already links to. docx only ever comes from the preprint-link
     fallback, tried last and only once every PDF-only avenue has failed.
     """
@@ -554,7 +608,7 @@ def resolve_pdf(doi, title_url, preprint_url=""):
     except (urllib.error.URLError, ValueError):
         data = None
 
-    pdf = ""
+    pdf, source = "", "publisher"
     if data:
         locs = [data.get("best_oa_location")] + (data.get("oa_locations") or [])
         locs = [loc for loc in locs if loc]
@@ -574,13 +628,13 @@ def resolve_pdf(doi, title_url, preprint_url=""):
             # PDF link and once genuinely was one. Verified like every other
             # candidate, never trusted just because Unpaywall says so.
             if loc.get("url_for_pdf") and verified_pdf(loc["url_for_pdf"]):
-                pdf = loc["url_for_pdf"]
+                pdf, source = loc["url_for_pdf"], source_of(loc)
                 break
         if not pdf:
             for loc in locs:
                 candidate = smart_pdf(loc.get("url") or "")
                 if candidate:
-                    pdf = candidate
+                    pdf, source = candidate, source_of(loc)
                     break
         if not pdf:
             # A repository copy (institutional repository, a green-OA
@@ -590,7 +644,7 @@ def resolve_pdf(doi, title_url, preprint_url=""):
             for loc in locs:
                 candidate = citation_pdf_url(loc.get("url") or "")
                 if candidate:
-                    pdf = candidate
+                    pdf, source = candidate, source_of(loc)
                     break
 
     if not pdf:
@@ -604,7 +658,7 @@ def resolve_pdf(doi, title_url, preprint_url=""):
         # a citation_pdf_url even though Unpaywall's own record has nothing.
         pdf = citation_pdf_url("https://doi.org/" + urllib.parse.quote(doi, safe="/"))
 
-    ext, source = "pdf", "published"
+    ext = "pdf"
     if not pdf and preprint_url:
         # The published version has no free copy anywhere, but the entry's
         # own "[Preprint on X]" link might - PDF preferred, a Word-doc
@@ -707,6 +761,11 @@ def main():
     free_at_publisher = []  # (id, publisher url): hosted here, but free at the publisher
     overrides = {k: v for k, v in json.loads(PDF_OVERRIDES.read_text(encoding="utf-8")).items()
                  if not k.startswith("_")} if PDF_OVERRIDES.exists() else {}
+    for key in sorted(set(overrides) - set(items)):
+        # An override whose record id changed (a DOI citation that gained a
+        # PMID is keyed pmid: from then on) is silently ignored: say so.
+        print(f"  WARNING override {key} in {PDF_OVERRIDES.name} matches no record; rekey it")
+    fps = {}
     for i, (id_, v) in enumerate(items.items(), 1):
         if id_ in overrides:
             if overrides[id_].get("pdf"):
@@ -714,6 +773,7 @@ def main():
             continue
         doi_nbk = p2d.get(v["pmid"], ("", ""))
         doi = v["doi"] or doi_nbk[0]
+        fps[id_] = fingerprint(doi, v["title_url"], v["preprint_url"])
 
         local, local_ext = local_paper(doi)
         if local:
@@ -726,7 +786,7 @@ def main():
             continue
 
         if not doi:
-            candidate, ext, source = smart_pdf(v["title_url"]), "pdf", "published"
+            candidate, ext, source = smart_pdf(v["title_url"]), "pdf", "publisher"
             if not candidate and doi_nbk[1]:
                 candidate = bookshelf_pdf(doi_nbk[1])
             if not candidate:
@@ -745,14 +805,21 @@ def main():
             print(f"  {i}/{len(items)}...")
         time.sleep(GAP / 1000)
     kept = 0
+    extra = {}   # id -> {"src", "kept"} written beside pdf/type
+    today = datetime.date.today()
     for id_, new in live.items():
-        chosen, reason = keep_last_good(previous.get(id_), new)
+        chosen, reason = keep_last_good(previous.get(id_), new, fps[id_], today)
         if reason:
-            kept += 1
-            print(f"  KEPT {id_}: last run's {chosen[0]} ({reason}); this run found "
-                  + (new[0] if new else "nothing"))
+            was = (previous.get(id_) or {}).get("pdf")
+            if reason.startswith("let go"):
+                print(f"  CHANGED {id_}: {reason} ({was}); now " + (chosen.get("pdf") or "no button"))
+            else:
+                kept += 1
+                print(f"  KEPT {id_}: last run's {was} ({reason}); this run found "
+                      + (new[0] if new else "nothing"))
         if chosen:
-            pdfs[id_] = chosen
+            pdfs[id_] = (chosen["pdf"], chosen.get("type", "pdf"))
+            extra[id_] = {k: chosen[k] for k in ("src", "kept") if k in chosen}
     if kept:
         print(f"  kept {kept} PDF links from the previous run")
     docx_count = sum(1 for _u, e in pdfs.values() if e == "docx")
@@ -785,6 +852,9 @@ def main():
             entry["pdf"] = url
             if ext != "pdf":
                 entry["type"] = ext
+            entry.update(extra.get(id_, {}))
+        if id_ in fps:
+            entry["in"] = fps[id_]
         out[id_] = entry
 
     OUT.parent.mkdir(exist_ok=True)
