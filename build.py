@@ -431,6 +431,7 @@ def nested_badges(frag: str, year: str) -> str:
         # in title_on_own_line can match.
         inner = title_on_own_line(inner.lstrip())
         pmid, doi, extra, _t = entry_meta(inner)
+        inner = open_science_badges(inner)
         if not (pmid or doi or extra):
             return m.group(0)
 
@@ -488,6 +489,10 @@ def title_on_own_line(frag: str) -> str:
 # on MetaArXiv; OSF archive includes data and code]" - becomes a row of
 # labelled badges under the citation. Links that are not a protocol, preprint,
 # data, code or materials (e.g. "Updates previous version") stay as text.
+# A link whose text says "commentary" or "editorial" becomes a Commentary badge
+# (Evan, 2026-12-25: editorials and invited commentaries published with a
+# paper; speech-bubble icon, label "Commentary", the editorial's authors and
+# title as hover text).
 # Symbols for protocol, data and materials are Academicons 1.9.5
 # (preregistered, open-data, open-materials; SIL Open Font Licence 1.1), which
 # follow the Center for Open Science badges. Preprint and code are drawn here to
@@ -499,6 +504,9 @@ OS_SYMBOLS = {
     "preprint": ("0 0 24 24", 'fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"',
                  '<path d="M12 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v3"/><path d="M14 3v5h5"/>'
                  '<circle cx="17" cy="17" r="4"/><path d="M17 15.2V17l1.2 1"/>'),
+    "commentary": ("0 0 24 24", 'fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"',
+                  '<path d="M20.5 11.5a8 8 0 0 1-11.7 7.1L3.5 20l1.4-4.9A8 8 0 1 1 20.5 11.5z"/>'
+                  '<path d="M8.5 10h7"/><path d="M8.5 13.5h4.5"/>'),
     "code": ("0 0 24 24", 'fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"',
              '<path d="m8 7-5 5 5 5"/><path d="m16 7 5 5-5 5"/><path d="m13.5 4.5-3 15"/>'),
 }
@@ -516,7 +524,7 @@ def os_sprite() -> str:
 
 OS_GROUP_RE = re.compile(r"\s*\[([^\[\]]*<a\b[^\[\]]*)\](?=\s*</p>)")
 OS_A_RE = re.compile(r"<a\b[^>]*>(.*?)</a>", re.S)
-OS_ORDER = ["protocol", "preprint", "data", "code", "materials"]
+OS_ORDER = ["protocol", "preprint", "data", "code", "materials", "commentary"]
 
 
 def _os_kinds(text: str):
@@ -532,6 +540,8 @@ def _os_kinds(text: str):
         found.add("code")
     if "material" in t:
         found.add("materials")
+    if "editorial" in t or "commentary" in t:
+        found.add("commentary")
     return found
 
 
@@ -556,10 +566,10 @@ def open_science_badges(frag: str) -> str:
                 leftover.append(a.group(0))
                 continue
             data_kinds = [k for k in ("data", "code", "materials") if k in kinds]
-            kind = ("protocol" if "protocol" in kinds else "preprint" if "preprint" in kinds
-                    else data_kinds[0])
+            kind = ("commentary" if "commentary" in kinds else "protocol" if "protocol" in kinds
+                    else "preprint" if "preprint" in kinds else data_kinds[0])
             label = " & ".join(k.capitalize() if i == 0 else k for i, k in enumerate(data_kinds)) \
-                if kind not in ("protocol", "preprint") else kind.capitalize()
+                if kind not in ("protocol", "preprint", "commentary") else kind.capitalize()
             # A link title in the markdown, [short](url "longer wording"), is
             # the hover text's wording; otherwise the link text is.
             t_m = re.search(r'title="([^"]*)"', a.group(0))
@@ -608,7 +618,10 @@ def publications_html(years):
             pmid, doi, extra, _title = entry_meta(primary)
 
             e = title_on_own_line(e)
-            e = open_science_badges(e)
+            # The parent's own badges come from its own paragraph only; each
+            # simultaneous-publication sub-entry gets its own (nested_badges).
+            cut = e.find("<ul>")
+            e = open_science_badges(e) if cut < 0 else open_science_badges(e[:cut]) + e[cut:]
             e = nested_badges(e, year)
 
             # Two fixed slots, so the donuts line up down the page whether or

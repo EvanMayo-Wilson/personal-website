@@ -12,7 +12,7 @@ Ying X, Ninan K, Oberste JP, Vorland CJ, Li T, Brown AW, Menke JD, Qureshi R, De
 Ying X, Li T, McKenzie JE, Page MJ, Ninan K, Oberste JP, Vorland CJ, Brown AW, Qureshi R, DeVito NJ, Saldanha IJ, Offringa M, Butcher NJ, Zhang S, Nguyen PY, Menke JD, Lai VKW, Kilicoglu H, **Mayo-Wilson E**. *PLoS Med* 23(10):e1005275. PMID: [42905861](https://pubmed.ncbi.nlm.nih.gov/42905861/). [[Preprint on MetaArXiv](https://osf.io/preprints/metaarxiv/5wrsm_v2)]
 
 - [**Outcome definitions in clinical trial registrations**](https://doi.org/10.1001/jamanetworkopen.2026.49995)  
-Ninan K, Oberste JP, Ying X, DeVito NJ, Li T, Blanco D, Grana C, Boutron I, Baldwin-SoRelle C, Kilicoglu H, **Mayo-Wilson E**. *JAMA Netw Open* 9(12):e2649995. PMID: [43222199](https://pubmed.ncbi.nlm.nih.gov/43222199/). [[Preprint on MetaArXiv](https://osf.io/preprints/metaarxiv/hkudx_v1); [Protocol on OSF](https://doi.org/10.17605/OSF.IO/XRMS8); [OSF archive includes data and code](https://osf.io/rzfyd/)]
+Ninan K, Oberste JP, Ying X, DeVito NJ, Li T, Blanco D, Grana C, Boutron I, Baldwin-SoRelle C, Kilicoglu H, **Mayo-Wilson E**. *JAMA Netw Open* 9(12):e2649995. PMID: [43222199](https://pubmed.ncbi.nlm.nih.gov/43222199/). [[Preprint on MetaArXiv](https://osf.io/preprints/metaarxiv/hkudx_v1); [Protocol on OSF](https://doi.org/10.17605/OSF.IO/XRMS8); [OSF archive includes data and code](https://osf.io/rzfyd/); [Commentary](https://doi.org/10.1001/jamanetworkopen.2026.50022 "Invited commentary by Hemming K, Berlin JA: Defining outcomes before trials begin: Why registration needs more detail. JAMA Netw Open 2026")]
 
 - [**PRISMA-trAIce: A name without endorsement**](https://doi.org/10.2196/104210)  
 Moher D, Page MJ, McKenzie JE, Takwoingi Y, **Mayo-Wilson E**. *JMIR AI* 5:e104210. PMID: [42612062](https://pubmed.ncbi.nlm.nih.gov/42612062/).
@@ -78,7 +78,7 @@ Todhunter-Brown A, Petkovic J, Chang C, Griebler U, Hannigan A, Hilgart J, Hussa
 - [**Consistent and precise description of research outputs could improve implementation of open science**](https://doi.org/10.1177/25152459251375445)**Mayo-Wilson E**, Grant SP, Corker KS, Moher D. *Adv Methods Pract Psychol Sci* 8(4):25152459251375445. DOI: [10.1177/25152459251375445](https://doi.org/10.1177/25152459251375445). [[Preprint on MetaArXiv](https://doi.org/10.31222/osf.io/q6xwp_v4)]
 
 - [**Determining sample size for pilot trials: A tutorial**](https://doi.org/10.1136/bmj-2024-083405)  
-Ying X, Freedland KE, Powell LH, Stuart EA, Ehrhardt S, **Mayo-Wilson E**. *BMJ* 390:e083405. PMID: [40780848](https://pubmed.ncbi.nlm.nih.gov/40780848/).
+Ying X, Freedland KE, Powell LH, Stuart EA, Ehrhardt S, **Mayo-Wilson E**. *BMJ* 390:e083405. PMID: [40780848](https://pubmed.ncbi.nlm.nih.gov/40780848/). [[Commentary](https://doi.org/10.1136/bmj.r1885 "Editorial by Lewis M, Bromley K, Joseph R: Small numbers, big decisions: Guidance for sample size in pilot trials. BMJ 2025")]
 
 - [**Weighted corrected covered area (wCCA): A measure of informational overlap among reviews**](https://doi.org/10.1017/rsm.2025.19)Ying X, Bougioukas KI, Pieper D, **Mayo-Wilson E**. *Res Synth Methods* 16(4):701-708. PMID: [41626914](https://pubmed.ncbi.nlm.nih.gov/41626914/).
 
@@ -99,7 +99,7 @@ Vorland CJ, Brown AW, Kilicoglu H, Ying X, **Mayo-Wilson E**. *JAMA Netw Open* 7
 Li T, **Mayo-Wilson E**, Shaughnessy D, Qureshi R. *Trials* 25(1):403. PMID: [38902776](https://pubmed.ncbi.nlm.nih.gov/38902776/).
 
 - [**Development and evaluation of a framework for identifying and addressing spin for harms in systematic reviews of interventions**](https://doi.org/10.7326/M24-0771)  
-Qureshi R, Naaman K, Quan NG, **Mayo-Wilson E**, Page MJ, Cornelius V, Chou R, Boutron I, Golder S, Bero L, Doshi P, Vassar M, Meursinge Reynders R, Li T. *Ann Intern Med* 177(8):1089-1098. PMID: [39008854](https://pubmed.ncbi.nlm.nih.gov/39008854/). [Online supplements include [protocol](https://www.acpjournals.org/doi/suppl/10.7326/M24-0771/suppl_file/m24-0771_supplement-studyprotocol.pdf) and [research materials](https://www.acpjournals.org/doi/suppl/10.7326/M24-0771/suppl_file/m24-0771_supplement.pdf)]
+Qureshi R, Naaman K, Quan NG, **Mayo-Wilson E**, Page MJ, Cornelius V, Chou R, Boutron I, Golder S, Bero L, Doshi P, Vassar M, Meursinge Reynders R, Li T. *Ann Intern Med* 177(8):1089-1098. PMID: [39008854](https://pubmed.ncbi.nlm.nih.gov/39008854/). [Online supplements include [protocol](https://www.acpjournals.org/doi/suppl/10.7326/M24-0771/suppl_file/m24-0771_supplement-studyprotocol.pdf) and [research materials](https://www.acpjournals.org/doi/suppl/10.7326/M24-0771/suppl_file/m24-0771_supplement.pdf); [Commentary](https://doi.org/10.7326/M24-0886 "Editorial by Helfand M: Learning to see spin in systematic reviews. Ann Intern Med 2024")]
 
 - [**Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report**](https://doi.org/10.1037/0000409-045)Appelbaum M, Cooper H, Kline RB, **Mayo-Wilson E (order of authorship is alphabetical)**, Nezu AM, Rao SM. In Alan E. Kazdin (Ed.), Methodological issues and strategies in clinical research (5th ed.) (pp. 1031-1072). American Psychological Association: Washington, DC. Reprint of the 2018 *Am Psychol* report. DOI: [10.1037/0000409-045](https://doi.org/10.1037/0000409-045).
 
@@ -113,7 +113,7 @@ Elsman EBM, Mokkink LB, Terwee CB, Beaton D, Gagnier JJ, Tricco AC, Baba A, Butc
   This article was published simultaneously in:
 
   - [**Guideline for reporting systematic reviews of outcome measurement instruments (OMIs): PRISMA-COSMIN for OMIs 2024**](https://doi.org/10.1007/s11136-024-03634-y)  
-Elsman EBM, Mokkink LB, Terwee CB, Beaton D, Gagnier JJ, Tricco AC, Baba A, Butcher NJ, Smith M, Hofstetter C, Aiyegbusi OL, Berardi A, Farmer J, Haywood KL, Krause KR, Markham S, **Mayo-Wilson E**, Mehdipour A, Ricketts J, Szatmari P, Touma Z, Moher D, Offringa M. *Qual Life Res* 33(8):2029-2046. PMID: [38980635](https://pubmed.ncbi.nlm.nih.gov/38980635/).
+Elsman EBM, Mokkink LB, Terwee CB, Beaton D, Gagnier JJ, Tricco AC, Baba A, Butcher NJ, Smith M, Hofstetter C, Aiyegbusi OL, Berardi A, Farmer J, Haywood KL, Krause KR, Markham S, **Mayo-Wilson E**, Mehdipour A, Ricketts J, Szatmari P, Touma Z, Moher D, Offringa M. *Qual Life Res* 33(8):2029-2046. PMID: [38980635](https://pubmed.ncbi.nlm.nih.gov/38980635/). [[Commentary](https://doi.org/10.1007/s11136-024-03731-y "Editorial by Lapin B, Boehnke JR: Introduction to “PRISMA-COSMIN for outcome measurement instruments 2024”. Qual Life Res 2024")]
 
   - [**Guideline for reporting systematic reviews of outcome measurement instruments (OMIs): PRISMA-COSMIN for OMIs 2024**](https://doi.org/10.1186/s41687-024-00727-7)  
 Elsman EBM, Mokkink LB, Terwee CB, Beaton D, Gagnier JJ, Tricco AC, Baba A, Butcher NJ, Smith M, Hofstetter C, Aiyegbusi OL, Berardi A, Farmer J, Haywood KL, Krause KR, Markham S, **Mayo-Wilson E**, Mehdipour A, Ricketts J, Szatmari P, Touma Z, Moher D, Offringa M. *J Patient Rep Outcomes* 8(1):64. PMID: [38977535](https://pubmed.ncbi.nlm.nih.gov/38977535/).
@@ -144,14 +144,14 @@ Grant SP, **Mayo-Wilson E**, Supplee LH. *MetaArXiv*. DOI: [10.31222/osf.io/nra5
 
 - [**Methodology reporting improved over time in 176,469 randomized controlled trials**](https://doi.org/10.1016/j.jclinepi.2023.08.004)Kilicoglu H, Jiang L, Hoang L, **Mayo-Wilson E**, Vinkers CH, Otte WM. *J Clin Epidemiol* 162:19-28. PMID: [37562729](https://pubmed.ncbi.nlm.nih.gov/37562729/). [GitHub sites include [trial data](https://github.com/wmotte/RCTQuality/tree/main/data) and [model-prediction data](https://github.com/ScienceNLP-Lab/RCT-Transparency/tree/main/ReportingQualityAnalysis "data from model predictions used in the analysis")]
 
-- [**CONSORT Harms 2022 statement, explanation, and elaboration: Updated guideline for the reporting of harms in randomised trials**](https://doi.org/10.1136/bmj-2022-073725)Junqueira DR, Zorzela L, Golder S, Loke Y, Gagnier JJ, Julious SA, Li T, **Mayo-Wilson E**, Pham B, Phillips R, Santaguida P, Scherer RW, Gøtzsche PC, Moher D, Ioannidis JPA, Vohra S on behalf of the CONSORT Harms Group. *BMJ* 381:e073725. PMID: [37094878](https://pubmed.ncbi.nlm.nih.gov/37094878/).
+- [**CONSORT Harms 2022 statement, explanation, and elaboration: Updated guideline for the reporting of harms in randomised trials**](https://doi.org/10.1136/bmj-2022-073725)Junqueira DR, Zorzela L, Golder S, Loke Y, Gagnier JJ, Julious SA, Li T, **Mayo-Wilson E**, Pham B, Phillips R, Santaguida P, Scherer RW, Gøtzsche PC, Moher D, Ioannidis JPA, Vohra S on behalf of the CONSORT Harms Group. *BMJ* 381:e073725. PMID: [37094878](https://pubmed.ncbi.nlm.nih.gov/37094878/). [[Commentary](https://doi.org/10.1136/bmj.p926 "Commentary by Phillips R, Cornelius V: Future directions of research into harms in randomised controlled trials. BMJ 2023")]
 
   This article was published simultaneously in:
 
   - [**CONSORT Harms 2022 statement, explanation, and elaboration: Updated guideline for the reporting of harms in randomized trials**](https://doi.org/10.1016/j.jclinepi.2023.04.005)  
 Junqueira DR, Zorzela L, Golder S, Loke Y, Gagnier JJ, Julious SA, Li T, **Mayo-Wilson E**, Pham B, Phillips R, Santaguida P, Scherer RW, Gøtzsche PC, Moher D, Ioannidis JPA, Vohra S on behalf of the CONSORT Harms Group. *J Clin Epidemiol* 158:149-165. PMID: [37100738](https://pubmed.ncbi.nlm.nih.gov/37100738/).
 
-- [**ROB-ME: A tool for assessing risk of bias due to missing evidence in systematic reviews with meta-analysis**](https://doi.org/10.1136/bmj-2023-076754)Page MJ, Sterne JAC, Boutron I, Hróbjartsson A, Kirkham JJ, Li T, Lundh A, **Mayo-Wilson E**, McKenzie JE, Stewart LA, Sutton AJ, Bero L, Dunn AG, Dwan K, Elbers RG, Kanukula R, Meerpohl JJ, Turner EH, Higgins JPT. *BMJ* 383:e076754. PMID: [37984978](https://pubmed.ncbi.nlm.nih.gov/37984978/). [[Website includes additional materials and guidance](https://www.riskofbias.info/welcome/rob-me-tool)]
+- [**ROB-ME: A tool for assessing risk of bias due to missing evidence in systematic reviews with meta-analysis**](https://doi.org/10.1136/bmj-2023-076754)Page MJ, Sterne JAC, Boutron I, Hróbjartsson A, Kirkham JJ, Li T, Lundh A, **Mayo-Wilson E**, McKenzie JE, Stewart LA, Sutton AJ, Bero L, Dunn AG, Dwan K, Elbers RG, Kanukula R, Meerpohl JJ, Turner EH, Higgins JPT. *BMJ* 383:e076754. PMID: [37984978](https://pubmed.ncbi.nlm.nih.gov/37984978/). [[Website includes additional materials and guidance](https://www.riskofbias.info/welcome/rob-me-tool); [Commentary](https://doi.org/10.1136/bmj.p2653 "Editorial by Freemantle N, Irs A: Will the ROB-ME checklist prevent omission bias in meta-analyses? BMJ 2023")]
 
 - [**Toward more rigorous and informative nutritional epidemiology: The rational space between dismissal and defense of the status quo**](https://doi.org/10.1080/10408398.2021.1985427)Brown AW, Aslibekyan S, Bier D, Ferreira da Silva R, Hoover A, Klurfeld DM, Loken E, **Mayo-Wilson E**, Menachemi N, Pavela G, Quinn PD, Schoeller D, Tekwe C, Valdez D, Vorland CJ, Whigham LD, Allison DB. *Crit Rev Food Sci Nutr* 63(18):3150-3167. PMID: [34678079](https://pubmed.ncbi.nlm.nih.gov/34678079/).
 
@@ -161,7 +161,7 @@ Junqueira DR, Zorzela L, Golder S, Loke Y, Gagnier JJ, Julious SA, Li T, **Mayo-
 Kahan BC, Hall SS, Beller EM, Birchenall M, Chan AW, Elbourne D, Little P, Fletcher J, Golub RM, Goulao B, Hopewell S, Islam N, Zwarenstein M, Juszczak E, Montgomery AA, **Delphi study members (contributor)**. *JAMA* 330(21):2106-2114. PMID: [38051324](https://pubmed.ncbi.nlm.nih.gov/38051324/).
 
 - [**Consensus statement for protocols of factorial randomized trials: Extension of the SPIRIT 2013 statement**](https://doi.org/10.1001/jamanetworkopen.2023.46121)  
-Kahan BC, Hall SS, Beller EM, Birchenall M, Elbourne D, Juszczak E, Little P, Fletcher J, Golub RM, Goulao B, Hopewell S, Islam N, Zwarenstein M, Chan AW, Montgomery AA, **Delphi study members (contributor)**. *JAMA Netw Open* 6(12):e2346121. PMID: [38051535](https://pubmed.ncbi.nlm.nih.gov/38051535/).
+Kahan BC, Hall SS, Beller EM, Birchenall M, Elbourne D, Juszczak E, Little P, Fletcher J, Golub RM, Goulao B, Hopewell S, Islam N, Zwarenstein M, Chan AW, Montgomery AA, **Delphi study members (contributor)**. *JAMA Netw Open* 6(12):e2346121. PMID: [38051535](https://pubmed.ncbi.nlm.nih.gov/38051535/). [[Commentary](https://doi.org/10.1001/jamanetworkopen.2023.46124 "Invited commentary by Mastrantoni L, Daniele G, Bria E: Extension of the SPIRIT 2013 statement for factorial randomized trials: A step toward transparency and the curse of interaction. JAMA Netw Open 2023")]
 
 ## 2022
 
@@ -222,10 +222,10 @@ Grant SP, **Mayo-Wilson E**, Supplee LH. *MetaArXiv*. DOI: [10.31222/osf.io/72mc
   This article was published simultaneously in:
 
   - [**The PRISMA 2020 statement: An updated guideline for reporting systematic reviews**](https://doi.org/10.1186/s13643-021-01626-4)  
-Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, Shamseer L, Tetzlaff JM, Akl EA, Brennan SE, Chou R, Glanville J, Grimshaw JM, Hróbjartsson A, Lalu MM, Li T, Loder EW, **Mayo-Wilson E**, McDonald S, McGuinness LA, Stewart LA, Thomas J, Tricco AC, Welch VA, Whiting P, Moher D. *Syst Rev* 10(1):89. PMID: [33781348](https://pubmed.ncbi.nlm.nih.gov/33781348/).
+Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, Shamseer L, Tetzlaff JM, Akl EA, Brennan SE, Chou R, Glanville J, Grimshaw JM, Hróbjartsson A, Lalu MM, Li T, Loder EW, **Mayo-Wilson E**, McDonald S, McGuinness LA, Stewart LA, Thomas J, Tricco AC, Welch VA, Whiting P, Moher D. *Syst Rev* 10(1):89. PMID: [33781348](https://pubmed.ncbi.nlm.nih.gov/33781348/). [[Commentary](https://doi.org/10.1186/s13643-021-01671-z "Editorial by Sarkis-Onofre R, Catalá-López F, Aromataris E, Lockwood C: How to properly use the PRISMA statement. Syst Rev 2021")]
 
   - [**The PRISMA 2020 statement: An updated guideline for reporting systematic reviews**](https://doi.org/10.1016/j.ijsu.2021.105906)  
-Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, Shamseer L, Tetzlaff JM, Akl EA, Brennan SE, Chou R, Glanville J, Grimshaw JM, Hróbjartsson A, Lalu MM, Li T, Loder EW, **Mayo-Wilson E**, McDonald S, McGuinness LA, Stewart LA, Thomas J, Tricco AC, Welch VA, Whiting P, Moher D. *Int J Surg* 88:105906. PMID: [33789826](https://pubmed.ncbi.nlm.nih.gov/33789826/).
+Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, Shamseer L, Tetzlaff JM, Akl EA, Brennan SE, Chou R, Glanville J, Grimshaw JM, Hróbjartsson A, Lalu MM, Li T, Loder EW, **Mayo-Wilson E**, McDonald S, McGuinness LA, Stewart LA, Thomas J, Tricco AC, Welch VA, Whiting P, Moher D. *Int J Surg* 88:105906. PMID: [33789826](https://pubmed.ncbi.nlm.nih.gov/33789826/). [[Commentary](https://doi.org/10.1016/j.ijsu.2021.105918 "Editorial by Sohrabi C, Franchi T, Mathew G, et al: PRISMA 2020 statement: What's new and the importance of reporting guidelines. Int J Surg 2021")]
 
   - [**The PRISMA 2020 statement: An updated guideline for reporting systematic reviews**](https://doi.org/10.1371/journal.pmed.1003583)  
 Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, Shamseer L, Tetzlaff JM, Akl EA, Brennan SE, Chou R, Glanville J, Grimshaw JM, Hróbjartsson A, Lalu MM, Li T, Loder EW, **Mayo-Wilson E**, McDonald S, McGuinness LA, Stewart LA, Thomas J, Tricco AC, Welch VA, Whiting P, Moher D. *PLoS Med* 18(3):e1003583. PMID: [33780438](https://pubmed.ncbi.nlm.nih.gov/33780438/).
@@ -246,7 +246,7 @@ Hansford HJ, Cashin AG, Wewege MA, Ferraro MC, McAuley JH, Jones MD, and the **T
 
 ## 2020
 
-- [**Time from submission of Johns Hopkins University trial results to posting on ClinicalTrials.gov**](https://doi.org/10.1001/jamainternmed.2019.4710)Keyes A, **Mayo-Wilson E**, Atri N, Lalji A, Nuamah PS, Tetteh O, Ford DE. *JAMA Intern Med* 180(2):317-319. PMID: [31657841](https://pubmed.ncbi.nlm.nih.gov/31657841/). [[OSF archive includes data and code](https://osf.io/9paqz/)]
+- [**Time from submission of Johns Hopkins University trial results to posting on ClinicalTrials.gov**](https://doi.org/10.1001/jamainternmed.2019.4710)Keyes A, **Mayo-Wilson E**, Atri N, Lalji A, Nuamah PS, Tetteh O, Ford DE. *JAMA Intern Med* 180(2):317-319. PMID: [31657841](https://pubmed.ncbi.nlm.nih.gov/31657841/). [[OSF archive includes data and code](https://osf.io/9paqz/); [Commentary](https://doi.org/10.1001/jamainternmed.2019.4200 "Invited commentary by Zarin DA: The culture of trial results reporting at academic medical centers. JAMA Intern Med 2020")]
 
 - [**Improving open and rigorous science: Ten key future research opportunities related to rigor, reproducibility, and transparency in scientific research**](https://doi.org/10.12688/f1000research.26594.1)Valdez D, Vorland CJ, Brown AW, **Mayo-Wilson E**, Otten J, Ball R, Grant S, Levy R, Svetina Valdivia D, Allison DB. *F1000Res* 9:1235. PMID: [33628434](https://pubmed.ncbi.nlm.nih.gov/33628434/).
 
@@ -277,7 +277,7 @@ Hansford HJ, Cashin AG, Wewege MA, Ferraro MC, McAuley JH, Jones MD, and the **T
 
 - [**Practical guidance for using multiple data sources in systematic reviews and meta-analyses (with examples from the MUDS study)**](https://doi.org/10.1002/jrsm.1277)**Mayo-Wilson E**, Li T, Fusco N, Dickersin K, for the MUDS investigators. *Res Synth Methods* 9(1):2-12. PMID: [29057573](https://pubmed.ncbi.nlm.nih.gov/29057573/).
 
-- [**Challenges stemming from NIH's extended registration and reporting requirements**](https://doi.org/10.1038/s41562-017-0286-z)**Mayo-Wilson E**, Dickersin K. *Nat Hum Behav* 2(2):97. DOI: [10.1038/s41562-017-0286-z](https://doi.org/10.1038/s41562-017-0286-z).
+- [**Challenges stemming from NIH's extended registration and reporting requirements**](https://doi.org/10.1038/s41562-017-0286-z)**Mayo-Wilson E**, Dickersin K. *Nat Hum Behav* 2(2):97. DOI: [10.1038/s41562-017-0286-z](https://doi.org/10.1038/s41562-017-0286-z). [[Commentary](https://doi.org/10.1038/s41562-018-0304-9 "Editorial by Nature Human Behaviour: Diverse views show pathways to improvement. Nat Hum Behav 2018")]
 
 - [**Methods to identify and prioritize patient-centered outcomes for use in comparative effectiveness research**](https://doi.org/10.1186/s40814-018-0284-6)**Mayo-Wilson E**, Golozar A, Cowley T, Fusco N, Gresham G, Haythornthwaite JA, Tolbert E, Payne JL, Rosman L, Hutfless S, Canner JK, Dickersin K. *Pilot Feasibility Stud* 4:95. PMID: [30026961](https://pubmed.ncbi.nlm.nih.gov/30026961/). [[Published protocol](https://doi.org/10.1186/s13643-015-0134-z); [Dryad archive includes data and code](https://doi.org/10.5061/dryad.fc7d1)]
 
@@ -292,7 +292,7 @@ Dickersin K, **Mayo-Wilson E**, Li T, for the MUDS Investigators. *Patient-Cente
 
 - [**Reporting randomised trials of social and psychological interventions: The CONSORT-SPI 2018 extension**](https://doi.org/10.1186/s13063-018-2733-1)Montgomery P, Grant SP, **Mayo-Wilson E**, Macdonald G, Michie S, Hopewell S, Moher D on behalf of the CONSORT-SPI Group. *Trials* 19(1):407. PMID: [30060754](https://pubmed.ncbi.nlm.nih.gov/30060754/). [[Published protocol](https://doi.org/10.1186/1748-5908-8-99); [ReShare archive includes data](http://reshare.ukdataservice.ac.uk/851981/)]
 
-- [**Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report**](https://doi.org/10.1037/amp0000191)Appelbaum M, Cooper H, Kline RB, **Mayo-Wilson E (order of authorship is alphabetical)**, Nezu AM, Rao SM. *Am Psychol* 73(1):3-25. PMID: [29345484](https://pubmed.ncbi.nlm.nih.gov/29345484/).
+- [**Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report**](https://doi.org/10.1037/amp0000191)Appelbaum M, Cooper H, Kline RB, **Mayo-Wilson E (order of authorship is alphabetical)**, Nezu AM, Rao SM. *Am Psychol* 73(1):3-25. PMID: [29345484](https://pubmed.ncbi.nlm.nih.gov/29345484/). [[Commentary](https://doi.org/10.1037/amp0000263 "Editorial by Kazak AE: Journal article reporting standards. Am Psychol 2018")]
 
 - [**Intent of reporting standards: Reply to Rossiter (2018)**](https://doi.org/10.1037/amp0000370)  
 Appelbaum M, Cooper H, Kline RB, **Mayo-Wilson E**, Nezu AM, Rao SM. *Am Psychol* 73(7):932. PMID: [30284892](https://pubmed.ncbi.nlm.nih.gov/30284892/).
@@ -321,7 +321,7 @@ Morriss R, **Mayo-Wilson E**, Kendall T. *Lancet Psychiatry* 3(6):503. PMID: [27
 - [**Implementing quality improvement for psychosocial interventions**](https://doi.org/10.1001/jama.2015.17855)  
 Grant SP, **Mayo-Wilson E**, Montgomery P. *JAMA* 315(9):943. PMID: [26934268](https://pubmed.ncbi.nlm.nih.gov/26934268/).
 
-- [**Scientific reporting: Raising the standards**](https://doi.org/10.1177/1090198116668522)McLeroy KR, Garney W, **Mayo-Wilson E**, Grant S. *Health Educ Behav* 43(5):501-508. PMID: [27624441](https://pubmed.ncbi.nlm.nih.gov/27624441/).
+- [**Scientific reporting: Raising the standards**](https://doi.org/10.1177/1090198116668522)McLeroy KR, Garney W, **Mayo-Wilson E**, Grant S. *Health Educ Behav* 43(5):501-508. PMID: [27624441](https://pubmed.ncbi.nlm.nih.gov/27624441/). [[Commentary](https://doi.org/10.1177/1090198116668519 "Editorial by Kegler MC, Allegrante JP: Standards for reporting research results. Health Educ Behav 2016")]
 
 ## 2015
 
@@ -355,7 +355,7 @@ Hofmann SG, Barlow DH, Clark DM, Hollon SD, **Mayo-Wilson E**. *Am J Psychiatry*
 
 ## 2014
 
-- [**Psychological and pharmacological interventions for social anxiety disorder in adults: A systematic review and network meta-analysis**](https://doi.org/10.1016/S2215-0366(14)70329-3)**Mayo-Wilson E**, Dias S, Mavranezouli I, Kew K, Clark DM, Ades AE, Pilling S. *Lancet Psychiatry* 1(5):368-376. PMID: [26361000](https://pubmed.ncbi.nlm.nih.gov/26361000/). [[Registered protocol](https://www.crd.york.ac.uk/PROSPERO/view/3146); Data and code in [Appendix A](https://ars.els-cdn.com/content/image/1-s2.0-S2215036614703293-mmc1.pdf) and [Appendix B](https://ars.els-cdn.com/content/image/1-s2.0-S2215036614703293-mmc2.xls)]
+- [**Psychological and pharmacological interventions for social anxiety disorder in adults: A systematic review and network meta-analysis**](https://doi.org/10.1016/S2215-0366(14)70329-3)**Mayo-Wilson E**, Dias S, Mavranezouli I, Kew K, Clark DM, Ades AE, Pilling S. *Lancet Psychiatry* 1(5):368-376. PMID: [26361000](https://pubmed.ncbi.nlm.nih.gov/26361000/). [[Registered protocol](https://www.crd.york.ac.uk/PROSPERO/view/3146); Data and code in [Appendix A](https://ars.els-cdn.com/content/image/1-s2.0-S2215036614703293-mmc1.pdf) and [Appendix B](https://ars.els-cdn.com/content/image/1-s2.0-S2215036614703293-mmc2.xls); [Commentary](https://doi.org/10.1016/S2215-0366%2814%2970351-7 "Comment by Cuijpers P, van Straten A: Improving outcomes in social anxiety disorder. Lancet Psychiatry 2014")]
 
 - [**Preventive home visits for mortality, morbidity, and institutionalization in older adults: A systematic review and meta-analysis**](https://doi.org/10.1371/journal.pone.0089257)**Mayo-Wilson E**, Grant SP, Burton J, Parsons A, Underhill K, Montgomery P. *PLoS One* 9(3):e89257. PMID: [24622676](https://pubmed.ncbi.nlm.nih.gov/24622676/). [[Published protocol](https://doi.org/10.1002/cl2.26)]
 
@@ -397,7 +397,7 @@ Kuipers E, Kendall T, Yesufu-Udechuku A, Slade E, Birchwood M, Brabban A, Cheema
 **Mayo-Wilson E**, Grant SP, Hopewell S, Macdonald G, Moher D, Montgomery P. *Trials* 14:242. PMID: [23915044](https://pubmed.ncbi.nlm.nih.gov/23915044/).
 
   - [**Developing a reporting guideline for social and psychological intervention trials**](https://doi.org/10.1007/s11292-013-9180-5)  
-Grant SP, **Mayo-Wilson E**, Hopewell S, Macdonald G, Moher D, Montgomery P. *J Exp Criminol* 9(3):355-367. DOI: [10.1007/s11292-013-9180-5](https://doi.org/10.1007/s11292-013-9180-5).
+Grant SP, **Mayo-Wilson E**, Hopewell S, Macdonald G, Moher D, Montgomery P. *J Exp Criminol* 9(3):355-367. DOI: [10.1007/s11292-013-9180-5](https://doi.org/10.1007/s11292-013-9180-5). [[Commentary (Higginson & Mazerolle)](https://doi.org/10.1007/s11292-013-9186-z "Commentary by Higginson A, Mazerolle L: Reporting guidelines for social and psychological intervention trials: Considering the special context of crime and justice interventions. J Exp Criminol 2013"); [Commentary (Wilson)](https://doi.org/10.1007/s11292-013-9185-0 "Comment by Wilson DB: Comment on “Developing a reporting guideline for social and psychological intervention trials”. J Exp Criminol 2013")]
 
   - [**Developing a reporting guideline for social and psychological intervention trials**](https://doi.org/10.2105/AJPH.2013.301447)  
 Montgomery P, **Mayo-Wilson E**, Hopewell S, Macdonald G, Moher D, Grant SP. *Am J Public Health* 103(10):1741-1746. PMID: [23947317](https://pubmed.ncbi.nlm.nih.gov/23947317/).
@@ -431,7 +431,7 @@ Gardner F, **Mayo-Wilson E**, Montgomery P, Hopewell S, Macdonald G, Moher D, Gr
 - [**Restorative justice conferencing (RJC) using face-to-face meetings of offenders and victims: Effects on offender recidivism and victim satisfaction. A systematic review**](https://doi.org/10.4073/csr.2013.12)  
 Strang H, Sherman LW, **Mayo-Wilson E**, Woods DJ, Ariel B. *Campbell Syst Rev* 9(1). DOI: [10.4073/csr.2013.12](https://doi.org/10.4073/csr.2013.12). [[Published protocol](https://doi.org/10.1002/cl2.5)]
 
-- [**Early interventions to prevent psychosis: Systematic review and meta-analysis**](https://doi.org/10.1136/bmj.f185)Stafford MR, Jackson H, **Mayo-Wilson E**, Morrison AP, Kendall T. *BMJ* 346:f185. PMID: [23335473](https://pubmed.ncbi.nlm.nih.gov/23335473/).
+- [**Early interventions to prevent psychosis: Systematic review and meta-analysis**](https://doi.org/10.1136/bmj.f185)Stafford MR, Jackson H, **Mayo-Wilson E**, Morrison AP, Kendall T. *BMJ* 346:f185. PMID: [23335473](https://pubmed.ncbi.nlm.nih.gov/23335473/). [[Commentary](https://doi.org/10.1136/bmj.f304 "Editorial by van Os J, Murray RM: Can we identify and treat “schizophrenia light” to prevent true psychotic illness? BMJ 2013")]
 
 - [**Social anxiety disorder: The NICE guideline on the recognition, assessment and treatment of social anxiety disorder**](https://www.nice.org.uk/guidance/cg159/evidence)  
 Clark DM, Pilling S, **Mayo-Wilson E**, Mavranezouli I, Afghan S, Anigbogu B, Armstrong P, Bennett M, Cartwright-Hatton S, Creswell C, Dix M, Hanlon N, Kew K, Leggett K, Malizia A, Roberts J, Satrettin K, Smith M, Stephens G, Stopa L, Stockton S, Taylor C, Whittington C. *National Collaborating Centre for Mental Health*. Royal College of Psychiatrists: London. PMID: [25577940](https://pubmed.ncbi.nlm.nih.gov/25577940/).
@@ -447,7 +447,7 @@ Grant SP, Montgomery P, **Mayo-Wilson E**. *Lancet* 380:S14. DOI: [10.1016/S0140
 
 ## 2011
 
-- [**Vitamin A supplements for preventing mortality, illness, and blindness in children aged under 5: Systematic review and meta-analysis**](https://doi.org/10.1136/bmj.d5094)**Mayo-Wilson E**, Imdad A, Herzer K, Yakoob MY, Bhutta ZA. *BMJ* 343:d5094. PMID: [21868478](https://pubmed.ncbi.nlm.nih.gov/21868478/). [Published protocol]
+- [**Vitamin A supplements for preventing mortality, illness, and blindness in children aged under 5: Systematic review and meta-analysis**](https://doi.org/10.1136/bmj.d5094)**Mayo-Wilson E**, Imdad A, Herzer K, Yakoob MY, Bhutta ZA. *BMJ* 343:d5094. PMID: [21868478](https://pubmed.ncbi.nlm.nih.gov/21868478/). [Published protocol] [[Commentary](https://doi.org/10.1136/bmj.d5294 "Editorial by Thorne-Lyman A, Fawzi WW: Improving child survival through vitamin A supplementation. BMJ 2011")]
 
 - [**Vitamin A supplementation for preventing morbidity and mortality in children from 6 months to 5 years of age**](https://doi.org/10.1111/j.1756-5391.2011.01129.x)**Mayo-Wilson E**, Imdad A, Herzer K, Yakoob MY, Bhutta ZA. *J Evid Based Med* 4(2):141. DOI: [10.1111/j.1756-5391.2011.01129.x](https://doi.org/10.1111/j.1756-5391.2011.01129.x). [Published protocol]
 
@@ -455,7 +455,7 @@ Grant SP, Montgomery P, **Mayo-Wilson E**. *Lancet* 380:S14. DOI: [10.1016/S0140
 
 ## 2010
 
-- [**Vitamin A supplementation for preventing morbidity and mortality in children from 6 months to 5 years of age**](https://doi.org/10.1002/14651858.CD008524.pub2)Imdad A, Herzer K, **Mayo-Wilson E**, Yakoob MY, Bhutta ZA. *Cochrane Database Syst Rev* 12:CD008524. PMID: [21154399](https://pubmed.ncbi.nlm.nih.gov/21154399/). [[Published protocol](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008524/full)]
+- [**Vitamin A supplementation for preventing morbidity and mortality in children from 6 months to 5 years of age**](https://doi.org/10.1002/14651858.CD008524.pub2)Imdad A, Herzer K, **Mayo-Wilson E**, Yakoob MY, Bhutta ZA. *Cochrane Database Syst Rev* 12:CD008524. PMID: [21154399](https://pubmed.ncbi.nlm.nih.gov/21154399/). [[Published protocol](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008524/full); [Commentary](https://doi.org/10.1002/14651858.ED000016 "Editorial by Francis DK: Vitamin A supplementation for preventing death and illness in children 6 months to 5 years of age. Cochrane Database Syst Rev 2011")]
 
 ## 2008
 

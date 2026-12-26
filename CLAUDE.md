@@ -183,6 +183,8 @@ pull causes a rejected push.
    materials; one badge per archive, e.g. "Data & code"), and becomes the hover text.
    A link that names none of these stays as bracketed text. For a short badge with
    longer hover wording, give the link a title: `[short](url "longer wording")`.
+   A link whose text says "Commentary" (or "editorial") becomes a Commentary badge: editorials and
+   invited commentaries published with the paper (Evan, 2026-12-25).
 9. Commit and push.
 
 The weekly Friday publication-record check (scheduled task
