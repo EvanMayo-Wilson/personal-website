@@ -4,6 +4,14 @@ _Point-in-time snapshot for picking up mid-project. The durable, always-current
 reference is `CLAUDE.md`; if the two disagree, trust `CLAUDE.md` and treat this
 as stale._
 
+## 2026-12-26 — Commentary badges (live)
+
+Desk `pw-commentary-badges-build`, session cli:b7a95a7a. Evan approved the 19 as listed (AskUserQuestion, 26 Dec; the 18 unmarked rows plus row 29); the Nature 2018 editorial was not added.
+- build.py: "commentary" kind (link text "commentary"/"editorial"), speech-bubble icon, label Commentary; sub-entries get their own badge row. CLAUDE.md step 8 documents it.
+- Checks: build clean, `check_publications.py --online` 0 errors, 19 `os-commentary` badges, other badge counts unchanged; Opus review found nothing blocking.
+- Review notes, not fixed: `nested_badges` badges before its no-PMID/DOI early return (a sub-entry without either would lose badges); a link like "Commentary on the data" would lose its data kind; `cut = e.find("<ul>")` assumes a parent's bracket group precedes its nested list. Still to eyeball off the library proxy: Nat Hum Behav editorial (shared issue only) and the JAMA Netw Open commentary (2026.50022) on Ninan.
+- Lessons: PubMed "Comment in" links lag (the JAMA Netw Open commentary was unlinked 4 days after publication; JAMA invited commentaries are typed "Journal Article"). OpenAlex citing works in the same journal within a year, plus a web search, found 11 more.
+
 ## 2026-12-26 — Commentary badges: Evan's comments on the list answered (not live)
 
 Desk prompt p-my4df3fc, session cli:157185df. Nothing on the site changed; the build is the next session's (Desk `pw-commentary-badges-build`).
