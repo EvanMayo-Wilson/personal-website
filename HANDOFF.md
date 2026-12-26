@@ -4,6 +4,22 @@ _Point-in-time snapshot for picking up mid-project. The durable, always-current
 reference is `CLAUDE.md`; if the two disagree, trust `CLAUDE.md` and treat this
 as stale._
 
+## 2026-12-26 — Commentary badges: Evan's comments on the list answered (not live)
+
+Desk prompt p-my4df3fc, session cli:157185df. Nothing on the site changed; the build is the next session's (Desk `pw-commentary-badges-build`).
+- **His marked list** (4 comments) is filed in Drive `AI/Projects/personal-website/outputs/Commentaries on publications_EMW.docx`
+  (new Drive folder for this project's documents); the review copy is gone from `Evan Review/`.
+- **Row 29 "Add this one":** Nat Hum Behav editorial "Diverse views show pathways to improvement" (10.1038/s41562-018-0304-9,
+  same issue, 2(2):93) on Mayo-Wilson & Dickersin 2018. Added to the kit's `ITEMS`: 19 links now (18 + this one).
+- **Rows 38-39 "Show me the paper if we have it":** Springer Nature's site answers 503 (outage). The 2018 Nature editorial
+  (10.1038/d41586-018-02563-4) was read in the Internet Archive copy: it names the TOP paper once, as the guidelines the Nature
+  journals signed; not about the paper. Not added unless Evan says so (asked in the build session's single question).
+  Peterson 2021 (10.1038/d41586-021-01509-7) is paywalled and not in his EndNote libraries: Desk `pw-peterson-springer`.
+- **Row 43 "counted again below":** rows 43 and 44 are two different JCE Editors' Choice columns (Dec 2023, vol 164 A1-A2, Tricco &
+  McGowan; Mar 2024, vol 167, Tovey & Pieper); OpenAlex lists the gabapentin paper in both reference lists. Neither goes on the site.
+- Lesson: the Internet Archive serves free nature.com pages while the site is down; publisher pages behind bot walls, and archived
+  copies of paywalled PDFs, are refused by this machine's auto-mode check, so don't try them.
+
 ## 2026-12-22 — PDF buttons: the publisher's free copy (live)
 
 Desk prompt p-mxw6pgsw (Evan, 20 Dec: publishers should see the reads; the Download button should save citations only), session cli:23fe7af4.
