@@ -84,7 +84,7 @@
 "doi:10.12688/f1000research.180216.1": {
 "citations": 1,
 "in": "ca15c31b17",
-"pdf": "https://f1000research.com/articles/15-665/v1/pdf",
+"pdf": "https://f1000research.com/articles/15-665/pdf",
 "src": "publisher"
 },
 "doi:10.17226/26039": {
@@ -244,7 +244,7 @@
 "pdf": "https://www.bmj.com/content/bmj/343/bmj.d5094.full.pdf"
 },
 "pmid:22209829": {
-"citations": 2090,
+"citations": 2091,
 "pdf": "https://www.jmir.org/2011/4/e126/PDF"
 },
 "pmid:23335473": {
@@ -356,7 +356,7 @@
 "src": "preprint"
 },
 "pmid:25340235": {
-"citations": 21,
+"citations": 20,
 "in": "1e2e70d860",
 "pdf": "https://www.nice.org.uk/guidance/cg178/evidence/full-guideline-pdf-490503565",
 "src": "publisher"
@@ -392,7 +392,7 @@
 "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jrsm.1130"
 },
 "pmid:26113702": {
-"citations": 3387,
+"citations": 3388,
 "in": "50d4de6b78",
 "pdf": "papers/10_1126_science_aab2374.pdf"
 },
@@ -478,7 +478,7 @@
 "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jrsm.1277"
 },
 "pmid:29345484": {
-"citations": 2051,
+"citations": 2055,
 "pdf": "https://psycnet.apa.org/fulltext/2018-00750-002.pdf"
 },
 "pmid:29531086": {
@@ -511,7 +511,7 @@
 "src": "publisher"
 },
 "pmid:30060763": {
-"citations": 424,
+"citations": 425,
 "in": "f3aa6905ac",
 "kept": "2026-12-24",
 "pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-018-2735-z",
@@ -587,36 +587,36 @@
 "pmid:33628434": {
 "citations": 17,
 "in": "10782ce16f",
-"pdf": "https://f1000research.com/articles/9-1235/v1/pdf",
+"pdf": "https://f1000research.com/articles/9-1235/pdf",
 "src": "publisher"
 },
 "pmid:33780438": {
-"citations": 5448,
+"citations": 5450,
 "in": "46160747f0",
 "pdf": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003583&type=printable",
 "src": "publisher"
 },
 "pmid:33781348": {
-"citations": 16280,
+"citations": 16293,
 "in": "6d1bd76fcf",
 "kept": "2026-12-24",
 "pdf": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-021-01626-4",
 "src": "publisher"
 },
 "pmid:33781993": {
-"citations": 17017,
+"citations": 17030,
 "pdf": "https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf"
 },
 "pmid:33782057": {
-"citations": 176630,
+"citations": 176830,
 "pdf": "https://www.bmj.com/content/bmj/372/bmj.n71.full.pdf"
 },
 "pmid:33789819": {
-"citations": 3749,
+"citations": 3756,
 "pdf": "https://www.jclinepi.com/article/S0895435621000731/pdf"
 },
 "pmid:33789826": {
-"citations": 12619,
+"citations": 12625,
 "pdf": "https://www.sciencedirect.com/science/article/pii/S1743919121000406/pdf"
 },
 "pmid:34078479": {
@@ -633,6 +633,7 @@
 "pmid:34249342": {
 "citations": 4,
 "in": "521e3afbd4",
+"kept": "2026-12-28",
 "pdf": "https://f1000research.com/articles/10-455/v1/pdf",
 "src": "publisher"
 },
@@ -698,7 +699,7 @@
 "src": "publisher"
 },
 "pmid:35294044": {
-"citations": 160,
+"citations": 161,
 "in": "3dc52ed151",
 "pdf": "papers/10_1002_14651858_cd008524_pub4.pdf"
 },
@@ -723,7 +724,7 @@
 "pdf": "https://jamanetwork.com/journals/jama/articlepdf/2799401/jama_butcher_2022_sc_220005_1670262078.21329.pdf"
 },
 "pmid:36512367": {
-"citations": 313,
+"citations": 314,
 "in": "8b939ed17c",
 "pdf": "papers/10_1001_jama_2022_21243.pdf"
 },
@@ -748,7 +749,7 @@
 "src": "publisher"
 },
 "pmid:37094878": {
-"citations": 399,
+"citations": 400,
 "pdf": "https://www.bmj.com/content/bmj/381/bmj-2022-073725.full.pdf"
 },
 "pmid:37100738": {
@@ -774,7 +775,7 @@
 "pdf": "https://www.bmj.com/content/bmj/383/bmj-2023-076754.full.pdf"
 },
 "pmid:38051324": {
-"citations": 112,
+"citations": 113,
 "in": "4f49f93bf2",
 "pdf": "https://researchonline.lshtm.ac.uk/id/eprint/4671696/1/JAMA23-3692R_Merged_PDF.pdf",
 "src": "repository"
