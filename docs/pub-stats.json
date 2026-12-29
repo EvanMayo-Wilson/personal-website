@@ -1,6 +1,6 @@
 {
 "doi:10.1007/s10940-014-9222-9": {
-"citations": 314,
+"citations": 316,
 "in": "a6e55f672e",
 "kept": "2026-12-24",
 "pdf": "https://link.springer.com/content/pdf/10.1007/s10940-014-9222-9.pdf",
@@ -84,7 +84,7 @@
 "doi:10.12688/f1000research.180216.1": {
 "citations": 1,
 "in": "ca15c31b17",
-"pdf": "https://f1000research.com/articles/15-665/pdf",
+"pdf": "https://f1000research.com/articles/15-665/v1/pdf",
 "src": "publisher"
 },
 "doi:10.17226/26039": {
@@ -182,7 +182,7 @@
 "pdf": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2012.11"
 },
 "doi:10.4073/csr.2013.12": {
-"citations": 393,
+"citations": 394,
 "pdf": "https://journals.sagepub.com/doi/pdf/10.4073/csr.2013.12"
 },
 "doi:10.4073/csr.2014.3": {
@@ -317,14 +317,14 @@
 "src": "publisher"
 },
 "pmid:24528545": {
-"citations": 659,
+"citations": 660,
 "in": "1eeb7e1eb9",
 "kept": "2026-12-24",
 "pdf": "https://bmcpsychiatry.biomedcentral.com/counter/pdf/10.1186/1471-244X-14-39",
 "src": "publisher"
 },
 "pmid:24622676": {
-"citations": 167,
+"citations": 168,
 "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0089257&type=printable"
 },
 "pmid:24826920": {
@@ -392,7 +392,7 @@
 "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jrsm.1130"
 },
 "pmid:26113702": {
-"citations": 3388,
+"citations": 3390,
 "in": "50d4de6b78",
 "pdf": "papers/10_1126_science_aab2374.pdf"
 },
@@ -408,7 +408,7 @@
 "pdf": "https://www.thelancet.com/article/S2215036615000905/pdf"
 },
 "pmid:26361000": {
-"citations": 842,
+"citations": 843,
 "pdf": "https://www.thelancet.com/article/S2215036614703293/pdf"
 },
 "pmid:26407814": {
@@ -478,7 +478,7 @@
 "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jrsm.1277"
 },
 "pmid:29345484": {
-"citations": 2055,
+"citations": 2057,
 "pdf": "https://psycnet.apa.org/fulltext/2018-00750-002.pdf"
 },
 "pmid:29531086": {
@@ -587,36 +587,36 @@
 "pmid:33628434": {
 "citations": 17,
 "in": "10782ce16f",
-"pdf": "https://f1000research.com/articles/9-1235/pdf",
+"pdf": "https://f1000research.com/articles/9-1235/v1/pdf",
 "src": "publisher"
 },
 "pmid:33780438": {
-"citations": 5450,
+"citations": 5455,
 "in": "46160747f0",
 "pdf": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003583&type=printable",
 "src": "publisher"
 },
 "pmid:33781348": {
-"citations": 16293,
+"citations": 16302,
 "in": "6d1bd76fcf",
 "kept": "2026-12-24",
 "pdf": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-021-01626-4",
 "src": "publisher"
 },
 "pmid:33781993": {
-"citations": 17030,
+"citations": 17050,
 "pdf": "https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf"
 },
 "pmid:33782057": {
-"citations": 176830,
+"citations": 177202,
 "pdf": "https://www.bmj.com/content/bmj/372/bmj.n71.full.pdf"
 },
 "pmid:33789819": {
-"citations": 3756,
+"citations": 3761,
 "pdf": "https://www.jclinepi.com/article/S0895435621000731/pdf"
 },
 "pmid:33789826": {
-"citations": 12625,
+"citations": 12633,
 "pdf": "https://www.sciencedirect.com/science/article/pii/S1743919121000406/pdf"
 },
 "pmid:34078479": {
@@ -633,7 +633,6 @@
 "pmid:34249342": {
 "citations": 4,
 "in": "521e3afbd4",
-"kept": "2026-12-28",
 "pdf": "https://f1000research.com/articles/10-455/v1/pdf",
 "src": "publisher"
 },
@@ -733,7 +732,7 @@
 "pdf": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.221093"
 },
 "pmid:36994923": {
-"citations": 299,
+"citations": 300,
 "in": "55ef1b4db1",
 "pdf": "papers/10_1002_14651858_cd009384_pub3.pdf"
 },
@@ -815,7 +814,7 @@
 "pdf": "https://link.springer.com/content/pdf/10.1186/s12955-024-02256-9.pdf"
 },
 "pmid:38980635": {
-"citations": 130,
+"citations": 131,
 "in": "7fac259e1e",
 "kept": "2026-12-24",
 "pdf": "https://link.springer.com/content/pdf/10.1007/s11136-024-03634-y.pdf",
