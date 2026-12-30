@@ -1,6 +1,6 @@
 {
 "doi:10.1007/s10940-014-9222-9": {
-"citations": 316,
+"citations": 321,
 "in": "a6e55f672e",
 "kept": "2026-12-24",
 "pdf": "https://link.springer.com/content/pdf/10.1007/s10940-014-9222-9.pdf",
@@ -12,7 +12,7 @@
 "pdf": "papers/10_1007_s11292_005_1615_1.pdf"
 },
 "doi:10.1007/s11292-006-9005-x": {
-"citations": 104,
+"citations": 103,
 "in": "a80f8aee85",
 "pdf": "papers/10_1007_s11292_006_9005_x.pdf"
 },
@@ -55,12 +55,12 @@
 "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1756-5391.2011.01129.x"
 },
 "doi:10.1177/1049731511430836": {
-"citations": 150,
+"citations": 151,
 "in": "4fe75c029b",
 "pdf": "papers/10_1177_1049731511430836.pdf"
 },
 "doi:10.1177/1049731513512374": {
-"citations": 21,
+"citations": 22,
 "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/1049731513512374"
 },
 "doi:10.1177/25152459221149735": {
@@ -235,20 +235,20 @@
 "pdf": "papers/10_1002_14651858_cd006859_pub2.pdf"
 },
 "pmid:21154399": {
-"citations": 243,
+"citations": 244,
 "in": "2ea6cbd18f",
 "pdf": "papers/10_1002_14651858_cd008524_pub2.pdf"
 },
 "pmid:21868478": {
-"citations": 413,
+"citations": 414,
 "pdf": "https://www.bmj.com/content/bmj/343/bmj.d5094.full.pdf"
 },
 "pmid:22209829": {
-"citations": 2091,
+"citations": 2099,
 "pdf": "https://www.jmir.org/2011/4/e126/PDF"
 },
 "pmid:23335473": {
-"citations": 541,
+"citations": 540,
 "pdf": "https://www.bmj.com/content/bmj/346/bmj.f185.full.pdf"
 },
 "pmid:23697669": {
@@ -272,7 +272,7 @@
 "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/add.12249"
 },
 "pmid:23810026": {
-"citations": 111,
+"citations": 110,
 "in": "0d3bbbc061",
 "pdf": "papers/10_1016_j_jclinepi_2013_03_006.pdf"
 },
@@ -317,14 +317,14 @@
 "src": "publisher"
 },
 "pmid:24528545": {
-"citations": 660,
+"citations": 666,
 "in": "1eeb7e1eb9",
 "kept": "2026-12-24",
 "pdf": "https://bmcpsychiatry.biomedcentral.com/counter/pdf/10.1186/1471-244X-14-39",
 "src": "publisher"
 },
 "pmid:24622676": {
-"citations": 168,
+"citations": 171,
 "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0089257&type=printable"
 },
 "pmid:24826920": {
@@ -332,7 +332,7 @@
 "pdf": "papers/10_1002_14651858_cd009384_pub2.pdf"
 },
 "pmid:24948745": {
-"citations": 83,
+"citations": 84,
 "pdf": "https://bmjopen.bmj.com/content/bmjopen/4/6/e004647.full.pdf"
 },
 "pmid:25076832": {
@@ -356,7 +356,7 @@
 "src": "preprint"
 },
 "pmid:25340235": {
-"citations": 20,
+"citations": 23,
 "in": "1e2e70d860",
 "pdf": "https://www.nice.org.uk/guidance/cg178/evidence/full-guideline-pdf-490503565",
 "src": "publisher"
@@ -379,11 +379,11 @@
 "pdf": "papers/10_1176_appi_ajp_2015_14101347.pdf"
 },
 "pmid:25833867": {
-"citations": 368,
+"citations": 369,
 "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/95BEF17E32C066256A17D70DA0EB8EBC/S0007125000278690a.pdf/div-class-title-interventions-to-improve-the-experience-of-caring-for-people-with-severe-mental-illness-systematic-review-and-meta-analysis-div.pdf"
 },
 "pmid:25939032": {
-"citations": 149,
+"citations": 150,
 "in": "094f64894a",
 "pdf": "papers/10_1016_j_cpr_2015_04_002.pdf"
 },
@@ -392,7 +392,7 @@
 "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jrsm.1130"
 },
 "pmid:26113702": {
-"citations": 3390,
+"citations": 3408,
 "in": "50d4de6b78",
 "pdf": "papers/10_1126_science_aab2374.pdf"
 },
@@ -408,7 +408,7 @@
 "pdf": "https://www.thelancet.com/article/S2215036615000905/pdf"
 },
 "pmid:26361000": {
-"citations": 843,
+"citations": 844,
 "pdf": "https://www.thelancet.com/article/S2215036614703293/pdf"
 },
 "pmid:26407814": {
@@ -429,7 +429,7 @@
 "src": "publisher"
 },
 "pmid:26932483": {
-"citations": 180,
+"citations": 183,
 "in": "45ba224c84",
 "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8979D04EB2C9BD59EF04BD3DBF8A3EFA/S000712500027935Xa.pdf/div-class-title-psychological-interventions-for-adults-with-bipolar-disorder-systematic-review-and-meta-analysis-div.pdf",
 "src": "publisher"
@@ -455,15 +455,15 @@
 "pdf": "papers/10_1177_1090198116668522.pdf"
 },
 "pmid:28282701": {
-"citations": 479,
+"citations": 480,
 "pdf": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008524.pub3/pdf/full"
 },
 "pmid:28529187": {
-"citations": 133,
+"citations": 134,
 "pdf": "https://www.jclinepi.com/article/S089543561730121X/pdf"
 },
 "pmid:28842290": {
-"citations": 110,
+"citations": 111,
 "pdf": "https://www.jclinepi.com/article/S0895435617307217/pdf"
 },
 "pmid:28870179": {
@@ -478,7 +478,7 @@
 "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jrsm.1277"
 },
 "pmid:29345484": {
-"citations": 2057,
+"citations": 2073,
 "pdf": "https://psycnet.apa.org/fulltext/2018-00750-002.pdf"
 },
 "pmid:29531086": {
@@ -494,7 +494,7 @@
 "src": "publisher"
 },
 "pmid:29718639": {
-"citations": 7,
+"citations": 9,
 "in": "10a4523648",
 "pdf": "https://www.nice.org.uk/guidance/cg185/evidence/full-guideline-pdf-4840895629",
 "src": "publisher"
@@ -504,7 +504,7 @@
 "pdf": "https://link.springer.com/content/pdf/10.1186/s40814-018-0284-6.pdf"
 },
 "pmid:30060754": {
-"citations": 376,
+"citations": 377,
 "in": "e2749d6802",
 "kept": "2026-12-24",
 "pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-018-2733-1",
@@ -550,7 +550,7 @@
 "pdf": "https://www.jclinepi.com/article/S0895435618311090/pdf"
 },
 "pmid:31488200": {
-"citations": 41,
+"citations": 42,
 "in": "c57a8f3580",
 "kept": "2026-12-24",
 "pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-019-3581-3",
@@ -591,32 +591,32 @@
 "src": "publisher"
 },
 "pmid:33780438": {
-"citations": 5455,
+"citations": 5474,
 "in": "46160747f0",
 "pdf": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003583&type=printable",
 "src": "publisher"
 },
 "pmid:33781348": {
-"citations": 16302,
+"citations": 16350,
 "in": "6d1bd76fcf",
 "kept": "2026-12-24",
 "pdf": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-021-01626-4",
 "src": "publisher"
 },
 "pmid:33781993": {
-"citations": 17050,
+"citations": 17096,
 "pdf": "https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf"
 },
 "pmid:33782057": {
-"citations": 177202,
+"citations": 177873,
 "pdf": "https://www.bmj.com/content/bmj/372/bmj.n71.full.pdf"
 },
 "pmid:33789819": {
-"citations": 3761,
+"citations": 3774,
 "pdf": "https://www.jclinepi.com/article/S0895435621000731/pdf"
 },
 "pmid:33789826": {
-"citations": 12633,
+"citations": 12668,
 "pdf": "https://www.sciencedirect.com/science/article/pii/S1743919121000406/pdf"
 },
 "pmid:34078479": {
@@ -637,7 +637,7 @@
 "src": "publisher"
 },
 "pmid:34357509": {
-"citations": 29,
+"citations": 30,
 "in": "847e1db6ea",
 "kept": "2026-12-24",
 "pdf": "https://link.springer.com/content/pdf/10.1007/s11121-021-01284-x.pdf",
@@ -719,11 +719,11 @@
 "pdf": "https://academic.oup.com/epirev/advance-article-pdf/doi/10.1093/epirev/mxac005/46214015/mxac005.pdf"
 },
 "pmid:36511921": {
-"citations": 894,
+"citations": 895,
 "pdf": "https://jamanetwork.com/journals/jama/articlepdf/2799401/jama_butcher_2022_sc_220005_1670262078.21329.pdf"
 },
 "pmid:36512367": {
-"citations": 314,
+"citations": 315,
 "in": "8b939ed17c",
 "pdf": "papers/10_1001_jama_2022_21243.pdf"
 },
@@ -732,7 +732,7 @@
 "pdf": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.221093"
 },
 "pmid:36994923": {
-"citations": 300,
+"citations": 301,
 "in": "55ef1b4db1",
 "pdf": "papers/10_1002_14651858_cd009384_pub3.pdf"
 },
@@ -752,7 +752,7 @@
 "pdf": "https://www.bmj.com/content/bmj/381/bmj-2022-073725.full.pdf"
 },
 "pmid:37100738": {
-"citations": 99,
+"citations": 100,
 "pdf": "https://www.jclinepi.com/article/S0895435623000902/pdf"
 },
 "pmid:37178346": {
@@ -770,11 +770,11 @@
 "pdf": "papers/10_1016_j_jclinepi_2023_10_014.pdf"
 },
 "pmid:37984978": {
-"citations": 196,
+"citations": 197,
 "pdf": "https://www.bmj.com/content/bmj/383/bmj-2023-076754.full.pdf"
 },
 "pmid:38051324": {
-"citations": 113,
+"citations": 115,
 "in": "4f49f93bf2",
 "pdf": "https://researchonline.lshtm.ac.uk/id/eprint/4671696/1/JAMA23-3692R_Merged_PDF.pdf",
 "src": "repository"
@@ -814,7 +814,7 @@
 "pdf": "https://link.springer.com/content/pdf/10.1186/s12955-024-02256-9.pdf"
 },
 "pmid:38980635": {
-"citations": 131,
+"citations": 133,
 "in": "7fac259e1e",
 "kept": "2026-12-24",
 "pdf": "https://link.springer.com/content/pdf/10.1007/s11136-024-03634-y.pdf",
@@ -837,7 +837,7 @@
 "pdf": "https://www.bmj.com/content/bmj/389/bmj.r494.full.pdf"
 },
 "pmid:40780848": {
-"citations": 85,
+"citations": 86,
 "pdf": "https://www.bmj.com/content/bmj/390/bmj-2024-083405.full.pdf"
 },
 "pmid:41573527": {
@@ -864,7 +864,7 @@
 "pdf": "https://www.jclinepi.com/article/S0895-4356(26)00093-4/pdf"
 },
 "pmid:42055792": {
-"citations": 7,
+"citations": 8,
 "in": "7d50670c08",
 "pdf": "papers/10_1136_bmjebm_2025_114044.pdf"
 },
