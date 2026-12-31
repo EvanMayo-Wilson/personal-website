@@ -4,6 +4,15 @@ _Point-in-time snapshot for picking up mid-project. The durable, always-current
 reference is `CLAUDE.md`; if the two disagree, trust `CLAUDE.md` and treat this
 as stale._
 
+## 2026-12-31 — Eight one-page hosted PDFs replaced (live)
+
+Desk `pw-hosted-pdf-replace-run`, session cli:58afa40a. Evan chose "Replace all as suggested" on Desk `pw-hosted-pdf-replace-decide` (31 Dec); table: Drive `AI/Projects/personal-website/outputs/Hosted PDFs cut to first page_20261231.docx`.
+- `content/pdf-overrides.json`: 8 entries (pmid 34740399, 25939032, 23810026, 30826377, 37562729, 37871835, 34474960, 35525252). Clarke 2015 (25939032) is null: no button. The 3 Word targets carry `"type": "docx"`; `generate_pub_stats.py` now passes an override's `type` through (it was hard-coded "pdf").
+- The 8 one-page files are deleted from `docs/papers/` (Elsevier first-page previews; still in git history).
+- UNSW: the table's `/bitstreams/<id>/download` URLs are DSpace's JavaScript page; the overrides use the same files' direct `/server/api/core/bitstreams/<id>/content` URLs (fetched, real .docx).
+- Checked: each of the 7 targets fetched and read (title or opening text matches); Chevance's ScienceDirect accepted manuscript answers scripts 403 and Chrome sends it through the UNC proxy, so only Unpaywall vouches for it (publisher, acceptedVersion). Check it off the proxy. Local page: 3 Word buttons, Clarke hidden. `check_publications.py --online` 0 errors.
+- `python3` (Homebrew) and `python3.14` lack `markdown` here; `/Library/Frameworks/Python.framework/Versions/3.14/bin/python3` has it.
+
 ## 2026-12-26 — Commentary badges (live)
 
 Desk `pw-commentary-badges-build`, session cli:b7a95a7a. Evan approved the 19 as listed (AskUserQuestion, 26 Dec; the 18 unmarked rows plus row 29); the Nature 2018 editorial was not added.

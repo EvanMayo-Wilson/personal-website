@@ -769,7 +769,8 @@ def main():
     for i, (id_, v) in enumerate(items.items(), 1):
         if id_ in overrides:
             if overrides[id_].get("pdf"):
-                pdfs[id_] = (overrides[id_]["pdf"], "pdf")
+                # "type": "docx" marks a Word file (the button says Word).
+                pdfs[id_] = (overrides[id_]["pdf"], overrides[id_].get("type", "pdf"))
             continue
         doi_nbk = p2d.get(v["pmid"], ("", ""))
         doi = v["doi"] or doi_nbk[0]

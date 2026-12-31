@@ -1,5 +1,5 @@
 {
- "_about": "Per-record PDF button decisions; read by generate_pub_stats.py before any other step. pdf null = no button.",
+ "_about": "Per-record PDF button decisions; read by generate_pub_stats.py before any other step. pdf null = no button; \"type\": \"docx\" for a Word file.",
  "pmid:25247266": {
   "pdf": "https://europepmc.org/api/getPdf?pmcid=PMC10616906",
   "why": "van Urk 2014 CD010544: the UNC repository copy Unpaywall offered is the other review (CD010543). Europe PMC copy of PMC10616906 (published version). Evan, 2026-11-29."
@@ -291,5 +291,40 @@
  "pmid:38902776": {
   "pdf": "https://link.springer.com/content/pdf/10.1186/s13063-024-08239-x.pdf",
   "why": "Free at the publisher (Unpaywall gold, cc-by): kept on the publisher's PDF, which the daily resolver drops for a repository copy whenever the publisher's bot wall answers its script (Evan's request, 2026-12-20)."
+ },
+ "pmid:34740399": {
+  "pdf": "https://unsworks.unsw.edu.au/server/api/core/bitstreams/c6a0b86c-ea95-4415-a19b-8a0e61ee3dae/content",
+  "type": "docx",
+  "why": "Hosted copy was only the publisher's first page (Evan, 2026-12-31, Desk pw-hosted-pdf-replace-decide: \"Replace all as suggested\"): UNSW repository Word copy with figures (CC BY-NC-ND); direct file URL of bitstream c6a0b86c."
+ },
+ "pmid:25939032": {
+  "pdf": null,
+  "why": "Hosted copy was only the publisher's first page (Evan, 2026-12-31, Desk pw-hosted-pdf-replace-decide: \"Replace all as suggested\"): no free copy found, so no button; the title links to the publisher."
+ },
+ "pmid:23810026": {
+  "pdf": "https://cdr.lib.unc.edu/downloads/ks65hp72f",
+  "why": "Hosted copy was only the publisher's first page (Evan, 2026-12-31, Desk pw-hosted-pdf-replace-decide: \"Replace all as suggested\"): UNC repository accepted manuscript (NIH author manuscript, 14 p)."
+ },
+ "pmid:30826377": {
+  "pdf": "https://cdr.lib.unc.edu/downloads/dz0111570",
+  "why": "Hosted copy was only the publisher's first page (Evan, 2026-12-31, Desk pw-hosted-pdf-replace-decide: \"Replace all as suggested\"): UNC repository accepted manuscript (NIH author manuscript, 14 p)."
+ },
+ "pmid:37562729": {
+  "pdf": "https://cdr.lib.unc.edu/downloads/4j03dg72v",
+  "why": "Hosted copy was only the publisher's first page (Evan, 2026-12-31, Desk pw-hosted-pdf-replace-decide: \"Replace all as suggested\"): UNC repository accepted manuscript (27 p)."
+ },
+ "pmid:37871835": {
+  "pdf": "https://osf.io/ej7fp/download",
+  "type": "docx",
+  "why": "Hosted copy was only the publisher's first page (Evan, 2026-12-31, Desk pw-hosted-pdf-replace-decide: \"Replace all as suggested\"): OSF preprint, Word file (CC BY-NC-SA)."
+ },
+ "pmid:34474960": {
+  "pdf": "https://unsworks.unsw.edu.au/server/api/core/bitstreams/7e2a60db-c2f4-42e5-927a-e8e0e28c88bd/content",
+  "type": "docx",
+  "why": "Hosted copy was only the publisher's first page (Evan, 2026-12-31, Desk pw-hosted-pdf-replace-decide: \"Replace all as suggested\"): UNSW repository Word copy with figures (CC BY); direct file URL of bitstream 7e2a60db."
+ },
+ "pmid:35525252": {
+  "pdf": "https://www.sciencedirect.com/science/article/am/pii/S2215036622000414",
+  "why": "Hosted copy was only the publisher's first page (Evan, 2026-12-31, Desk pw-hosted-pdf-replace-decide: \"Replace all as suggested\"): publisher's free accepted manuscript (Unpaywall: publisher, acceptedVersion); behind a bot wall, so no script can check it."
  }
 }
