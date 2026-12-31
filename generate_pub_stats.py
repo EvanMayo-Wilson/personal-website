@@ -755,7 +755,7 @@ def main():
         print(f"  carried forward {carried} counts from the previous run")
 
     print("Resolving PDF links...")
-    pdfs = {}   # id -> (url, ext) - ext "docx" only ever from a preprint fallback
+    pdfs = {}   # id -> (url, ext) - ext "docx" from a preprint fallback or an override's "type"
     live = {}   # id -> (url, ext, source) or None: resolved live this run (see keep_last_good())
     local_count = 0
     free_at_publisher = []  # (id, publisher url): hosted here, but free at the publisher
@@ -826,7 +826,7 @@ def main():
     docx_count = sum(1 for _u, e in pdfs.values() if e == "docx")
     extras = []
     if docx_count:
-        extras.append(f"{docx_count} Word-doc preprints")
+        extras.append(f"{docx_count} Word files")
     if local_count:
         extras.append(f"{local_count} locally-hosted (see docs/papers/)")
     print(f"  found {len(pdfs)}/{len(items)} real full-text links"
