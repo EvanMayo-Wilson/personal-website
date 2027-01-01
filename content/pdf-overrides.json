@@ -324,8 +324,9 @@
   "why": "Hosted copy was only the publisher's first page (Evan, 2026-12-31, Desk pw-hosted-pdf-replace-decide: \"Replace all as suggested\"): UNSW repository Word copy with figures (CC BY); direct file URL of bitstream 7e2a60db."
  },
  "pmid:35525252": {
-  "pdf": "https://www.sciencedirect.com/science/article/am/pii/S2215036622000414",
-  "why": "Hosted copy was only the publisher's first page (Evan, 2026-12-31, Desk pw-hosted-pdf-replace-decide: \"Replace all as suggested\"): publisher's free accepted manuscript (Unpaywall: publisher, acceptedVersion); behind a bot wall, so no script can check it."
+  "pdf": "https://spiral.imperial.ac.uk/server/api/core/bitstreams/9d7232ea-bc54-4aef-a631-dce1d27e01fd/content",
+  "type": "docx",
+  "why": "ScienceDirect's accepted manuscript shows 'Page not found' off the proxy (Evan, 1 Jan 2027). Imperial Spiral (hdl.handle.net/10044/1/96650): authors' clean revised manuscript, Word, CC BY-NC-ND 4.0, available since 2023-05-03. Evan, 1 Jan 2027 (Desk pw-chevance-decide-0101)."
  },
  "pmid:29531086": {
   "pdf": "https://europepmc.org/api/getPdf?pmcid=PMC5856499",

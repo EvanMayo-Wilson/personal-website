@@ -340,6 +340,7 @@
 "pmid:25258392": {
 "citations": 137,
 "in": "0a5727894c",
+"kept": "2027-01-01",
 "pdf": "https://eprints.lancs.ac.uk/id/eprint/72622/1/bmj.g5673.full.pdf",
 "src": "repository"
 },
@@ -667,7 +668,8 @@
 },
 "pmid:35525252": {
 "citations": 25,
-"pdf": "https://www.sciencedirect.com/science/article/am/pii/S2215036622000414"
+"pdf": "https://spiral.imperial.ac.uk/server/api/core/bitstreams/9d7232ea-bc54-4aef-a631-dce1d27e01fd/content",
+"type": "docx"
 },
 "pmid:35932429": {
 "citations": 14,
