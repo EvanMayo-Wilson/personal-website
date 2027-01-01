@@ -4,6 +4,15 @@ _Point-in-time snapshot for picking up mid-project. The durable, always-current
 reference is `CLAUDE.md`; if the two disagree, trust `CLAUDE.md` and treat this
 as stale._
 
+## 2026-12-31 — Protocol links and stamped PDFs (Evan's answers on Desk `pw-drift-web-pdf-decide-1231`)
+
+Desk `pw-drift-apply-0101`, session cli:5434bf7a. Report with the lists: Drive `AI/Projects/personal-website/outputs/Website drift and stamped PDFs.md`.
+- Part 1 "Make the 10 changes": 9 unlinked `[Published protocol]` notes now link the Cochrane protocol DOI (9 new Protocol badges); the gabapentin results entry's protocol link is `doi.org/10.1136/bmjopen-2020-047785`. cv-and-biosketch `drift-check-accepted.json`: the 10 pending keys went stale and were removed (backup in this session's scratch folder).
+- Parts 2-3: 13 `content/pdf-overrides.json` entries: 6 point at free unstamped copies (Europe PMC, Carolina Digital Repository, Reading; each fetched 31 Dec: `%PDF-`, right title, no stamp), 7 are null (no button).
+- Part 4 and the 13 above: 30 stamped files deleted from `docs/papers/` (still in git history; not rewritten). A rescan of the 64 files left finds no "Downloaded from" stamp.
+- Checks: `check_publications.py --online` 0 errors; `generate_pub_stats.py` run (34 hosted buttons, no dangling `/papers/` link).
+- Recorded, not fixed: (1) drift check now lists the Vitamin A BMJ 2011 Commentary (bmj.d5294) as website-only, like the 18 other website-only commentary and co-publication links it already listed (they were hidden behind the old protocol pairing); (2) 30 unstamped files in `docs/papers/` back no button (pre-existing); (3) the pmid:24021509 NOTE above is still open.
+
 ## 2026-12-31 — Eight one-page hosted PDFs replaced (live)
 
 Desk `pw-hosted-pdf-replace-run`, session cli:58afa40a. Evan chose "Replace all as suggested" on Desk `pw-hosted-pdf-replace-decide` (31 Dec); table: Drive `AI/Projects/personal-website/outputs/Hosted PDFs cut to first page_20261231.docx`.

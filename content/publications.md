@@ -129,7 +129,7 @@ National Academies of Sciences, Engineering, and Medicine. Washington, DC: The N
 
 ## 2023
 
-- [**Harms were detected but not reported in six clinical trials of gabapentin**](https://doi.org/10.1016/j.jclinepi.2023.10.014)**Mayo-Wilson E**, Qureshi R, Hong H, Chen X, Li T. *J Clin Epidemiol* 164:76-87. PMID: [37871835](https://pubmed.ncbi.nlm.nih.gov/37871835/). [[Published protocol](https://bmjopen.bmj.com/content/11/6/e047785.long); [Preprint on MetaArXiv](https://osf.io/preprints/metaarxiv/ej7fp); [OSF archive includes data and code](https://osf.io/w8puv/)]
+- [**Harms were detected but not reported in six clinical trials of gabapentin**](https://doi.org/10.1016/j.jclinepi.2023.10.014)**Mayo-Wilson E**, Qureshi R, Hong H, Chen X, Li T. *J Clin Epidemiol* 164:76-87. PMID: [37871835](https://pubmed.ncbi.nlm.nih.gov/37871835/). [[Published protocol](https://doi.org/10.1136/bmjopen-2020-047785); [Preprint on MetaArXiv](https://osf.io/preprints/metaarxiv/ej7fp); [OSF archive includes data and code](https://osf.io/w8puv/)]
 
 - [**Conducting separate reviews of benefits and harms could improve systematic reviews and meta-analyses**](https://doi.org/10.1186/s13643-023-02234-0)**Mayo-Wilson E**, Qureshi R, Li T. *Syst Rev* 12(1):67. PMID: [37061724](https://pubmed.ncbi.nlm.nih.gov/37061724/).
 
@@ -386,7 +386,7 @@ Kuipers E, Kendall T, Yesufu-Udechuku A, Slade E, Birchwood M, Brabban A, Cheema
 ## 2013
 
 - [**Media-delivered cognitive behavioural therapy and behavioural therapy (self-help) for anxiety disorders in adults**](https://doi.org/10.1002/14651858.CD005330.pub4)  
-**Mayo-Wilson E**, Montgomery P. *Cochrane Database Syst Rev* 9:CD005330. PMID: [24018460](https://pubmed.ncbi.nlm.nih.gov/24018460/). [Published protocol]
+**Mayo-Wilson E**, Montgomery P. *Cochrane Database Syst Rev* 9:CD005330. PMID: [24018460](https://pubmed.ncbi.nlm.nih.gov/24018460/). [[Published protocol](https://doi.org/10.1002/14651858.CD005330)]
 
 - [**Developing a reporting guideline for social and psychological intervention trials**](https://doi.org/10.1192/bjp.bp.112.123745)  
 **Mayo-Wilson E**, Montgomery P, Hopewell S, Macdonald G, Moher D, Grant SP. *Br J Psychiatry* 203(3):250-254. PMID: [24029534](https://pubmed.ncbi.nlm.nih.gov/24029534/).
@@ -447,9 +447,9 @@ Grant SP, Montgomery P, **Mayo-Wilson E**. *Lancet* 380:S14. DOI: [10.1016/S0140
 
 ## 2011
 
-- [**Vitamin A supplements for preventing mortality, illness, and blindness in children aged under 5: Systematic review and meta-analysis**](https://doi.org/10.1136/bmj.d5094)**Mayo-Wilson E**, Imdad A, Herzer K, Yakoob MY, Bhutta ZA. *BMJ* 343:d5094. PMID: [21868478](https://pubmed.ncbi.nlm.nih.gov/21868478/). [Published protocol] [[Commentary](https://doi.org/10.1136/bmj.d5294 "Editorial by Thorne-Lyman A, Fawzi WW: Improving child survival through vitamin A supplementation. BMJ 2011")]
+- [**Vitamin A supplements for preventing mortality, illness, and blindness in children aged under 5: Systematic review and meta-analysis**](https://doi.org/10.1136/bmj.d5094)**Mayo-Wilson E**, Imdad A, Herzer K, Yakoob MY, Bhutta ZA. *BMJ* 343:d5094. PMID: [21868478](https://pubmed.ncbi.nlm.nih.gov/21868478/). [[Published protocol](https://doi.org/10.1002/14651858.CD008524)] [[Commentary](https://doi.org/10.1136/bmj.d5294 "Editorial by Thorne-Lyman A, Fawzi WW: Improving child survival through vitamin A supplementation. BMJ 2011")]
 
-- [**Vitamin A supplementation for preventing morbidity and mortality in children from 6 months to 5 years of age**](https://doi.org/10.1111/j.1756-5391.2011.01129.x)**Mayo-Wilson E**, Imdad A, Herzer K, Yakoob MY, Bhutta ZA. *J Evid Based Med* 4(2):141. DOI: [10.1111/j.1756-5391.2011.01129.x](https://doi.org/10.1111/j.1756-5391.2011.01129.x). [Published protocol]
+- [**Vitamin A supplementation for preventing morbidity and mortality in children from 6 months to 5 years of age**](https://doi.org/10.1111/j.1756-5391.2011.01129.x)**Mayo-Wilson E**, Imdad A, Herzer K, Yakoob MY, Bhutta ZA. *J Evid Based Med* 4(2):141. DOI: [10.1111/j.1756-5391.2011.01129.x](https://doi.org/10.1111/j.1756-5391.2011.01129.x). [[Published protocol](https://doi.org/10.1002/14651858.CD008524)]
 
 - [**CONSORT-EHEALTH: Improving and standardizing evaluation reports of Web-based and mobile health interventions**](https://doi.org/10.2196/jmir.1923)Eysenbach G, CONSORT-EHEALTH Group (Moher D, Ritterband L, Christensen H, Stoner S, Drozd F, Blankers M, Crutzen R, Tait R, Mohr D, Evans D, Kok R, Chumnanvej S, Kooprasertying P, Anthony S, Kivuti LW, Hambly K, Aarts JW, Prins J, De la Torre I, Cook R, Jung BC, Burkhard R, Ruiz-Baques A, Gabarron E, Ahmadvand A, Gentles S, Kauer S, Kristjánsdóttir ÓB, Choubisa R, Achampong EK, Arvidsson D, Gagnon MP, Gurgan M, Daviss S, Mathieu E, Labrecque M, Anders HG, Lehto T, Kaldoudi E, Klovning A, Chih MY, Antypas K, Eide H, Lewin T, Leung FL, Ancker J, Fernando J, Archambault PM, Dias R, Lau A, Beck P, **Mayo-Wilson E**, Bewick B). *J Med Internet Res* 13(4):e126. PMID: [22209829](https://pubmed.ncbi.nlm.nih.gov/22209829/).
 
@@ -459,7 +459,7 @@ Grant SP, Montgomery P, **Mayo-Wilson E**. *Lancet* 380:S14. DOI: [10.1016/S0140
 
 ## 2008
 
-- [**Personal assistance for children and adolescents (0-18) with both physical and intellectual impairments**](https://doi.org/10.1002/14651858.CD006859.pub2)**Mayo-Wilson E**, Montgomery P, Dennis JA. *Cochrane Database Syst Rev* 3:CD006859. PMID: [18646173](https://pubmed.ncbi.nlm.nih.gov/18646173/). [Published protocol]
+- [**Personal assistance for children and adolescents (0-18) with both physical and intellectual impairments**](https://doi.org/10.1002/14651858.CD006859.pub2)**Mayo-Wilson E**, Montgomery P, Dennis JA. *Cochrane Database Syst Rev* 3:CD006859. PMID: [18646173](https://pubmed.ncbi.nlm.nih.gov/18646173/). [[Published protocol](https://doi.org/10.1002/14651858.CD006859)]
 
   This article was published simultaneously in:
 
@@ -467,21 +467,21 @@ Grant SP, Montgomery P, **Mayo-Wilson E**. *Lancet* 380:S14. DOI: [10.1016/S0140
 **Mayo-Wilson E**, Montgomery P, Dennis JA. *Campbell Syst Rev* 4(1). DOI: [10.4073/csr.2008.5](https://doi.org/10.4073/csr.2008.5).
 
 - [**Personal assistance for children and adolescents (0-18) with physical impairments**](https://doi.org/10.1002/14651858.CD006277.pub2)  
-**Mayo-Wilson E**, Montgomery P, Dennis JA. *Cochrane Database Syst Rev* 3:CD006277. PMID: [18646141](https://pubmed.ncbi.nlm.nih.gov/18646141/). [Published protocol]
+**Mayo-Wilson E**, Montgomery P, Dennis JA. *Cochrane Database Syst Rev* 3:CD006277. PMID: [18646141](https://pubmed.ncbi.nlm.nih.gov/18646141/). [[Published protocol](https://doi.org/10.1002/14651858.CD006277)]
 
   This article was published simultaneously in:
 
   - [**Personal assistance for children and adolescents (0-18) with physical impairments**](https://doi.org/10.4073/csr.2008.6)  
 **Mayo-Wilson E**, Montgomery P, Dennis JA. *Campbell Syst Rev* 4(1). DOI: [10.4073/csr.2008.6](https://doi.org/10.4073/csr.2008.6).
 
-- [**Personal assistance for adults (19-64) with physical impairments**](https://doi.org/10.1002/14651858.CD006856.pub2)**Mayo-Wilson E**, Montgomery P, Dennis JA. *Cochrane Database Syst Rev* 3:CD006856. PMID: [18646171](https://pubmed.ncbi.nlm.nih.gov/18646171/). [Published protocol]
+- [**Personal assistance for adults (19-64) with physical impairments**](https://doi.org/10.1002/14651858.CD006856.pub2)**Mayo-Wilson E**, Montgomery P, Dennis JA. *Cochrane Database Syst Rev* 3:CD006856. PMID: [18646171](https://pubmed.ncbi.nlm.nih.gov/18646171/). [[Published protocol](https://doi.org/10.1002/14651858.CD006856)]
 
   This article was published simultaneously in:
 
   - [**Personal assistance for adults (19-64) with physical impairments**](https://doi.org/10.4073/csr.2008.3)  
 **Mayo-Wilson E**, Montgomery P, Dennis JA. *Campbell Syst Rev* 4(1). DOI: [10.4073/csr.2008.3](https://doi.org/10.4073/csr.2008.3).
 
-- [**Personal assistance for adults (19-64) with both physical and intellectual impairments**](https://doi.org/10.1002/14651858.CD006860.pub2)**Mayo-Wilson E**, Montgomery P, Dennis JA. *Cochrane Database Syst Rev* 2:CD006860. PMID: [18425973](https://pubmed.ncbi.nlm.nih.gov/18425973/). [Published protocol]
+- [**Personal assistance for adults (19-64) with both physical and intellectual impairments**](https://doi.org/10.1002/14651858.CD006860.pub2)**Mayo-Wilson E**, Montgomery P, Dennis JA. *Cochrane Database Syst Rev* 2:CD006860. PMID: [18425973](https://pubmed.ncbi.nlm.nih.gov/18425973/). [[Published protocol](https://doi.org/10.1002/14651858.CD006860)]
 
   This article was published simultaneously in:
 
@@ -489,14 +489,14 @@ Grant SP, Montgomery P, **Mayo-Wilson E**. *Lancet* 380:S14. DOI: [10.1016/S0140
 **Mayo-Wilson E**, Montgomery P, Dennis JA. *Campbell Syst Rev* 4(1). DOI: [10.4073/csr.2008.2](https://doi.org/10.4073/csr.2008.2).
 
 - [**Personal assistance for older adults (65+) without dementia**](https://doi.org/10.1002/14651858.CD006855.pub2)  
-Montgomery P, **Mayo-Wilson E**, Dennis JA. *Cochrane Database Syst Rev* 1:CD006855. PMID: [18254118](https://pubmed.ncbi.nlm.nih.gov/18254118/). [Published protocol]
+Montgomery P, **Mayo-Wilson E**, Dennis JA. *Cochrane Database Syst Rev* 1:CD006855. PMID: [18254118](https://pubmed.ncbi.nlm.nih.gov/18254118/). [[Published protocol](https://doi.org/10.1002/14651858.CD006855)]
 
   This article was published simultaneously in:
 
   - [**Personal assistance for older adults (65+) without dementia**](https://doi.org/10.4073/csr.2008.1)  
 Montgomery P, **Mayo-Wilson E**, Dennis JA. *Campbell Syst Rev* 4(1). DOI: [10.4073/csr.2008.1](https://doi.org/10.4073/csr.2008.1).
 
-- [**Personal assistance for children and adolescents (0-18) with intellectual impairments**](https://doi.org/10.1002/14651858.CD006858.pub2)Montgomery P, **Mayo-Wilson E**, Dennis JA. *Cochrane Database Syst Rev* 3:CD006858. PMID: [18646172](https://pubmed.ncbi.nlm.nih.gov/18646172/). [Published protocol]
+- [**Personal assistance for children and adolescents (0-18) with intellectual impairments**](https://doi.org/10.1002/14651858.CD006858.pub2)Montgomery P, **Mayo-Wilson E**, Dennis JA. *Cochrane Database Syst Rev* 3:CD006858. PMID: [18646172](https://pubmed.ncbi.nlm.nih.gov/18646172/). [[Published protocol](https://doi.org/10.1002/14651858.CD006858)]
 
   This article was published simultaneously in:
 

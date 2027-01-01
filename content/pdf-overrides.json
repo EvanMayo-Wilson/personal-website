@@ -326,5 +326,57 @@
  "pmid:35525252": {
   "pdf": "https://www.sciencedirect.com/science/article/am/pii/S2215036622000414",
   "why": "Hosted copy was only the publisher's first page (Evan, 2026-12-31, Desk pw-hosted-pdf-replace-decide: \"Replace all as suggested\"): publisher's free accepted manuscript (Unpaywall: publisher, acceptedVersion); behind a bot wall, so no script can check it."
+ },
+ "pmid:29531086": {
+  "pdf": "https://europepmc.org/api/getPdf?pmcid=PMC5856499",
+  "why": "Dickersin & Mayo-Wilson 2018 PNAS: the hosted publisher PDF carried a download stamp with the reader's IP address; Europe PMC copy of PMC5856499 (published version), no stamp. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Link the 6 free copies\"."
+ },
+ "pmid:33060401": {
+  "pdf": "https://cdr.lib.unc.edu/downloads/k0698m112",
+  "why": "Johns Hopkins trials program 2021 Acad Med: the hosted publisher PDF carried a download stamp; Carolina Digital Repository accepted manuscript (HHS, PMC8012215), no stamp. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Link the 6 free copies\"."
+ },
+ "pmid:31788792": {
+  "pdf": "https://cdr.lib.unc.edu/downloads/dn39xc32g",
+  "why": "Science as self-correcting 2020 Eur J Clin Invest: the hosted publisher PDF carried a download stamp; Carolina Digital Repository accepted manuscript (HHS, PMC7422661), no stamp. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Link the 6 free copies\"."
+ },
+ "pmid:26113702": {
+  "pdf": "https://cdr.lib.unc.edu/downloads/rx914132v",
+  "why": "Promoting an open research culture 2015 Science: the hosted publisher PDF carried a download stamp; Carolina Digital Repository accepted manuscript (HHS, PMC4550299), no stamp. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Link the 6 free copies\"."
+ },
+ "pmid:23697669": {
+  "pdf": "https://centaur.reading.ac.uk/40688/1/Recognition%2C%20assessment%20and%20treatment%20of%20social%20anxiety%20disorder%20summary%20of%20NICE%20guidance.pdf",
+  "why": "NICE social anxiety summary 2013 BMJ: the hosted publisher PDF carried a download stamp; published version in the University of Reading repository (with a cover page), no stamp. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Link the 6 free copies\"."
+ },
+ "pmid:39008854": {
+  "pdf": "https://cdr.lib.unc.edu/downloads/416880408",
+  "why": "Spin for harms framework 2024 Ann Intern Med: the hosted publisher PDF carried a download stamp; published article in the Carolina Digital Repository (no running heads), no stamp. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Link the 6 free copies\"."
+ },
+ "pmid:26934268": {
+  "pdf": null,
+  "why": "Implementing quality improvement for psychosocial interventions 2016 JAMA: the hosted publisher PDF carried a download stamp and no free copy without one exists (Unpaywall, OpenAlex, 31 Dec 2026). No button; the title still links the publisher. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Remove the 7 buttons\"."
+ },
+ "pmid:36512367": {
+  "pdf": null,
+  "why": "SPIRIT-Outcomes 2022 JAMA: the hosted publisher PDF carried a download stamp and no free copy without one exists (Unpaywall, OpenAlex, 31 Dec 2026). No button; the title still links the publisher. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Remove the 7 buttons\"."
+ },
+ "doi:10.1093/bjsw/bct129": {
+  "pdf": null,
+  "why": "Reporting guideline for social and psychological intervention trials 2013 Br J Soc Work: the hosted publisher PDF carried a download stamp and no free copy without one exists (Unpaywall, OpenAlex, 31 Dec 2026). No button; the title still links the publisher. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Remove the 7 buttons\"."
+ },
+ "pmid:41641596": {
+  "pdf": null,
+  "why": "Musculoskeletal injuries 2026 Mil Med: the hosted publisher PDF carried a download stamp and no free copy without one exists (Unpaywall, OpenAlex, 31 Dec 2026). No button; the title still links the publisher. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Remove the 7 buttons\"."
+ },
+ "pmid:23789914": {
+  "pdf": null,
+  "why": "New guidelines for reporting trials 2013 J Child Psychol Psychiatry: the hosted publisher PDF carried a download stamp and no free copy without one exists (Unpaywall, OpenAlex, 31 Dec 2026). No button; the title still links the publisher. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Remove the 7 buttons\"."
+ },
+ "pmid:42203256": {
+  "pdf": null,
+  "why": "Outcome reporting in cohort studies 2026 BMJ: the hosted publisher PDF carried a download stamp and no free copy without one exists (Unpaywall, OpenAlex, 31 Dec 2026). No button; the title still links the publisher. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Remove the 7 buttons\"."
+ },
+ "pmid:42055792": {
+  "pdf": null,
+  "why": "LLM data extraction error 2026 BMJ EBM: the hosted publisher PDF carried a download stamp and no free copy without one exists (Unpaywall, OpenAlex, 31 Dec 2026). No button; the title still links the publisher. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Remove the 7 buttons\"."
  }
 }

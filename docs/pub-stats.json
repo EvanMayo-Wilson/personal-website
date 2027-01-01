@@ -44,9 +44,7 @@
 "src": "publisher"
 },
 "doi:10.1093/bjsw/bct129": {
-"citations": 8,
-"in": "74c1d94cbd",
-"pdf": "papers/10_1093_bjsw_bct129.pdf"
+"citations": 8
 },
 "doi:10.1111/j.1756-5391.2011.01129.x": {
 "citations": 8,
@@ -251,8 +249,7 @@
 },
 "pmid:23697669": {
 "citations": 92,
-"in": "7bd12dcacc",
-"pdf": "papers/10_1136_bmj_f2541.pdf"
+"pdf": "https://centaur.reading.ac.uk/40688/1/Recognition%2C%20assessment%20and%20treatment%20of%20social%20anxiety%20disorder%20summary%20of%20NICE%20guidance.pdf"
 },
 "pmid:23734256": {
 "citations": 116,
@@ -261,9 +258,7 @@
 "src": "publisher"
 },
 "pmid:23789914": {
-"citations": 19,
-"in": "7fe92f8294",
-"pdf": "papers/10_1111_jcpp_12106.pdf"
+"citations": 19
 },
 "pmid:23796394": {
 "citations": 7,
@@ -345,9 +340,8 @@
 "pmid:25258392": {
 "citations": 137,
 "in": "0a5727894c",
-"kept": "2026-12-25",
-"pdf": "https://cdr.lib.unc.edu/downloads/zg64tx52k",
-"src": "preprint"
+"pdf": "https://eprints.lancs.ac.uk/id/eprint/72622/1/bmj.g5673.full.pdf",
+"src": "repository"
 },
 "pmid:25340235": {
 "citations": 23,
@@ -385,8 +379,7 @@
 },
 "pmid:26113702": {
 "citations": 3410,
-"in": "50d4de6b78",
-"pdf": "papers/10_1126_science_aab2374.pdf"
+"pdf": "https://cdr.lib.unc.edu/downloads/rx914132v"
 },
 "pmid:26346461": {
 "citations": 35,
@@ -425,9 +418,7 @@
 "src": "publisher"
 },
 "pmid:26934268": {
-"citations": 3,
-"in": "4097d1d63c",
-"pdf": "papers/10_1001_jama_2015_17855.pdf"
+"citations": 3
 },
 "pmid:27262048": {
 "citations": 1,
@@ -472,8 +463,7 @@
 },
 "pmid:29531086": {
 "citations": 29,
-"in": "c30e649f0c",
-"pdf": "papers/10_1073_pnas_1708273114.pdf"
+"pdf": "https://europepmc.org/api/getPdf?pmcid=PMC5856499"
 },
 "pmid:29716585": {
 "citations": 42,
@@ -544,13 +534,11 @@
 },
 "pmid:31788792": {
 "citations": 25,
-"in": "83a9c6c9ad",
-"pdf": "papers/10_1111_eci_13190.pdf"
+"pdf": "https://cdr.lib.unc.edu/downloads/dn39xc32g"
 },
 "pmid:33060401": {
 "citations": 15,
-"in": "60c9b44739",
-"pdf": "papers/10_1097_acm_0000000000003806.pdf"
+"pdf": "https://cdr.lib.unc.edu/downloads/k0698m112"
 },
 "pmid:33258697": {
 "citations": 29,
@@ -696,9 +684,7 @@
 "pdf": "https://jamanetwork.com/journals/jama/articlepdf/2799401/jama_butcher_2022_sc_220005_1670262078.21329.pdf"
 },
 "pmid:36512367": {
-"citations": 316,
-"in": "8b939ed17c",
-"pdf": "papers/10_1001_jama_2022_21243.pdf"
+"citations": 316
 },
 "pmid:36756061": {
 "citations": 32,
@@ -747,7 +733,7 @@
 "pmid:38051324": {
 "citations": 116,
 "in": "4f49f93bf2",
-"pdf": "https://researchonline.lshtm.ac.uk/id/eprint/4671696/1/JAMA23-3692R_Merged_PDF.pdf",
+"pdf": "https://ora.ox.ac.uk/objects/uuid:e8b8b07a-3f2a-4416-8f72-9c90e4f15dcf/files/rkw52j981n",
 "src": "repository"
 },
 "pmid:38051535": {
@@ -790,8 +776,7 @@
 },
 "pmid:39008854": {
 "citations": 15,
-"in": "e0947abe1f",
-"pdf": "papers/10_7326_m24_0771.pdf"
+"pdf": "https://cdr.lib.unc.edu/downloads/416880408"
 },
 "pmid:39312602": {
 "citations": 29
@@ -819,9 +804,7 @@
 "src": "publisher"
 },
 "pmid:41641596": {
-"citations": 2,
-"in": "52ea865c5d",
-"pdf": "papers/10_1093_milmed_usaf645.pdf"
+"citations": 2
 },
 "pmid:41723462": {
 "citations": 3,
@@ -832,14 +815,10 @@
 "pdf": "https://www.jclinepi.com/article/S0895-4356(26)00093-4/pdf"
 },
 "pmid:42055792": {
-"citations": 8,
-"in": "7d50670c08",
-"pdf": "papers/10_1136_bmjebm_2025_114044.pdf"
+"citations": 8
 },
 "pmid:42203256": {
-"citations": 3,
-"in": "7dfc4c5371",
-"pdf": "papers/10_1136_bmj_s922.pdf"
+"citations": 3
 },
 "pmid:42557573": {
 "citations": 65,
