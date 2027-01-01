@@ -4,6 +4,13 @@ _Point-in-time snapshot for picking up mid-project. The durable, always-current
 reference is `CLAUDE.md`; if the two disagree, trust `CLAUDE.md` and treat this
 as stale._
 
+## 2027-01-01 — Chevance 2022 button to Imperial's Word manuscript (live)
+
+Desk `pw-chevance-apply-0101`, session cli:756ac867. Evan's answer on `pw-chevance-decide-0101` (1 Jan, 10:25 New York): "Use the Imperial manuscript".
+- `content/pdf-overrides.json` `pmid:35525252` → `https://spiral.imperial.ac.uk/server/api/core/bitstreams/9d7232ea-bc54-4aef-a631-dce1d27e01fd/content`, `"type": "docx"` (same form as the 3 Word buttons of 31 Dec). Fetched 1 Jan: PK zip with `word/document.xml`, 149,581 bytes, opens "Revised Version of Designing clinically useful psychopharmacological trials"; no "Downloaded from".
+- Checks: build clean; `check_publications.py --online` 0 errors; `generate_pub_stats.py`: the only button that moved is this one; KEPT pmid:25258392 (routine); the pmid:24021509 NOTE is still open. Live page checked in Chrome after the push: the button is visible, links the Spiral file, title "Open free full text (Word document) in a new tab".
+- Link checklist (Drive `outputs/Website link check.xlsx`): Checklist row # 32 and its "All links" row now carry the Spiral URL and say the change is live; Evan still presses the button in his Guest-window check. Backup of the workbook before the edit: this session's scratch folder.
+
 ## 2027-01-01 — Kahan 2023 button pinned; vitamin A 2011 protocol badge (live)
 
 Desk `pw-stamp-followup-apply-0101`, session cli:e6a9c7b7. Evan's answers on `pw-stamp-followup-decide-0101` (reply 10:13 UTC), applied exactly as its `note` gave them.
