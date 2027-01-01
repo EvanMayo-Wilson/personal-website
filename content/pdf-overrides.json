@@ -378,5 +378,9 @@
  "pmid:42055792": {
   "pdf": null,
   "why": "LLM data extraction error 2026 BMJ EBM: the hosted publisher PDF carried a download stamp and no free copy without one exists (Unpaywall, OpenAlex, 31 Dec 2026). No button; the title still links the publisher. Evan, 2026-12-31 (Desk pw-drift-web-pdf-decide-1231): \"Remove the 7 buttons\"."
+ },
+ "pmid:38051324": {
+  "pdf": "https://researchonline.lshtm.ac.uk/id/eprint/4671696/1/JAMA23-3692R_Merged_PDF.pdf",
+  "why": "Kahan 2023 JAMA CONSORT factorial: Unpaywall now lists Oxford ORA's copy of the JAMA PDF first, stamped 'Downloaded from jamanetwork.com by University of Nottingham user'; LSHTM accepted manuscript, no stamp. Evan, 1 Jan 2027 (Desk pw-stamp-followup-decide-0101)."
  }
 }

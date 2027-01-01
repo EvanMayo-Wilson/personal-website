@@ -447,7 +447,7 @@ Grant SP, Montgomery P, **Mayo-Wilson E**. *Lancet* 380:S14. DOI: [10.1016/S0140
 
 ## 2011
 
-- [**Vitamin A supplements for preventing mortality, illness, and blindness in children aged under 5: Systematic review and meta-analysis**](https://doi.org/10.1136/bmj.d5094)**Mayo-Wilson E**, Imdad A, Herzer K, Yakoob MY, Bhutta ZA. *BMJ* 343:d5094. PMID: [21868478](https://pubmed.ncbi.nlm.nih.gov/21868478/). [[Published protocol](https://doi.org/10.1002/14651858.CD008524)] [[Commentary](https://doi.org/10.1136/bmj.d5294 "Editorial by Thorne-Lyman A, Fawzi WW: Improving child survival through vitamin A supplementation. BMJ 2011")]
+- [**Vitamin A supplements for preventing mortality, illness, and blindness in children aged under 5: Systematic review and meta-analysis**](https://doi.org/10.1136/bmj.d5094)**Mayo-Wilson E**, Imdad A, Herzer K, Yakoob MY, Bhutta ZA. *BMJ* 343:d5094. PMID: [21868478](https://pubmed.ncbi.nlm.nih.gov/21868478/). [[Published protocol](https://doi.org/10.1002/14651858.CD008524); [Commentary](https://doi.org/10.1136/bmj.d5294 "Editorial by Thorne-Lyman A, Fawzi WW: Improving child survival through vitamin A supplementation. BMJ 2011")]
 
 - [**Vitamin A supplementation for preventing morbidity and mortality in children from 6 months to 5 years of age**](https://doi.org/10.1111/j.1756-5391.2011.01129.x)**Mayo-Wilson E**, Imdad A, Herzer K, Yakoob MY, Bhutta ZA. *J Evid Based Med* 4(2):141. DOI: [10.1111/j.1756-5391.2011.01129.x](https://doi.org/10.1111/j.1756-5391.2011.01129.x). [[Published protocol](https://doi.org/10.1002/14651858.CD008524)]
 
