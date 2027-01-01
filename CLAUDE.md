@@ -399,6 +399,7 @@ online and proposes changes; it never edits the site itself.
   `docs/index.html`. Don't commit that date-only diff (it falsely implies a
   content update) - `git checkout -- docs/index.html` after an integrity-check
   rebuild. Only let the date advance when the rebuild accompanies a real change.
+- **A resolver run can move a button to a stamped copy** (31 Dec 2026: Kahan 2023 went to a repository's JAMA PDF stamped "Downloaded from jamanetwork.com by University of Nottingham user"). After `generate_pub_stats.py`, scan every changed link with `pdftotext` for "Downloaded from" with whitespace collapsed (pdftotext splits the line); nothing in the script checks for stamps.
 - **Verify every PDF candidate, no exceptions** - including ones that look
   authoritative (Unpaywall's `url_for_pdf` itself was trusted blindly once;
   a real bug, not hypothetical - see `generate_pub_stats.py`'s docstring).
