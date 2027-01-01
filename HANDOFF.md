@@ -4,6 +4,14 @@ _Point-in-time snapshot for picking up mid-project. The durable, always-current
 reference is `CLAUDE.md`; if the two disagree, trust `CLAUDE.md` and treat this
 as stale._
 
+## 2027-01-01 — Kahan 2023 button pinned; vitamin A 2011 protocol badge (live)
+
+Desk `pw-stamp-followup-apply-0101`, session cli:e6a9c7b7. Evan's answers on `pw-stamp-followup-decide-0101` (reply 10:13 UTC), applied exactly as its `note` gave them.
+- `content/pdf-overrides.json` `pmid:38051324` → LSHTM accepted manuscript (fetched 1 Jan: `%PDF-`, 25 pages, CONSORT factorial title, no "Downloaded from" after collapsing whitespace). This closes item (4) of the section below.
+- `content/publications.md` PMID 21868478: protocol and Commentary links now one bracket group; the page shows a Protocol and a Commentary badge.
+- Checks: build clean; `check_publications.py --online` 0 errors; `generate_pub_stats.py`: the only button that moved is Kahan (ORA → LSHTM); KEPT pmid:25258392 (routine); the pmid:24021509 NOTE is still open. Live site checked after the push (pub-stats.json has the LSHTM link; both badges render).
+- No independent review: a two-line change applied verbatim as approved and checked on the live page.
+
 ## 2027-01-01 — Chevance 2022 button and the link checklist (nothing on the site changed)
 
 Desk `pw-link-check-prep-0101`, session cli:a3f0b1fd. Evan (1 Jan): the Chevance button shows "Page not found"; he wants a session with him today to check every link and button signed out and off the UNC VPN.
